@@ -60,6 +60,24 @@
     return m + ":" + (s < 10 ? "0" : "") + s;
   }
 
+  // ------------------------------------------------------------ latest score
+  /* Jay 2026-11-17: the point list shows the newest try and pass for each test.
+     One progress request for the signed-in student; no row means no score text. */
+  function scoreApi() {
+    return window.MRJ_LATEST_SCORE || null;
+  }
+
+  function scoreLine(t) {
+    var api = scoreApi();
+    if (!api) return "";
+    return ready(t).map(function (k) {
+      var s = api.of("mse-quicktest", t.id + "-" + k);
+      if (!s) return "";
+      var pass = s.v != null && s.max != null ? s.v >= Math.ceil(0.92 * s.max) : s.pct >= 92;
+      return k + " " + api.scoreText(s) + " · " + (pass ? "통과" : "다시");
+    }).filter(Boolean).join(" · ");
+  }
+
   // ---------------------------------------------------------------- topic list
   function ready(t) {
     return ["T3", "F3", "TF"].filter(function (k) { return t.shapes[k] && t.shapes[k].items >= 25; });
@@ -73,12 +91,14 @@
         return '<a class="chip" href="#/test/' + encodeURIComponent(t.id) + "/" + k + '">' +
           k + ' <small>' + s.minutes + '분 · ' + s.items + '문항</small></a>';
       }).join("");
-      var tries = ready(t).map(function (k) {
+      var tried = ready(t).map(function (k) {
         var h = history(t.id, k);
         return h.length ? k + " " + h.length + "회" : "";
       }).filter(Boolean).join(" · ");
+      var scored = scoreLine(t);
       return '<div class="topic"><div><b>' + esc(t.topic) + "</b>" +
-        (tries ? '<div class="note">' + esc(tries) + "</div>" : "") +
+        (tried ? '<div class="note">' + esc(tried) + "</div>" : "") +
+        (scored ? '<div class="note scores">' + esc(scored) + "</div>" : "") +
         '</div><div class="chips">' + chips + "</div></div>";
     }).join("");
     app.innerHTML =
@@ -324,6 +344,15 @@
       index = d;
       window.addEventListener("hashchange", route);
       route();
+      /* The scores arrive after the list is drawn: draw the list once more, but only
+         when the student is still on the point list. A test in progress is untouched. */
+      var api = scoreApi();
+      if (api) {
+        api.load().then(function () {
+          var h = location.hash.replace(/^#\/?/, "");
+          if (!h) renderIndex();
+        });
+      }
     })
     .catch(function () {
       app.innerHTML = '<div class="card"><h2>테스트를 불러오지 못했습니다.</h2>' +

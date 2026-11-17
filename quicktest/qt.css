@@ -91,6 +91,8 @@ table.attempts th, table.attempts td { text-align: left; padding: 7px 8px; borde
 .wrongItem .chosen { color: var(--red); }
 .wrongItem .right { color: var(--green); font-weight: 600; }
 .note { color: var(--dim); font-size: 13px; }
+/* Latest try and pass per test (Jay 2026-11-17). */
+.note.scores { color: var(--green-dark); font-weight: 600; }
 .hidden { display: none !important; }
 @media (max-width: 520px) {
   .topic { flex-direction: column; align-items: flex-start; }

@@ -212,6 +212,67 @@
     return ZAP_LANES[parts[1]] ? parts[1] : null;
   }
 
+  /* ---- Latest score beside the finished mark (Jay 2026-11-17) ----
+     One progress request for the signed-in student, then each finished practice or
+     chapter shows its newest try. No row and no sign-in mean no text: a score is
+     never made up, added up or averaged. */
+  function scoreApi() {
+    return window.MRJ_LATEST_SCORE || null;
+  }
+
+  function scoreTextOf(s) {
+    var api = scoreApi();
+    return api && s ? api.scoreText(s) : "";
+  }
+
+  function scoreFor(slot) {
+    var api = scoreApi();
+    if (!api) return null;
+    var many = slot.getAttribute("data-score-items");
+    if (many) {
+      var items = String(many).split("|").filter(Boolean);
+      return api.pickNewest(api.all(), slot.getAttribute("data-score-program"), items);
+    }
+    return api.of(slot.getAttribute("data-score-program"), slot.getAttribute("data-score-item"));
+  }
+
+  function paintScoreSlot(slot) {
+    var t = scoreTextOf(scoreFor(slot));
+    slot.textContent = t;
+    slot.className = slot.className.replace(/\s*has-score/g, "") + (t ? " has-score" : "");
+    if (t) slot.title = "Latest try · " + t;
+    else slot.removeAttribute("title");
+  }
+
+  function scoreSlot(program, item) {
+    var slot = $("span", "score-tag");
+    slot.setAttribute("data-score-program", program);
+    slot.setAttribute("data-score-item", item || "");
+    paintScoreSlot(slot);
+    return slot;
+  }
+
+  function unitScoreSlot(bookId, unitId, program) {
+    var slot = $("span", "score-tag score-tag-unit");
+    var key = catalog && catalog.unitKey ? catalog.unitKey(bookId, unitId) : "";
+    var exs = (catalog && catalog.exercises && catalog.exercises[key]) || [];
+    var items = [];
+    for (var i = 0; i < exs.length; i++) {
+      if (exs[i] && exs[i].practiceId) items.push(exs[i].practiceId);
+    }
+    slot.setAttribute("data-score-program", program || "greenzap");
+    slot.setAttribute("data-score-items", items.join("|"));
+    slot.title = "Latest try in this chapter";
+    paintScoreSlot(slot);
+    return slot;
+  }
+
+  function paintScores() {
+    if (!scoreApi()) return;
+    var slots = document.querySelectorAll(".score-tag[data-score-program]");
+    for (var i = 0; i < slots.length; i++) paintScoreSlot(slots[i]);
+  }
+
   function applyExerciseLock(btn, bookId, unitId, ex, index) {
     if (!progress) return;
     if (holdProgressLockUi()) return;
@@ -239,6 +300,7 @@
     if (practiceMustRetry(ex.practiceId, bookId)) {
       btn.appendChild($("span", "retry-tag", " · Please try again (score was under 50%)"));
     }
+    btn.appendChild(scoreSlot("greenzap", ex.practiceId));
   }
 
   function unitTitleFor(bookId, unitId) {
@@ -803,6 +865,11 @@
   }
 
   function route() {
+    routeView();
+    paintScores();
+  }
+
+  function routeView() {
     var hash = location.hash.replace(/^#/, "") || "/";
     var parts = hash.split("/").filter(Boolean);
     var pr = parsePracticeRoute(parts);
@@ -995,6 +1062,7 @@
     if (sum.total) {
       link.title = (link.title ? link.title + " · " : "") + sum.done + "/" + sum.total + " done (≥50%)";
     }
+    link.appendChild(unitScoreSlot(bookId, unitId, "greenzap"));
   }
 
   function renderChunilmunIndex(bookId) {
@@ -1686,4 +1754,14 @@
   document.addEventListener("mrj-auth-ready", route);
   if (document.readyState !== "loading") route();
   else document.addEventListener("DOMContentLoaded", route);
+
+  /* The score list arrives after the page is drawn, so paint the marks in place.
+     The page is never re-rendered, so an answer in progress is never lost. */
+  if (scoreApi()) {
+    scoreApi()
+      .load()
+      .then(function () {
+        paintScores();
+      });
+  }
 })();

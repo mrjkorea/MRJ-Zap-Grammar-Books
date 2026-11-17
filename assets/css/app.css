@@ -216,6 +216,41 @@ html.mrj-zap-teacher-active .mrj-zap-start-here-btn {
   color: var(--muted);
 }
 
+/* Latest score beside the finished mark (Jay 2026-11-17). Empty means none. */
+.exercise-btn .score-tag,
+.cm-pick .score-tag {
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.exercise-btn .score-tag {
+  display: block;
+}
+
+.cm-pick {
+  flex-wrap: wrap;
+}
+
+.cm-pick .score-tag {
+  flex-basis: 100%;
+  width: 100%;
+  font-size: 0.76rem;
+  text-align: center;
+  margin-top: 0.1rem;
+}
+
+.exercise-btn .score-tag.has-score,
+.cm-pick .score-tag.has-score {
+  color: var(--ok);
+}
+
+.score-tag:empty {
+  display: none;
+}
+
 .cm-pick.locked {
   opacity: 0.45;
   pointer-events: auto;
