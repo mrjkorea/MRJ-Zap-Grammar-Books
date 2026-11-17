@@ -83,7 +83,8 @@
     if (loading) return loading;
     var a = auth();
     if (!a) {
-      loaded = true;
+      /* Not signed in yet: return nothing and cache nothing, so the page can ask
+         again once the sign-in finishes. */
       return Promise.resolve(rows);
     }
     var got = [];

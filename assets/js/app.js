@@ -240,8 +240,13 @@
     var t = scoreTextOf(scoreFor(slot));
     slot.textContent = t;
     slot.className = slot.className.replace(/\s*has-score/g, "") + (t ? " has-score" : "");
-    if (t) slot.title = "Latest try · " + t;
-    else slot.removeAttribute("title");
+    if (t) {
+      slot.title = "Latest try · " + t;
+      /* One number per row: drop the older local percentage chip. */
+      var row = slot.parentNode;
+      var dup = row && row.querySelector ? row.querySelector(".pv-score") : null;
+      if (dup && dup.parentNode) dup.parentNode.removeChild(dup);
+    } else slot.removeAttribute("title");
   }
 
   function scoreSlot(program, item) {
@@ -300,7 +305,6 @@
     if (practiceMustRetry(ex.practiceId, bookId)) {
       btn.appendChild($("span", "retry-tag", " · Please try again (score was under 50%)"));
     }
-    btn.appendChild(scoreSlot("greenzap", ex.practiceId));
   }
 
   function unitTitleFor(bookId, unitId) {
@@ -1062,7 +1066,6 @@
     if (sum.total) {
       link.title = (link.title ? link.title + " · " : "") + sum.done + "/" + sum.total + " done (≥50%)";
     }
-    link.appendChild(unitScoreSlot(bookId, unitId, "greenzap"));
   }
 
   function renderChunilmunIndex(bookId) {
@@ -1103,6 +1106,10 @@
         decorateChunilmunPick(sb, ch.sbId, bookId);
         decorateChunilmunPick(wb, ch.wbId, bookId);
       }
+      /* The score comes from the sheet, not from the progress pack, so it shows
+         even while the pack is still loading. */
+      sb.appendChild(unitScoreSlot(bookId, ch.sbId, "greenzap"));
+      wb.appendChild(unitScoreSlot(bookId, ch.wbId, "greenzap"));
       actions.appendChild(sb);
       actions.appendChild(wb);
       row.appendChild(actions);
@@ -1119,6 +1126,7 @@
         a.href = root + "/" + r.id;
         a.textContent = r.title.replace(/^Ch\s*\d+\s*/, "");
         if (progress) decorateChunilmunPick(a, r.id, bookId);
+        a.appendChild(unitScoreSlot(bookId, r.id, "greenzap"));
         revWrap.appendChild(a);
       });
       app.appendChild(revWrap);
@@ -1339,6 +1347,9 @@
         btn.appendChild(title);
         btn.appendChild($("span", "hint", ex.hint));
         applyExerciseLock(btn, bookId, unitId, ex, index);
+        /* The score comes from the sheet, not from the progress pack, so a finished
+           exercise shows its newest try even while the pack is still loading. */
+        btn.appendChild(scoreSlot("greenzap", ex.practiceId));
         listRow.appendChild(btn);
         appendTeacherStartHere(listRow, bookId, unitId, ex, index);
         list.appendChild(listRow);
@@ -1757,11 +1768,15 @@
 
   /* The score list arrives after the page is drawn, so paint the marks in place.
      The page is never re-rendered, so an answer in progress is never lost. */
-  if (scoreApi()) {
+  function refreshScores() {
+    if (!scoreApi()) return;
     scoreApi()
       .load()
       .then(function () {
         paintScores();
       });
   }
+  refreshScores();
+  document.addEventListener("mrj-auth-ready", refreshScores);
+  document.addEventListener("mrj-pack-updated", refreshScores);
 })();

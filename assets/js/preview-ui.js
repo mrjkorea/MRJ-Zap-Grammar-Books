@@ -226,6 +226,9 @@
       var chips = el("span", "pv-chips");
       a.appendChild(chips);
       var pct = ex ? bestPct(ex.practiceId) : null;
+      /* Jay 2026-11-17: one score per row. When the sheet mark (newest try) is
+         already beside the finished mark, this chip stays away. */
+      if (a.querySelector(".score-tag.has-score")) pct = null;
       if (pct != null) {
         var scoreCls = "pv-score";
         if (pct >= 80) scoreCls += " is-pass";
