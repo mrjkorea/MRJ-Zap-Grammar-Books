@@ -1,62 +1,21 @@
 {
   "practiceId": "r1:u02:fly",
   "title": "Grammar Fly",
-  "subtitle": "명사 종류 · C/U 분류 (p. 32–33)",
+  "subtitle": "명사 종류 · C/U 분류",
   "pages": "32–33",
   "timerMinutes": 18,
-  "introKo": "Section A 19문항(종류별 단어, girl 예시), B 17문항(셀 수 있는 9·없는 8, bag 예시)입니다.",
-  "wordBank": [
-    "bag",
-    "love",
-    "girl",
-    "idea",
-    "book",
-    "Tom",
-    "peace",
-    "boy",
-    "park",
-    "city",
-    "man",
-    "house",
-    "flower",
-    "pencil",
-    "rabbit",
-    "cup",
-    "tiger",
-    "tree",
-    "room",
-    "time"
-  ],
-  "wordBankB": [
-    "bag",
-    "water",
-    "dog",
-    "book",
-    "tiger",
-    "time",
-    "pencil",
-    "sand",
-    "girl",
-    "cup",
-    "cat",
-    "love",
-    "woman",
-    "milk",
-    "paper",
-    "tree",
-    "peace",
-    "snow"
-  ],
+  "introKo": "Section A 20문항(예시 1): 단어의 종류 고르기. Section B 18문항(예시 1): 셀 수 있는 명사(C)와 셀 수 없는 명사(U) 고르기. 예시 문항은 채점하지 않습니다.",
   "sections": [
     {
       "id": "A",
       "title": "Section A",
-      "instructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "instructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
+      "answerModeTag": "Choose · 종류 고르기",
       "itemCount": 19,
       "exampleCount": 1,
       "labels": [
+        "A1",
         "A2",
         "A3",
         "A4",
@@ -76,76 +35,35 @@
         "A18",
         "A19",
         "A20"
-      ],
-      "wordBank": [
-        "bag",
-        "love",
-        "girl",
-        "idea",
-        "book",
-        "Tom",
-        "peace",
-        "boy",
-        "park",
-        "city",
-        "man",
-        "house",
-        "flower",
-        "pencil",
-        "rabbit",
-        "cup",
-        "tiger",
-        "tree",
-        "room",
-        "time"
       ]
     },
     {
       "id": "B",
       "title": "Section B",
-      "instructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는/없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "instructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "answerModeTag": "Choose · C/U 고르기",
       "itemCount": 17,
       "exampleCount": 1,
       "labels": [
-        "C2",
-        "C3",
-        "C4",
-        "C5",
-        "C6",
-        "C7",
-        "C8",
-        "C9",
-        "C10",
-        "U1",
-        "U2",
-        "U3",
-        "U4",
-        "U5",
-        "U6",
-        "U7",
-        "U8"
-      ],
-      "wordBank": [
-        "bag",
-        "water",
-        "dog",
-        "book",
-        "tiger",
-        "time",
-        "pencil",
-        "sand",
-        "girl",
-        "cup",
-        "cat",
-        "love",
-        "woman",
-        "milk",
-        "paper",
-        "tree",
-        "peace",
-        "snow"
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17",
+        "B18"
       ]
     }
   ],
@@ -154,615 +72,789 @@
       "id": "a01",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A1",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "girl"
+      "type": "mc",
+      "promptEn": "girl",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사람",
+      "accept": [
+        "1",
+        "사람"
+      ],
+      "hintKo": "여자아이",
       "example": true,
       "displayOnly": true,
-      "exampleAnswer": "girl"
+      "exampleAnswer": "사람"
     },
     {
       "id": "a02",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A2",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "boy"
+      "type": "mc",
+      "promptEn": "bag",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사람"
+      "accept": [
+        "3",
+        "사물"
+      ],
+      "hintKo": "가방"
     },
     {
       "id": "a03",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A3",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "man"
+      "type": "mc",
+      "promptEn": "love",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사람"
+      "accept": [
+        "5",
+        "안 보이는 것"
+      ],
+      "hintKo": "사랑"
     },
     {
       "id": "a04",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A4",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "Tom"
+      "type": "mc",
+      "promptEn": "idea",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사람"
+      "accept": [
+        "5",
+        "안 보이는 것"
+      ],
+      "hintKo": "생각"
     },
     {
       "id": "a05",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A5",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "park"
+      "type": "mc",
+      "promptEn": "book",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "장소"
+      "accept": [
+        "3",
+        "사물"
+      ],
+      "hintKo": "책"
     },
     {
       "id": "a06",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A6",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "city"
+      "type": "mc",
+      "promptEn": "Tom",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "장소"
+      "accept": [
+        "1",
+        "사람"
+      ],
+      "hintKo": "톰"
     },
     {
       "id": "a07",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A7",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "house"
+      "type": "mc",
+      "promptEn": "peace",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "장소"
+      "accept": [
+        "5",
+        "안 보이는 것"
+      ],
+      "hintKo": "평화"
     },
     {
       "id": "a08",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A8",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "room"
+      "type": "mc",
+      "promptEn": "boy",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "장소"
+      "accept": [
+        "1",
+        "사람"
+      ],
+      "hintKo": "남자아이"
     },
     {
       "id": "a09",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A9",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "bag"
+      "type": "mc",
+      "promptEn": "park",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사물"
+      "accept": [
+        "2",
+        "장소"
+      ],
+      "hintKo": "공원"
     },
     {
       "id": "a10",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A10",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "book"
+      "type": "mc",
+      "promptEn": "city",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사물"
+      "accept": [
+        "2",
+        "장소"
+      ],
+      "hintKo": "도시"
     },
     {
       "id": "a11",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A11",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "pencil"
+      "type": "mc",
+      "promptEn": "man",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사물"
+      "accept": [
+        "1",
+        "사람"
+      ],
+      "hintKo": "남자"
     },
     {
       "id": "a12",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A12",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "cup"
+      "type": "mc",
+      "promptEn": "house",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "사물"
+      "accept": [
+        "2",
+        "장소"
+      ],
+      "hintKo": "집"
     },
     {
       "id": "a13",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A13",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "flower"
+      "type": "mc",
+      "promptEn": "flower",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "동물·식물"
+      "accept": [
+        "4",
+        "동물·식물"
+      ],
+      "hintKo": "꽃"
     },
     {
       "id": "a14",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A14",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "rabbit"
+      "type": "mc",
+      "promptEn": "pencil",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "동물·식물"
+      "accept": [
+        "3",
+        "사물"
+      ],
+      "hintKo": "연필"
     },
     {
       "id": "a15",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A15",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "tiger"
+      "type": "mc",
+      "promptEn": "rabbit",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "동물·식물"
+      "accept": [
+        "4",
+        "동물·식물"
+      ],
+      "hintKo": "토끼"
     },
     {
       "id": "a16",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A16",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "tree"
+      "type": "mc",
+      "promptEn": "cup",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "동물·식물"
+      "accept": [
+        "3",
+        "사물"
+      ],
+      "hintKo": "컵"
     },
     {
       "id": "a17",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A17",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "love"
+      "type": "mc",
+      "promptEn": "tiger",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "안 보이는 것"
+      "accept": [
+        "4",
+        "동물·식물"
+      ],
+      "hintKo": "호랑이"
     },
     {
       "id": "a18",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A18",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "peace"
+      "type": "mc",
+      "promptEn": "tree",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "안 보이는 것"
+      "accept": [
+        "4",
+        "동물·식물"
+      ],
+      "hintKo": "나무"
     },
     {
       "id": "a19",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A19",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "time"
+      "type": "mc",
+      "promptEn": "room",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "안 보이는 것"
+      "accept": [
+        "2",
+        "장소"
+      ],
+      "hintKo": "방"
     },
     {
       "id": "a20",
       "section": "A",
       "sectionTitle": "Section A",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
+      "sectionInstructionKo": "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.",
+      "answerMode": "choice",
       "label": "A20",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "idea"
+      "type": "mc",
+      "promptEn": "time",
+      "choices": [
+        "사람",
+        "장소",
+        "사물",
+        "동물·식물",
+        "안 보이는 것"
       ],
-      "promptKo": "안 보이는 것"
+      "accept": [
+        "5",
+        "안 보이는 것"
+      ],
+      "hintKo": "시간"
     },
     {
       "id": "b01",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C1",
-      "type": "fill",
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B1",
+      "type": "mc",
       "promptEn": "bag",
-      "blanks": 1,
-      "accept": [
-        "bag"
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 예시",
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "가방",
       "example": true,
       "displayOnly": true,
-      "exampleAnswer": "bag"
+      "exampleAnswer": "C · 셀 수 있는 명사"
     },
     {
       "id": "b02",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C2",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "dog"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B2",
+      "type": "mc",
+      "promptEn": "water",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 2"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "물"
     },
     {
       "id": "b03",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C3",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "book"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B3",
+      "type": "mc",
+      "promptEn": "dog",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 3"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "개"
     },
     {
       "id": "b04",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C4",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "tiger"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B4",
+      "type": "mc",
+      "promptEn": "book",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 4"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "책"
     },
     {
       "id": "b05",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C5",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "pencil"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B5",
+      "type": "mc",
+      "promptEn": "tiger",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 5"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "호랑이"
     },
     {
       "id": "b06",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C6",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "girl"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B6",
+      "type": "mc",
+      "promptEn": "time",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 6"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "시간"
     },
     {
       "id": "b07",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C7",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "woman"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B7",
+      "type": "mc",
+      "promptEn": "pencil",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 7"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "연필"
     },
     {
       "id": "b08",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C8",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "tree"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B8",
+      "type": "mc",
+      "promptEn": "sand",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 8"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "모래"
     },
     {
       "id": "b09",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C9",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "cup"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B9",
+      "type": "mc",
+      "promptEn": "girl",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 9"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "여자아이"
     },
     {
       "id": "b10",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "C10",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "cat"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B10",
+      "type": "mc",
+      "promptEn": "cup",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 있는 명사 — 10"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "컵"
     },
     {
       "id": "b11",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U1",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "water"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B11",
+      "type": "mc",
+      "promptEn": "cat",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 1"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "고양이"
     },
     {
       "id": "b12",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U2",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "sand"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B12",
+      "type": "mc",
+      "promptEn": "love",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 2"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "사랑"
     },
     {
       "id": "b13",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U3",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "milk"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B13",
+      "type": "mc",
+      "promptEn": "woman",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 3"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "여자"
     },
     {
       "id": "b14",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U4",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "paper"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B14",
+      "type": "mc",
+      "promptEn": "milk",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 4"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "우유"
     },
     {
       "id": "b15",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U5",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "time"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B15",
+      "type": "mc",
+      "promptEn": "paper",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 5"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "종이"
     },
     {
       "id": "b16",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U6",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "love"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B16",
+      "type": "mc",
+      "promptEn": "tree",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 6"
+      "accept": [
+        "1",
+        "C · 셀 수 있는 명사"
+      ],
+      "hintKo": "나무"
     },
     {
       "id": "b17",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U7",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "peace"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B17",
+      "type": "mc",
+      "promptEn": "peace",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 7"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "평화"
     },
     {
       "id": "b18",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words · 빈칸 말만",
-      "label": "U8",
-      "type": "fill",
-      "promptEn": "",
-      "blanks": 1,
-      "accept": [
-        "snow"
+      "sectionInstructionKo": "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.",
+      "answerMode": "choice",
+      "label": "B18",
+      "type": "mc",
+      "promptEn": "snow",
+      "choices": [
+        "C · 셀 수 있는 명사",
+        "U · 셀 수 없는 명사"
       ],
-      "promptKo": "셀 수 없는 명사 — 8"
+      "accept": [
+        "2",
+        "U · 셀 수 없는 명사"
+      ],
+      "hintKo": "눈"
     }
   ],
   "bookId": "zap-red-1",

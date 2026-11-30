@@ -398,169 +398,125 @@ function catAccept(short) {
 }
 
 function writeFly() {
+  // Jay 2026-12-01: rebuilt as a classification task. The old version asked the student
+  // to guess which of four same-kind words fitted each blank. Every one of those words was
+  // correct English, so the score measured guessing (9/36 on the live site). Each word is
+  // now shown once, with its Korean meaning, and the student picks the kind (Section A)
+  // or C / U (Section B). Nothing depends on an order the student cannot see.
+  const CATS = ["사람", "장소", "사물", "동물·식물", "안 보이는 것"];
+  const CU = ["C · 셀 수 있는 명사", "U · 셀 수 없는 명사"];
   const instrA =
-    "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 한 칸에 한 단어(영어)만 쓰세요.";
+    "각 단어가 어떤 종류의 명사인지 하나 고르세요. 종류는 사람, 장소, 사물, 동물·식물, 안 보이는 것 — 모두 다섯 가지입니다. 영어로 쓰지 않고 보기를 누르기만 합니다.";
+  const instrB =
+    "각 단어가 셀 수 있는 명사이면 C, 셀 수 없는 명사이면 U를 고르세요. 이 단원에서는 paper와 time을 셀 수 없는 명사로 봅니다.";
 
+  // [word, Korean meaning, kind or C/U, isExample] — printed word-bank order, example first.
   const flyA = [
-    { cat: "사람", words: [{ w: "girl", example: true }, { w: "boy" }, { w: "man" }, { w: "Tom" }] },
-    { cat: "장소", words: ["park", "city", "house", "room"] },
-    { cat: "사물", words: ["bag", "book", "pencil", "cup"] },
-    { cat: "동물·식물", words: ["flower", "rabbit", "tiger", "tree"] },
-    { cat: "안 보이는 것", words: ["love", "peace", "time", "idea"] },
+    ["girl", "여자아이", "사람", true],
+    ["bag", "가방", "사물"],
+    ["love", "사랑", "안 보이는 것"],
+    ["idea", "생각", "안 보이는 것"],
+    ["book", "책", "사물"],
+    ["Tom", "톰", "사람"],
+    ["peace", "평화", "안 보이는 것"],
+    ["boy", "남자아이", "사람"],
+    ["park", "공원", "장소"],
+    ["city", "도시", "장소"],
+    ["man", "남자", "사람"],
+    ["house", "집", "장소"],
+    ["flower", "꽃", "동물·식물"],
+    ["pencil", "연필", "사물"],
+    ["rabbit", "토끼", "동물·식물"],
+    ["cup", "컵", "사물"],
+    ["tiger", "호랑이", "동물·식물"],
+    ["tree", "나무", "동물·식물"],
+    ["room", "방", "장소"],
+    ["time", "시간", "안 보이는 것"],
+  ];
+  const flyB = [
+    ["bag", "가방", "C", true],
+    ["water", "물", "U"],
+    ["dog", "개", "C"],
+    ["book", "책", "C"],
+    ["tiger", "호랑이", "C"],
+    ["time", "시간", "U"],
+    ["pencil", "연필", "C"],
+    ["sand", "모래", "U"],
+    ["girl", "여자아이", "C"],
+    ["cup", "컵", "C"],
+    ["cat", "고양이", "C"],
+    ["love", "사랑", "U"],
+    ["woman", "여자", "C"],
+    ["milk", "우유", "U"],
+    ["paper", "종이", "U"],
+    ["tree", "나무", "C"],
+    ["peace", "평화", "U"],
+    ["snow", "눈", "U"],
   ];
 
-  const FLY_A_WORD_BANK = [
-    "bag",
-    "love",
-    "girl",
-    "idea",
-    "book",
-    "Tom",
-    "peace",
-    "boy",
-    "park",
-    "city",
-    "man",
-    "house",
-    "flower",
-    "pencil",
-    "rabbit",
-    "cup",
-    "tiger",
-    "tree",
-    "room",
-    "time",
-  ];
-  const FLY_B_WORD_BANK = [
-    "bag",
-    "water",
-    "dog",
-    "book",
-    "tiger",
-    "time",
-    "pencil",
-    "sand",
-    "girl",
-    "cup",
-    "cat",
-    "love",
-    "woman",
-    "milk",
-    "paper",
-    "tree",
-    "peace",
-    "snow",
-  ];
-  // Answer key (p.33): 2×5 countable grid (bag example) then 2×4 uncountable columns.
-  const flyBCount = ["dog", "book", "tiger", "pencil", "girl", "woman", "tree", "cup", "cat"];
-  const flyBUncount = ["water", "sand", "milk", "paper", "time", "love", "peace", "snow"];
-
-  const items = [];
-  let ai = 1;
-  for (const block of flyA) {
-    for (const entry of block.words) {
-      const w = typeof entry === "string" ? entry : entry.w;
-      const id = `a${String(ai).padStart(2, "0")}`;
-      const base = fillItem(id, "A", `A${ai}`, "", w, {
-        sectionInstructionKo: instrA,
-        promptKo: `${block.cat}`,
-      });
-      if (entry.example) {
-        base.example = true;
-        base.displayOnly = true;
-        base.exampleAnswer = w;
-      }
-      items.push(base);
-      ai++;
+  function pickItem(row, index, section, choices, kindList, instr, tag) {
+    const [word, meaning, kind, isExample] = row;
+    const kindIndex = kindList.indexOf(kind);
+    if (kindIndex < 0) throw new Error(`unknown kind ${kind} for ${word}`);
+    const label = `${section}${index}`;
+    const item = {
+      id: `${section.toLowerCase()}${String(index).padStart(2, "0")}`,
+      section,
+      sectionTitle: `Section ${section}`,
+      sectionInstructionKo: instr,
+      answerMode: "choice",
+      label,
+      type: "mc",
+      promptEn: word,
+      choices,
+      accept: [String(kindIndex + 1), choices[kindIndex]],
+      // English word first, Korean meaning under it (hintKo renders after promptEn).
+      hintKo: meaning,
+    };
+    if (isExample) {
+      item.example = true;
+      item.displayOnly = true;
+      item.exampleAnswer = choices[kindIndex];
     }
+    return item;
   }
 
-  let bi = 1;
-  items.push(
-    fillItem("b01", "B", "C1", "bag", ["bag"], {
-      sectionInstructionKo:
-        "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-      promptKo: "셀 수 있는 명사 — 예시",
-      example: true,
-      displayOnly: true,
-      exampleAnswer: "bag",
-    })
-  );
-  bi = 2;
-  flyBCount.forEach((w, wi) => {
-    const id = `b${String(bi).padStart(2, "0")}`;
-    items.push(
-      fillItem(id, "B", `C${wi + 2}`, "", w, {
-        sectionInstructionKo:
-          "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는 명사 칸에 영어 단어를 쓰세요.",
-        promptKo: `셀 수 있는 명사 — ${wi + 2}`,
-      })
-    );
-    bi++;
+  const items = [];
+  flyA.forEach((row, i) => {
+    items.push(pickItem(row, i + 1, "A", CATS, CATS, instrA, "Choose · 종류 고르기"));
   });
-  flyBUncount.forEach((w, wi) => {
-    const id = `b${String(bi).padStart(2, "0")}`;
-    items.push(
-      fillItem(id, "B", `U${wi + 1}`, "", w, {
-        sectionInstructionKo:
-          "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 없는 명사 칸에 영어 단어를 쓰세요.",
-        promptKo: `셀 수 없는 명사 — ${wi + 1}`,
-      })
-    );
-    bi++;
+  flyB.forEach((row, i) => {
+    items.push(pickItem(row, i + 1, "B", CU, ["C", "U"], instrB, "Choose · C/U 고르기"));
   });
 
   const practice = {
     practiceId: "r1:u02:fly",
     title: "Grammar Fly",
-    subtitle: "명사 종류 · C/U 분류 (p. 32–33)",
+    subtitle: "명사 종류 · C/U 분류",
     pages: "32–33",
     timerMinutes: 18,
     introKo:
-      "Section A 19문항(종류별 단어, girl 예시), B 17문항(셀 수 있는 9·없는 8, bag 예시)입니다.",
-    wordBank: FLY_A_WORD_BANK,
-    wordBankB: FLY_B_WORD_BANK,
+      "Section A 20문항(예시 1): 단어의 종류 고르기. Section B 18문항(예시 1): 셀 수 있는 명사(C)와 셀 수 없는 명사(U) 고르기. 예시 문항은 채점하지 않습니다.",
     sections: [
       {
         id: "A",
         title: "Section A",
         instructionKo: instrA,
-        answerMode: "words",
-        answerModeTag: "Words · 빈칸 말만",
+        answerMode: "choice",
+        answerModeTag: "Choose · 종류 고르기",
         itemCount: 19,
         exampleCount: 1,
-        labels: Array.from({ length: 19 }, (_, i) => `A${i + 2}`).slice(0, 19),
-        wordBank: FLY_A_WORD_BANK,
+        labels: Array.from({ length: 20 }, (_, i) => `A${i + 1}`),
       },
       {
         id: "B",
         title: "Section B",
-        instructionKo:
-          "다음 주어진 명사들의 뜻을 생각하며 알맞은 말을 골라 빈칸에 순서대로 쓰세요. 셀 수 있는/없는 명사 칸에 영어 단어를 쓰세요.",
-        answerMode: "words",
-        answerModeTag: "Words · 빈칸 말만",
+        instructionKo: instrB,
+        answerMode: "choice",
+        answerModeTag: "Choose · C/U 고르기",
         itemCount: 17,
         exampleCount: 1,
-        labels: [
-          "C2",
-          "C3",
-          "C4",
-          "C5",
-          "C6",
-          "C7",
-          "C8",
-          "C9",
-          "C10",
-          "U1",
-          "U2",
-          "U3",
-          "U4",
-          "U5",
-          "U6",
-          "U7",
-          "U8",
-        ],
-        wordBank: FLY_B_WORD_BANK,
+        labels: Array.from({ length: 18 }, (_, i) => `B${i + 1}`),
       },
     ],
     items,
