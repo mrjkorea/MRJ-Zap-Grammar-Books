@@ -95,3 +95,10 @@ h1 { font-size: 30px; margin: 8px 0 6px; }
 .unlock { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: #eefaf2; border: 1px solid #b7e0c6; color: #17693b; font-weight: 600; }
 .hidden { display: none !important; }
 .small { font-size: 12px; color: var(--muted); }
+
+.answer-row { display: flex; gap: 8px; }
+.answer-row input {
+  flex: 1; font: inherit; font-size: 16px; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 10px; background: #fff;
+}
+.answer-row input:focus { outline: 2px solid #f0c9c4; border-color: var(--accent); }

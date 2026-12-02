@@ -7,6 +7,7 @@
   var DATA = null;
   var STORE = "mrj-ws-progress-v1";
   var PROGRAM = "mrj-worksheets";
+  var V = "20261203a";
 
   /* ---------- small helpers ---------- */
   function el(tag, cls, text) {
@@ -33,6 +34,14 @@
     return a;
   }
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function printSheet(sheet) {
+    var w = window.open("", "_blank");
+    if (!w) return;
+    w.document.write('<!DOCTYPE html><html><head><meta charset="utf-8"><title>Worksheet ' + pad2(sheet.n) +
+      '</title><style>@page{size:landscape;margin:6mm}body{margin:0}img{width:100%;display:block}</style></head><body><img src="' +
+      sheet.img + '" onload="window.print()"></body></html>');
+    w.document.close();
+  }
 
   function progress() {
     try { return JSON.parse(localStorage.getItem(STORE) || "{}"); } catch (e) { return {}; }
@@ -161,9 +170,14 @@
     var actions = el("div");
     actions.style.marginLeft = "auto";
     var print = el("a", "btn", "Print the sheet");
-    print.href = sheet.pdf;
-    print.target = "_blank";
-    print.rel = "noopener";
+    if (sheet.pdf) {
+      print.href = sheet.pdf;
+      print.target = "_blank";
+      print.rel = "noopener";
+    } else {
+      print.href = "#";
+      print.addEventListener("click", function (e) { e.preventDefault(); printSheet(sheet); });
+    }
     actions.appendChild(print);
     head.appendChild(actions);
     app.appendChild(head);
@@ -371,28 +385,42 @@
     panel.appendChild(el("div", "status", ""));
   }
 
-  function gateQuestions(sheet) {
-    var rand = mulberry32(sheet.n * 2654435761);
-    var picks = [0, 4, 8].map(function (i) { return sheet.words[i % sheet.words.length]; });
-    return picks.map(function (w) {
-      var others = sheet.words
-        .filter(function (x) { return x.ko !== w.ko; })
-        .slice(0, 60)
-        .map(function (x) { return x.ko; });
-      var distract = shuffle(others, rand).slice(0, 3);
-      var options = shuffle([w.ko].concat(distract), rand);
-      return { en: w.en, ko: w.ko, options: options };
+  function norm(s) {
+    return String(s || "")
+      .replace(/[\u2018\u2019]/g, "'")
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, " ")
+      .replace(/[.!?]+$/, "")
+      .replace(/\s*'\s*/g, "'");
+  }
+  function matches(input, accept) {
+    var u = norm(input);
+    var bare = u.replace(/'/g, "");
+    return (accept || []).some(function (a) {
+      var n = norm(a);
+      return n === u || n.replace(/'/g, "") === bare;
     });
+  }
+
+  function pickThree(sheet) {
+    var pool = sheet.words.slice(0, 5);
+    var picks = [];
+    var bag = pool.slice();
+    while (picks.length < 3 && bag.length) {
+      picks.push(bag.splice(Math.floor(Math.random() * bag.length), 1)[0]);
+    }
+    return picks;
   }
 
   function renderGate(panel, sheet) {
     clear(panel);
     panel.appendChild(el("h2", null, "Step 3 — Three questions"));
     panel.appendChild(el("p", "note",
-      "Answer all three correctly, in a row. A wrong answer starts the three again."));
+      "Read the Korean. Type the English. Three correct answers in a row let you start the paper. A wrong answer starts the three again."));
     panel.appendChild(stageBar(3));
 
-    var qs = gateQuestions(sheet);
+    var qs = pickThree(sheet);
     var streak = 0;
     var attempts = 0;
     var bar = el("div", "status", "");
@@ -404,41 +432,46 @@
       clear(host);
       var q = qs[streak];
       var box = el("div", "q");
-      box.appendChild(el("div", "qtext", "What does “" + q.en + "” mean?"));
-      var opts = el("div", "opts");
-      q.options.forEach(function (ko) {
-        var b = el("button", "opt", ko);
-        b.type = "button";
-        b.addEventListener("click", function () {
-          if (b.disabled) return;
-          attempts++;
-          if (ko === q.ko) {
-            b.classList.add("ok");
-            host.querySelectorAll(".opt").forEach(function (x) { x.disabled = true; });
-            streak++;
-            bar.className = "status ok";
-            bar.textContent = streak + " of 3 correct.";
-            if (streak === 3) {
-              finishPass(attempts);
-              return;
-            }
-            setTimeout(draw, 550);
-          } else {
-            b.classList.add("bad");
-            host.querySelectorAll(".opt").forEach(function (x) {
-              x.disabled = true;
-              if (x.textContent === q.ko) x.classList.add("ok");
-            });
-            bar.className = "status bad";
-            bar.textContent = "“" + q.en + "” is " + q.ko + ". The three start again.";
-            streak = 0;
-            setTimeout(draw, 1100);
-          }
-        });
-        opts.appendChild(b);
-      });
-      box.appendChild(opts);
+      box.appendChild(el("div", "qtext", "‘" + q.ko + "’"));
+      var row = el("div", "answer-row");
+      var inp = document.createElement("input");
+      inp.type = "text";
+      inp.autocomplete = "off";
+      inp.spellcheck = false;
+      inp.placeholder = "Type the English";
+      inp.setAttribute("aria-label", "English for " + q.ko);
+      var go = el("button", "btn primary", "Check");
+      go.type = "button";
+      row.appendChild(inp);
+      row.appendChild(go);
+      box.appendChild(row);
       host.appendChild(box);
+      inp.focus();
+
+      function check() {
+        if (go.disabled) return;
+        attempts++;
+        if (matches(inp.value, q.accept)) {
+          go.disabled = true;
+          inp.disabled = true;
+          streak++;
+          bar.className = "status ok";
+          bar.textContent = streak + " of 3 correct.";
+          if (streak === 3) { finishPass(attempts); return; }
+          setTimeout(draw, 450);
+        } else {
+          go.disabled = true;
+          inp.disabled = true;
+          bar.className = "status bad";
+          bar.textContent = "‘" + q.ko + "’ is “" + q.en + "”. The three start again.";
+          streak = 0;
+          setTimeout(draw, 1400);
+        }
+      }
+      go.addEventListener("click", check);
+      inp.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") { e.preventDefault(); check(); }
+      });
     }
 
     function finishPass(tries) {
@@ -450,10 +483,16 @@
       var when = new Date().toISOString().slice(0, 10);
       setSheetState(sheet.n, { gate: when, attempts: tries });
       gateRow(sheet, true, tries);
+      stepRow(sheet, "gate", 3, 3, { attempts: tries });
       var btn = el("a", "btn primary", "Print the sheet");
-      btn.href = sheet.pdf;
-      btn.target = "_blank";
-      btn.rel = "noopener";
+      if (sheet.pdf) {
+        btn.href = sheet.pdf;
+        btn.target = "_blank";
+        btn.rel = "noopener";
+      } else {
+        btn.href = "#";
+        btn.addEventListener("click", function (e) { e.preventDefault(); printSheet(sheet); });
+      }
       btn.style.marginTop = "12px";
       panel.appendChild(btn);
     }
@@ -470,8 +509,7 @@
   }
   window.addEventListener("hashchange", route);
 
-  fetch("data/worksheets.json", { cache: "no-cache" })
-    .then(function (r) { return r.json(); })
+  (window.MRJ_WS_DATA ? Promise.resolve(window.MRJ_WS_DATA) : fetch("data/worksheets.json?v=" + V, { cache: "no-cache" }).then(function (r) { return r.json(); }))
     .then(function (d) { DATA = d; markWho(); route(); })
     .catch(function (e) {
       app.textContent = "Could not load the worksheet list.";
