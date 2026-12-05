@@ -288,7 +288,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "5",
       "type": "mc",
-      "promptEn": "다음 보기에서 고르세요.",
+      "promptEn": "① Mix eggs with <u>a few</u> flour.\n② Do you have <u>plenty of</u> money?\n③ Mom didn't make <u>much</u> sandwiches.\n④ The team won <u>much</u> games this week.\n⑤ He gained <u>a little</u> weight, but he still looks slim.",
       "accept": [
         "2|5",
         "5|2"
@@ -393,7 +393,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "10",
       "type": "mc",
-      "promptEn": "The library in my town is a ① hundred-years-old building. I ② always study in the reading room, because there is ③ little noise. But the nearby cafe ④ is usually crowded. I ⑤ go rarely there.",
+      "promptEn": "The library in my town is a ① <u>hundred-years-old</u> building. I ② <u>always</u> study in the reading room, because there ③ <u>is</u> little noise. But the nearby cafe ④ <u>is usually</u> crowded. I ⑤ <u>go</u> rarely there.",
       "accept": [
         "1|5",
         "5|1"
@@ -402,8 +402,8 @@
       "choices": [
         "hundred-years-old",
         "always",
-        "little",
         "is",
+        "is usually",
         "go"
       ],
       "hintKo": "보기를 눌러 고르세요. 번호는 쓰지 않습니다."
@@ -440,7 +440,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "12",
       "type": "mc",
-      "promptEn": "① The coat wasn't warm enough for the cold weather.\n② The land was dry and hard from the drought.\n③ Bora and I always take a bus early.\n④ Sam lived here for nearly 3 years.\n⑤ I visited Italy in lately summer.",
+      "promptEn": "① The coat wasn't warm <u>enough</u> for the cold weather.\n② The land was dry and <u>hard</u> from the drought.\n③ Bora and I always take a bus <u>early</u>.\n④ Sam lived here for <u>nearly</u> 3 years.\n⑤ I visited Italy in <u>lately</u> summer.",
       "choices": [
         "The coat wasn't warm enough for the cold weather.",
         "The land was dry and hard from the drought.",

@@ -322,7 +322,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "4",
       "type": "mc",
-      "promptEn": "① Many animals are in the zoo.\n② There are few plants in the desert.\n③ She went outside a little hours ago.\n④ My sister made me a lot of cookies.\n⑤ People use too many plastic bottles these days.",
+      "promptEn": "① <u>Many</u> animals are in the zoo.\n② There are <u>few</u> plants in the desert.\n③ She went outside <u>a little</u> hours ago.\n④ My sister made me <u>a lot of</u> cookies.\n⑤ People use <u>too many</u> plastic bottles these days.",
       "choices": [
         "Many animals are in the zoo.",
         "There are few plants in the desert.",
@@ -345,7 +345,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "5",
       "type": "mc",
-      "promptEn": "① This steak smells delicious.\n② His hair style is very unique.\n③ Please sit quietly in your seat.\n④ The singer's voice sounds beautifully.\n⑤ Surprisingly, penguins have long legs.",
+      "promptEn": "① This steak smells <u>delicious</u>.\n② His hair style is very <u>unique</u>.\n③ Please sit <u>quietly</u> in your seat.\n④ The singer's voice sounds <u>beautifully</u>.\n⑤ <u>Surprisingly</u>, penguins have long legs.",
       "choices": [
         "This steak smells delicious.",
         "His hair style is very unique.",
@@ -459,13 +459,13 @@
       "answerModeTag": "Choose · 고르기",
       "label": "10",
       "type": "mc",
-      "promptEn": "There is (A) ________ juice in the bottle. Do you want some more?\n(B) ________ people visited a new shopping mall.\n① a few – Many\n② a little – Many\n③ a little – Much\n④ little – A little\n⑤ little – Much",
+      "promptEn": "• There is (A) ________ juice in the bottle. Do you want some more?\n• (B) ________ people visited a new shopping mall.\n① a few – Many\n② a little – Many\n③ a little – Much\n④ little – Much\n⑤ little – A little",
       "choices": [
         "a few – Many",
         "a little – Many",
         "a little – Much",
-        "little – A little",
-        "little – Much"
+        "little – Much",
+        "little – A little"
       ],
       "accept": [
         "2",
@@ -482,11 +482,11 @@
       "answerModeTag": "Choose · 고르기",
       "label": "11",
       "type": "mc",
-      "promptEn": "Jinho (A) ________ takes the subway to school.\nMy uncle works (B) ________ every day. He is always tired.\n① hard – hard\n② hard – hardly\n③ hardly – hardly\n④ hardly – hard\n⑤ hardly – hards",
+      "promptEn": "• Jinho (A) ________ takes the subway to school.\n• My uncle works (B) ________ every day. He is always tired.\n① hard – hard\n② hardly – hardly\n③ hard – hardly\n④ hardly – hard\n⑤ hardly – hards",
       "choices": [
         "hard – hard",
-        "hard – hardly",
         "hardly – hardly",
+        "hard – hardly",
         "hardly – hard",
         "hardly – hards"
       ],
@@ -525,14 +525,14 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "13",
       "type": "mc",
-      "promptEn": "A: Many students don't get sleep ① enough. It's becoming a big problem.\nB: What happens when they don't sleep ② well?\nA: They can't focus in class.\nA: Do you have any ③ useful advice for the students?\nB: They should go to bed ④ early and get a ⑤ deeply sleep.",
+      "promptEn": "A: Many students don't get ① <u>sleep enough</u>. It's becoming a big problem. What happens when they don't sleep ② <u>well</u>?\nB: They can't focus in class.\nA: Do you have any ③ <u>useful</u> advice for the students?\nB: They should go to bed ④ <u>early</u> and get a ⑤ <u>deeply</u> sleep.",
       "accept": [
         "1|5",
         "5|1"
       ],
       "select": "multi",
       "choices": [
-        "enough",
+        "sleep enough",
         "well",
         "useful",
         "early",
@@ -549,7 +549,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "14",
       "type": "mc",
-      "promptEn": "① Few kids play in the playground on a rainy day.\n② He found strange something in the book.\n③ Much students didn't attend the class yesterday.\n④ A number of students has bad eyesight.\n⑤ The young usually has interest in fashion.\n⑥ Samuel is carrying a three-kilogram box.\n① 1개  ② 2개  ③ 3개  ④ 4개  ⑤ 없음",
+      "promptEn": "ⓐ Few kids play in the playground on a rainy day.\nⓑ He found strange something in the book.\nⓒ Much students didn't attend the class yesterday.\nⓓ A number of students has bad eyesight.\nⓔ The young usually has interest in fashion.\nⓕ Samuel is carrying a three-kilogram box.\n① 1개  ② 2개  ③ 3개  ④ 4개  ⑤ 없음",
       "choices": [
         "1개",
         "2개",
@@ -572,7 +572,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "15",
       "type": "mc",
-      "promptEn": "① The Chinese class was very hard.\n② Jane spent near all day in the library.\n③ The theater has seats enough for us.\n④ There are many highly buildings in the city.\n⑤ We had better not eat something lately at night.",
+      "promptEn": "① The Chinese class was very <u>hard</u>.\n② Jane spent <u>near</u> all day in the library.\n③ The theater has <u>seats enough</u> for us.\n④ There are many <u>highly</u> buildings in the city.\n⑤ We had better not eat something <u>lately</u> at night.",
       "choices": [
         "The Chinese class was very hard.",
         "Jane spent near all day in the library.",
