@@ -45,8 +45,9 @@
       "type": "sentence",
       "promptEn": "그가 어제 창문을 깼니?\n(the window, break)\n→ ________ yesterday?",
       "accept": [
+        "Did he break the window",
         "Did he break the window?",
-        "Did he break the window"
+        "Did he break the window yesterday?"
       ]
     },
     {
@@ -60,6 +61,8 @@
       "type": "sentence",
       "promptEn": "Sally는 어젯밤에 만화책을 읽지 않았다.\n(read, the comic book)\n→ Sally ________ last night.",
       "accept": [
+        "didn't read the comic book",
+        "did not read the comic book",
         "Sally didn't read the comic book last night.",
         "Sally did not read the comic book last night."
       ]
@@ -75,8 +78,8 @@
       "type": "sentence",
       "promptEn": "그들은 어젯밤에 TV로 농구 경기를 봤니?\n(they, watch)\n→ ________ the basketball game on TV last night?",
       "accept": [
-        "Did they watch the basketball game on TV last night?",
-        "Did they watch"
+        "Did they watch",
+        "Did they watch the basketball game on TV last night?"
       ]
     },
     {
@@ -90,6 +93,8 @@
       "type": "sentence",
       "promptEn": "Mary는 어제 숙제를 하지 않았다.\n(her homework, do)\n→ Mary ________ yesterday.",
       "accept": [
+        "didn't do her homework",
+        "did not do her homework",
         "Mary didn't do her homework yesterday.",
         "Mary did not do her homework yesterday."
       ]
@@ -105,6 +110,8 @@
       "type": "sentence",
       "promptEn": "나는 지난 주말에 내 방을 청소하지 않았다.\n(clean, my room)\n→ I ________ last weekend.",
       "accept": [
+        "didn't clean my room",
+        "did not clean my room",
         "I didn't clean my room last weekend.",
         "I did not clean my room last weekend."
       ]
@@ -120,8 +127,8 @@
       "type": "sentence",
       "promptEn": "너는 오늘 아침에 버스 정류장에서 Nancy를 만났니?\n(you, meet)\n→ ________ Nancy at the bus stop this morning?",
       "accept": [
-        "Did you meet Nancy at the bus stop this morning?",
-        "Did you meet"
+        "Did you meet",
+        "Did you meet Nancy at the bus stop this morning?"
       ]
     },
     {
@@ -135,6 +142,8 @@
       "type": "sentence",
       "promptEn": "나는 어제 그의 이름을 기억하지 못했다.\n(remember, his name)\n→ I ________ yesterday.",
       "accept": [
+        "didn't remember his name",
+        "did not remember his name",
         "I didn't remember his name yesterday.",
         "I did not remember his name yesterday."
       ]
