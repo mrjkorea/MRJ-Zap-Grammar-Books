@@ -56,7 +56,6 @@
       "type": "sentence",
       "promptEn": "Jones 씨는 우리에게 저녁 식사를 요리해 주셨다.\n(cooked / us / for / dinner)\n→ Mr. Jones __________________________.",
       "accept": [
-        "Mr. Jones cooked us dinner.",
         "Mr. Jones cooked dinner for us."
       ]
     },
@@ -85,8 +84,7 @@
       "type": "sentence",
       "promptEn": "우리 할머니는 항상 아이들에게 재미있는 이야기를 들려주신다.\n(children / tells / interesting stories / to)\n→ My grandma always __________________________.",
       "accept": [
-        "My grandma always tells interesting stories to children.",
-        "My grandma always tells children interesting stories."
+        "My grandma always tells interesting stories to children."
       ]
     }
   ]
