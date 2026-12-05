@@ -43,7 +43,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D1",
       "type": "sentence",
-      "promptEn": "Where is the fire station? (the fire station)",
+      "promptEn": "소방서는 어디에 있니? (the fire station)\n→ ________ ________ ________ ________ ________?",
       "accept": [
         "Where is the fire station?"
       ]
@@ -57,7 +57,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D2",
       "type": "sentence",
-      "promptEn": "How much does it weigh? (weigh)",
+      "promptEn": "그것은 무게가 얼마나 많이 나가니? (weigh)\n→ ________ ________ ________ ________ ________?",
       "accept": [
         "How much does it weigh?"
       ]
@@ -71,8 +71,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D3",
       "type": "sentence",
-      "promptEn": "What will you do this afternoon? (do)",
+      "promptEn": "너는 오늘 오후에 무엇을 할 거니? (do)\n→ ________ ________ ________ ________ this afternoon?",
       "accept": [
+        "What will you do",
         "What will you do this afternoon?"
       ]
     },
@@ -85,8 +86,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D4",
       "type": "sentence",
-      "promptEn": "Which subject do you like, social studies or science? (subject, like)",
+      "promptEn": "너는 사회와 과학 중 어느 과목을 좋아하니? (subject, like)\n→ ________ ________ ________ ________, social studies or\nscience?",
       "accept": [
+        "Which subject do you like",
         "Which subject do you like, social studies or science?"
       ]
     },
@@ -99,8 +101,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D5",
       "type": "sentence",
-      "promptEn": "Why did you go to bed early yesterday? (go to bed)",
+      "promptEn": "너는 왜 어제 일찍 잠자리에 들었니? (go to bed)\n→ ________ ________ ________ early\nyesterday?",
       "accept": [
+        "Why did you go to bed",
         "Why did you go to bed early yesterday?"
       ]
     },
@@ -113,7 +116,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D6",
       "type": "sentence",
-      "promptEn": "Whose wallet is that? (wallet)",
+      "promptEn": "이것은 누구의 지갑이니? (wallet)\n→ ________ ________ ________?",
       "accept": [
         "Whose wallet is that?"
       ]
@@ -127,7 +130,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D7",
       "type": "sentence",
-      "promptEn": "When did the movie end? (the movie, end)",
+      "promptEn": "영화는 언제 끝났니? (the movie, end)\n→ ________ ________ ________ ________?",
       "accept": [
         "When did the movie end?"
       ]
