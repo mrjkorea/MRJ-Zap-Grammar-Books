@@ -1,0 +1,134 @@
+{
+ "bookId": "chunilmun-grammar-3",
+ "bookTitle": "천일문 GRAMMAR LEVEL 3",
+ "appName": "천일문 Grammar 3",
+ "practiceId": "cm3:c11:u2-chk",
+ "title": "Check Up",
+ "subtitle": "시제 일치 Check Up · POINT 5·6 (p. 156)",
+ "pages": "156",
+ "timerMinutes": 15,
+ "unitId": "chapter-11",
+ "unitTitle": "Chapter 11 — 일치와 화법",
+ "sectionsVersion": 3,
+ "introKo": "이 연습은 Section A 2문항(고르기), Section B 2문항(고르기)으로 되어 있어요.",
+ "sections": [
+  {
+   "id": "A",
+   "title": "Section A",
+   "instructionKo": "주어진 우리말과 일치하도록 빈칸에 들어갈 알맞은 말을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "주어진 우리말과 일치하도록 빈칸에 들어갈 알맞은 말을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "B",
+   "title": "Section B",
+   "instructionKo": "다음 중 어법상 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 어법상 알맞은 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "1",
+    "2"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "a01",
+   "section": "A",
+   "sectionTitle": "Section A",
+   "sectionInstructionKo": "주어진 우리말과 일치하도록 빈칸에 들어갈 알맞은 말을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "1",
+   "type": "mc",
+   "promptEn": "I know that the story [is / was] true.",
+   "accept": [
+    "2",
+    "②",
+    "was"
+   ],
+   "choices": [
+    "is",
+    "was"
+   ],
+   "promptKo": "나는 그 이야기가 사실이었다는 것을 안다.",
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "a02",
+   "section": "A",
+   "sectionTitle": "Section A",
+   "sectionInstructionKo": "주어진 우리말과 일치하도록 빈칸에 들어갈 알맞은 말을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "2",
+   "type": "mc",
+   "promptEn": "I heard that your sister [becomes / had become] a singer.",
+   "accept": [
+    "2",
+    "②",
+    "had become"
+   ],
+   "choices": [
+    "becomes",
+    "had become"
+   ],
+   "promptKo": "나는 네 누나가 가수가 되었다는 것을 들었다.",
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "b01",
+   "section": "B",
+   "sectionTitle": "Section B",
+   "sectionInstructionKo": "다음 중 어법상 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "1",
+   "type": "mc",
+   "promptEn": "Adam knew that Seoul [is / was] the capital of Korea.",
+   "accept": [
+    "2",
+    "②",
+    "was"
+   ],
+   "choices": [
+    "is",
+    "was"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "b02",
+   "section": "B",
+   "sectionTitle": "Section B",
+   "sectionInstructionKo": "다음 중 어법상 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "2",
+   "type": "mc",
+   "promptEn": "We know that the Wright brothers [invent / invented] the airplane in 1903.",
+   "accept": [
+    "2",
+    "②",
+    "invented"
+   ],
+   "choices": [
+    "invent",
+    "invented"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  }
+ ]
+}

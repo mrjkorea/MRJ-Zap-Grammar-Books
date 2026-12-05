@@ -313,14 +313,14 @@
    "accept": [
     "5",
     "⑤",
-    "Both Jina and Tom ______ polite to the elderly."
+    "Both Jina and Tom ________________ polite to the elderly."
    ],
    "choices": [
-    "Mathematics ______ widely used around us.",
-    "Half of the money ______ donated to charity.",
-    "Collecting pretty dishes ______ Jane's hobby.",
-    "The number of students in my class ______ 22.",
-    "Both Jina and Tom ______ polite to the elderly."
+    "Mathematics ________________ widely used around us.",
+    "Half of the money ________________ donated to charity.",
+    "Collecting pretty dishes ________________ Jane's hobby.",
+    "The number of students in my class ________________ 22.",
+    "Both Jina and Tom ________________ polite to the elderly."
    ],
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   },
@@ -393,14 +393,14 @@
    "accept": [
     "4",
     "④",
-    "Lucas said to his mother, \"I will be home by seven.\" — Lucas told his mother he will be home by seven."
+    "Lucas said to his mother, \"I will be home by seven.\"\n— Lucas told his mother he will be home by seven."
    ],
    "choices": [
-    "The man said to me, \"Press the button.\" — The man told me to press the button.",
-    "She said, \"I am going to the store now.\" — She said she was going to the store then.",
-    "The clerk said to me, \"Do you like these shoes?\" — The clerk asked me if I liked those shoes.",
-    "Lucas said to his mother, \"I will be home by seven.\" — Lucas told his mother he will be home by seven.",
-    "Ashley said to her brother, \"I want to play with you.\" — Ashley told her brother she wanted to play with him."
+    "The man said to me, \"Press the button.\"\n— The man told me to press the button.",
+    "She said, \"I am going to the store now.\"\n— She said she was going to the store then.",
+    "The clerk said to me, \"Do you like these shoes?\"\n— The clerk asked me if I liked those shoes.",
+    "Lucas said to his mother, \"I will be home by seven.\"\n— Lucas told his mother he will be home by seven.",
+    "Ashley said to her brother, \"I want to play with you.\"\n— Ashley told her brother she wanted to play with him."
    ],
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   },
@@ -417,14 +417,14 @@
    "accept": [
     "3",
     "③",
-    "Jenny said out loud, \"I know the password!\" — Jenny said out loud that I knew the password."
+    "Jenny said out loud, \"I know the password!\"\n— Jenny said out loud that I knew the password."
    ],
    "choices": [
-    "I said to the girl, \"Can you help me?\" — I asked the girl if she could help me.",
-    "Dad said to me, \"Never lose confidence.\" — Dad advised me never to lose confidence.",
-    "Jenny said out loud, \"I know the password!\" — Jenny said out loud that I knew the password.",
-    "Mr. Brown said to me, \"You need more practice.\" — Mr. Brown told me I needed more practice.",
-    "The teacher said to me, \"Why were you absent yesterday?\" — The teacher asked me why I had been absent the previous day."
+    "I said to the girl, \"Can you help me?\"\n— I asked the girl if she could help me.",
+    "Dad said to me, \"Never lose confidence.\"\n— Dad advised me never to lose confidence.",
+    "Jenny said out loud, \"I know the password!\"\n— Jenny said out loud that I knew the password.",
+    "Mr. Brown said to me, \"You need more practice.\"\n— Mr. Brown told me I needed more practice.",
+    "The teacher said to me, \"Why were you absent yesterday?\"\n— The teacher asked me why I had been absent the previous day."
    ],
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   },
@@ -437,7 +437,7 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "11",
    "type": "fill",
-   "promptEn": "(number, watch, be, people)\n→ ________________ the fireworks.",
+   "promptEn": "다수의 사람들이 불꽃놀이를 구경하고 있다. (number, watch, be, people)\n→ ________________ the fireworks.",
    "accept": [
     "A number of people are watching"
    ],
@@ -454,7 +454,7 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "12",
    "type": "fill",
-   "promptEn": "(the juice, a third, be, spill, of)\n→ ________________ on the table.",
+   "promptEn": "주스의 3분의 1이 테이블에 엎질러졌다. (the juice, a third, be, spill, of)\n→ ________________ on the table.",
    "accept": [
     "A third of the juice was spilled",
     "A third of the juice was spilt"
@@ -472,7 +472,7 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "13",
    "type": "fill",
-   "promptEn": "(learn, the Moon, that, go around)\n→ ________________ the Earth.",
+   "promptEn": "우리는 달이 지구 주위를 돈다는 것을 배웠다. (learn, the Moon, that, go around)\n→ ________________ the Earth.",
    "accept": [
     "We learned that the Moon goes around"
    ],
@@ -489,12 +489,18 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "14",
    "type": "fill",
-   "promptEn": "The United States ⓐ have interesting history and culture. Many people know that this country ⓑ be discovered by Columbus in 1492. Today, about two-thirds of its land ⓒ be used for farming. Also, a number of Americans ⓓ be proud of their diverse culture.\nⓐ ________________\nⓑ ________________\nⓒ ________________\nⓓ ________________",
+   "promptEn": "The United States ⓐ <u>have</u> interesting history and culture. Many people know that this country ⓑ <u>be</u> discovered by Columbus in 1492. Today, about two-thirds of its land ⓒ <u>be</u> used for farming. Also, a number of Americans ⓓ <u>be</u> proud of their diverse culture.\nⓐ ________________\nⓑ ________________\nⓒ ________________\nⓓ ________________",
    "accept": [
     "has|was|is|are"
    ],
    "blanks": 4,
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "blankPartLabels": [
+    "ⓐ",
+    "ⓑ",
+    "ⓒ",
+    "ⓓ"
+   ]
   },
   {
    "id": "q15",
@@ -531,7 +537,7 @@
    "type": "sentence",
    "promptEn": "The police officer said to him, \"Are you living here?\" (ask, if)\n→ ________________",
    "accept": [
-    "The police officer asked him if he was living there."
+    "The police officer asked him if he was living there"
    ],
    "blanks": 1,
    "hintKo": "문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)"
@@ -547,7 +553,7 @@
    "type": "sentence",
    "promptEn": "Amy said to her friend, \"Don't be nervous.\" (tell, not)\n→ ________________",
    "accept": [
-    "Amy told her friend not to be nervous."
+    "Amy told her friend not to be nervous"
    ],
    "blanks": 1,
    "hintKo": "문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)"
@@ -563,7 +569,7 @@
    "type": "sentence",
    "promptEn": "Daniel said to me, \"Where are you going tomorrow?\" (ask, the next day)\n→ ________________",
    "accept": [
-    "Daniel asked me where I was going the next day."
+    "Daniel asked me where I was going the next day"
    ],
    "blanks": 1,
    "hintKo": "문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)"
@@ -601,12 +607,12 @@
    "answerModeTag": "Full sentence · 문장 전체",
    "label": "20",
    "type": "sentence",
-   "promptEn": "<조건>\n• 명사절을 이끄는 접속사 whether로 시작할 것\n• be동사는 축약형으로 쓸 것\n• the plan, succeed, certain을 사용하여 일곱 단어로 쓸 것\n→ ________________",
+   "promptEn": "→ ________________",
    "accept": [
-    "Whether the plan will succeed isn't certain."
+    "Whether the plan will succeed isn't certain"
    ],
    "blanks": 1,
-   "promptKo": "그 계획이 성공할지는 확실하지 않다.",
+   "promptKo": "그 계획이 성공할지는 확실하지 않다.\n<조건> 명사절을 이끄는 접속사 whether로 시작할 것. be동사는 축약형으로 쓸 것. the plan, succeed, certain을 사용하여 일곱 단어로 쓸 것.",
    "hintKo": "문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)"
   },
   {
@@ -622,14 +628,14 @@
    "accept": [
     "3",
     "③",
-    "③ were living"
+    "were living"
    ],
    "choices": [
-    "① were watching",
-    "② had been a fire",
-    "③ were living",
-    "④ were okay",
-    "⑤ had been little damage"
+    "were watching",
+    "had been",
+    "were living",
+    "were okay",
+    "had been little damage"
    ],
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   }
