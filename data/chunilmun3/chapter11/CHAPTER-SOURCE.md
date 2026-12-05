@@ -27,12 +27,12 @@ Workbook scans. Printed p. 90 is filed under `wb10/p-257.jpg`; the header is Cha
 
 | Scan | Printed page | What is on it |
 | --- | --- | --- |
-| wb10/p-257.jpg | 90 | Unit 1 sections A–B. |
-| wb11/p-258.jpg | 91 | Unit 1 sections C–D. Header: 정답 및 해설 p.64. |
-| wb11/p-259.jpg | 92 | Unit 2 sections A–B. |
-| wb11/p-260.jpg | 93 | Unit 2 sections C–D. |
-| wb11/p-261.jpg | 94 | Unit 3 sections A–B. |
-| wb11/p-262.jpg | 95 | Unit 3 sections C–D. |
+| wb10/p-257.jpg | 90 | Unit 1 sections A 1–10, B 1–10. |
+| wb11/p-258.jpg | 91 | Unit 1 sections C 1–10, D 1–5. Header: 정답 및 해설 p.64. |
+| wb11/p-259.jpg | 92 | Unit 2 sections A 1–8, B 1–6. |
+| wb11/p-260.jpg | 93 | Unit 2 sections C 1–5, D 1–5. Header: 정답 및 해설 p.65. |
+| wb11/p-261.jpg | 94 | Unit 3 sections A 1–6, B 1–6. |
+| wb11/p-262.jpg | 95 | Unit 3 sections C 1–6, D 1–5. Header: 정답 및 해설 p.65. |
 | wb11/p-263.jpg | 96 | Workbook Chapter Test 1–7. |
 | wb11/p-264.jpg | 97 | Workbook Chapter Test 8–13. Header: 정답 및 해설 p.66. |
 | wb11/p-265.jpg | 98 | Chapter 12 workbook. Not chapter 11. |
@@ -43,35 +43,31 @@ Student-book answers: `k-305.jpg` (정답 및 해설 p.31), `k-306.jpg` (p.32), 
 
 The answer line on k-307 is: 1 ②, 2 ④, 3 ⑤, 4 ④, 5 ⑤, 6 ④, 7 were, was, 8 is, are, 9 ④, 10 ③, 11 A number of people are watching, 12 A third of the juice was spilled[spilt], 13 We learned that the Moon goes around, 14 ⓐ has ⓑ was ⓒ is ⓓ are, 15 ①, 16–18 the full sentences printed there, 19 ④, 20 Whether the plan will succeed isn't certain, 21 ③.
 
-Workbook answers are not in this scan. The workbook pages point at 정답 및 해설 p.64 and p.66. The last key image, `k-330.jpg`, is 정답 및 해설 p.57 and is still an earlier chapter (명사절을 이끄는 접속사).
+Workbook answers: `k-337.jpg` (정답 및 해설 p.64, Chapter 11 header, Unit 01), `k-338.jpg` (p.65, Unit 02 and Unit 03), `k-339.jpg` (p.66, workbook Chapter Test). `k-340.jpg` is Chapter 12.
+
+The workbook Chapter Test answer bar on k-339 is: 1 ②, 2 ④, 3 ②, 4 ④, 5 ④, 6 have, has, 7 plays, play, 8 ⑤, 9 The number of honeybees is decreasing, 10 ④, 11 She told me that she would go to the dentist the next day, 12 He advised me to read the newspaper everyday, 13 ②. The explanations on the same page confirm 1 (is / are), 3 (catches), 4 (would become), 5 (she could … there), 10 (④ is the sentence that is not corrected), and 13 (ⓒ and ⓓ).
 
 ## Item count
 
-100 items written.
+195 items in the JSON.
 
-- Unit exercises: 55 (Unit 1 A9 B7 C7, Unit 2 A6 B5 C5, Unit 3 A6 B5 C5).
-- Chapter Test: 21.
-- Grammar-page Check Ups: 24 (Unit 1: 13 on pp. 153–154, Unit 2: 4 on p. 156, Unit 3: 7 on pp. 158–159). These are separate `c11-uK-chk.json` files because the unit-exercise letters A–C are already the Unit Exercise.
+- Student book 100: Unit exercises 55 (Unit 1 A9 B7 C7, Unit 2 A6 B5 C5, Unit 3 A6 B5 C5), Chapter Test 21, Check Ups 24.
+- Workbook 95: Unit 1 A10 B10 C10 D5, Unit 2 A8 B6 C5 D5, Unit 3 A6 B6 C6 D5, workbook Chapter Test 13.
+
+`accept[0]` is the printed key. A bracket in the key is an alternate: `had won[won]`, `had been[was]`, `the next[following] day`, `if[whether]`. Multiple choice also stores the digit and the circled number. Two blanks that the key separates with a comma are one box each (`have|has`, `she needed|her`).
 
 ## Kept as printed
 
-- Unit 2 C4: “The guide told that Munch” and italic “The scream”.
+- Unit 2 C4 (student book): “The guide told that Munch” and italic “The scream”.
 - p. 154 Check Up 1: “been already completed”.
 - Chapter Test 15: “Fourty dollars”.
-- Key brackets are alternate accepts: if / whether, the next day / the following day, spilled / spilt.
-- Test 7 and 8: the key prints the wrong word and the correction (`were, was` and `is, are`) on the two blanks.
+- Workbook Unit 1 D4 ends “on her weather.” The key phrase is `Whether the event will be canceled depends`.
+- Workbook Unit 2 C1 key is `had won[won]`. The underlined word on the page is `win`.
+- Workbook Unit 2 D5 key is `exercises` (present) after “Mark said that”.
+- Workbook Unit 3 A has two bracket pairs on A1, A2, A4, A5, and A6. Each pair is its own choice. A3 is one pair.
+- Workbook test 12 keeps the printed one-word `everyday`.
+- Workbook test 13 choice ⑤ is `ⓐ, ⓕ`. The keyed pair is `ⓒ, ⓓ` (②).
 
-## Skipped — workbook, key page not in the scan
+## Skipped
 
-No workbook JSON was written. Guessing these answers is not allowed. Printed page, then the item labels.
-
-- p. 90: A1–A10, B1–B10.
-- p. 91: C1–C10, D1–D5.
-- p. 92: A1–A8, B1–B6.
-- p. 93: C1–C5, D1–D5.
-- p. 94: A1–A6, B1–B6.
-- p. 95: C1–C6, D1–D5.
-- p. 96: Chapter Test 1–7.
-- p. 97: Chapter Test 8–13.
-
-95 workbook items skipped. The missing key pages are 정답 및 해설 p.64 and p.66.
+No workbook item was skipped. Grammar-page Check Ups stay in the existing `c11-uK-chk.json` files and were not rewritten here.
