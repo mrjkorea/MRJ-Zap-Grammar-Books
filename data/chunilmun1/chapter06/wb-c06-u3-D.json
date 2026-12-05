@@ -43,10 +43,11 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D1",
       "type": "sentence",
-      "promptEn": "Your car is too old. You ________ (need / one / new / a)",
+      "promptEn": "당신의 차는 너무 낡았습니다. 새것이 필요합니다. (need / one / new / a)\n→ Your car is too old. You ________.",
       "accept": [
+        "I need a new one.",
         "You need a new one.",
-        "You need a new car."
+        "need a new one."
       ]
     },
     {
@@ -58,7 +59,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D2",
       "type": "sentence",
-      "promptEn": "(have / ID cards / have to / everyone)",
+      "promptEn": "모든 사람은 신분증을 소지해야 한다. (have / ID cards / have to / everyone)\n→ ________.",
       "accept": [
         "Everyone has to have ID cards."
       ]
@@ -72,7 +73,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D3",
       "type": "sentence",
-      "promptEn": "These flowers are pretty. ________ (buy / some / will / I)",
+      "promptEn": "이 꽃들은 예뻐. 나는 몇 송이 살 거야. (buy / some / will / I)\n→ These flowers are pretty. ________.",
       "accept": [
         "I will buy some.",
         "I'll buy some."
@@ -87,7 +88,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D4",
       "type": "sentence",
-      "promptEn": "These cups are dirty. ________? (clean / do / one / have / you)",
+      "promptEn": "이 컵들은 더럽네요. 깨끗한 것을 있으세요? (clean / do / one / have / you)\n→ These cups are dirty. ________?",
       "accept": [
         "Do you have clean ones?"
       ]
@@ -101,7 +102,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D5",
       "type": "sentence",
-      "promptEn": "(story / believe / nobody / her)",
+      "promptEn": "아무도 그녀의 이야기를 믿지 않는다. (story / believe / nobody / her)\n→ ________.",
       "accept": [
         "Nobody believes her story."
       ]
@@ -115,8 +116,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D6",
       "type": "sentence",
-      "promptEn": "I ________ (have / plans / any / don't / today)",
+      "promptEn": "나는 오늘 전혀 계획이 없다. (have / plans / any / don't / today)\n→ I ________.",
       "accept": [
+        "don't have any plans today",
         "I don't have any plans today.",
         "I do not have any plans today."
       ]
@@ -130,7 +132,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D7",
       "type": "sentence",
-      "promptEn": "________ (something / there / in my shoe / be). It's uncomfortable.",
+      "promptEn": "내 신발 안에 무언가 있어. 불편해. (something / there / in my shoe / be)\n→ ________. It's uncomfortable.",
       "accept": [
         "There is something in my shoe.",
         "There's something in my shoe."
