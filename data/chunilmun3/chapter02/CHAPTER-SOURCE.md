@@ -1,88 +1,73 @@
 # Chapter 02 — 조동사
 
-Workbook practices are built from the printed pages and the book's answer key.
-The student-book exercises are not in the JSON. Their answer key is not in the supplied images.
+Student-book exercises were read from the page images and answered from the book's own key. The workbook JSON was already in this folder and was not rewritten.
 
-## Printed pages used
+## Printed pages
 
-Student book `data/chunilmun3/_src/ch02/` (opened page by page; the printed page is the corner number):
-
-| Image | Printed page | What is on it |
-| --- | --- | --- |
-| p-013.jpg | 23 | Grammar points only (should, used to, 조동사+have p.p.). No scored items. |
-| p-014.jpg | 24 | Unit 1 can/may/will, POINT 1, two check-ups |
-| p-015.jpg | 25 | POINT 2 may, POINT 3 will, two check-ups |
-| p-016.jpg | 26 | Unit 1 exercise A–C |
-| p-017.jpg | 27 | POINT 4 must/have to, POINT 5 should, two check-ups |
-| p-018.jpg | 28 | Unit 2 exercise A–C |
-| p-019.jpg | 29 | had better / used to, two check-ups |
-| p-020.jpg | 30 | Unit 3 exercise A–C |
-| p-021.jpg | 31 | 조동사+have p.p., two check-ups |
-| p-022.jpg | 32 | Unit 4 exercise A–C |
-| p-023.jpg | 33 | Chapter Test 1–7 |
-| p-024.jpg | 34 | Chapter Test 8–14 |
-| p-025.jpg | 35 | Chapter Test 15–21 |
-| p-026.jpg | 36 | Chapter 03 수동태 begins. Not used. |
-
-Workbook:
+Student book `data/chunilmun3/_src/ch02/`. The file name is the PDF page. `pages` in the JSON is the printed number in the corner.
 
 | Image | Printed page | What is on it |
 | --- | --- | --- |
-| `_src/wb01/p-175.jpg` | 8 | Chapter 02 Unit 01 A–B. Filed under wb01; it is this chapter. |
-| `_src/wb02/p-176.jpg` | 9 | Unit 01 C–D |
-| p-177.jpg | 10 | Unit 02 A–B |
-| p-178.jpg | 11 | Unit 02 C–D |
-| p-179.jpg | 12 | Unit 03 A–B |
-| p-180.jpg | 13 | Unit 03 C–D |
-| p-181.jpg | 14 | Unit 04 A–B |
-| p-182.jpg | 15 | Unit 04 C–D |
-| p-183.jpg | 16 | Chapter Test 1–7 |
-| p-184.jpg | 17 | Chapter Test 8–14 |
-| p-185.jpg | 18 | Chapter 03 workbook. Not used. |
+| p-013.jpg | 23 | Grammar summary only (should, had better, used to, 조동사+have p.p., examples 690–702). No scored items. |
+| p-014.jpg | 24 | Unit 1 can/may/will, POINT 1. Check Up 1 (4), Check Up 2 (2). |
+| p-015.jpg | 25 | POINT 2 may, one meaning item. POINT 3 will/would, two word-order items. |
+| p-016.jpg | 26 | Unit 1 exercise A 7, B 4, C 5. |
+| p-017.jpg | 27 | Unit 2 must/have to/should. POINT 4 and POINT 5, one check-up each. |
+| p-018.jpg | 28 | Unit 2 exercise A 6, B 3, C 5. |
+| p-019.jpg | 29 | Unit 3 had better / used to / would. Two check-ups, two items each. |
+| p-020.jpg | 30 | Unit 3 exercise A 9, B 4, C 5. |
+| p-021.jpg | 31 | Unit 4 조동사+have p.p. Two check-ups, three items each. |
+| p-022.jpg | 32 | Unit 4 exercise A 6, B 4, C 6. |
+| p-023.jpg | 33 | Chapter Test 1–7. |
+| p-024.jpg | 34 | Chapter Test 8–14. |
+| p-025.jpg | 35 | Chapter Test 15–21. |
+| p-026.jpg | (Chapter 03) | 수동태 begins. Not this chapter. |
 
-## Key pages used
+Check-ups are not lettered on the page. They are the files after C: Unit 1 D–G, Units 2–4 D–E. The printed numbers stay 1, 2, 3. Unit exercises keep the letters A1, B1, C1.
 
-`_src/_keys/` starts at `k-285.jpg`, footer 정답 및 해설 11. That page is already the student-book key for a later chapter (to-infinitive, student-book exercise around p. 55). Student-book keys for chapters 1–3 would be 해설 1–10, PDF pages 275–284, and those images are not in the folder.
+Grey `<보기>` cards that are not scored: Chapter Test 17 (`My mom used to work as a teacher.`) is `exampleCount: 1`. The word-bank boxes and the sentence the student has to interpret are the item, not an example.
 
-Chapter 02 workbook key, header `Chapter 02 조동사`:
+Workbook pages and counts are unchanged from the earlier build: printed workbook pp. 8–17, 105 items, keys `k-314.jpg`–`k-316.jpg`.
 
-- `k-314.jpg` (해설 41) — WB Unit 01 p. 8–9 and Unit 02 p. 10–11
-- `k-315.jpg` (해설 42) — WB Unit 03 p. 12–13, Unit 04 p. 14–15, Chapter Test answer line
-- `k-316.jpg` (해설 43) — Chapter Test explanations through item 14, then Chapter 03
+## Key pages
 
-Every workbook `accept[0]` is the phrase printed in those gray answer boxes. Bracketed forms in the key (`cannot[can't]`, `You will[You'll]`, `shouldn't[should not]`, `do not[don't]`) are both accepted.
+Student-book answers for chapters 01–03 were added as `k-274.jpg`–`k-284.jpg`.
+
+| Image | What it is |
+| --- | --- |
+| k-274.jpg | Last page of a 총괄평가, not an answer key. Not used. |
+| k-275.jpg | 정답 및 해설 cover. |
+| k-276.jpg, k-277.jpg | Chapter 01. Not used for this chapter. |
+| k-278.jpg | Printed answer page 4. Chapter 02 starts. Unit 1 through exercise A. |
+| k-279.jpg | Printed answer page 5. Unit 1 B–C, Unit 2, Unit 3. |
+| k-280.jpg | Printed answer page 6. Unit 4 and the Chapter Test answer line (1–21), then 해설. |
+| k-281.jpg | 해설 for the rest of the test. No further answer line. |
+
+`k-285.jpg` and later are later chapters. They were not used for this student book.
+
+Every `accept[0]` is the phrase or choice printed in the gray answer box. A form in brackets is also accepted: Unit 2 A2 `don't have to` [`don't need to`, `need not`]; Unit 4 A6 `shouldn't have said` [`should not have said`]; Unit 4 Check Up 3 `should not have told` [`shouldn't have told`]; Test 12 `You had better drink less soda` [`You'd better drink less soda`].
 
 ## Item count
 
-Workbook JSON: **105** items.
+Student book: **106** items. No printed student item was skipped.
 
-- Unit 1: 8 + 4 + 5 + 5 = 22
-- Unit 2: 7 + 4 + 5 + 5 = 21
-- Unit 3: 8 + 6 + 6 + 6 = 26
-- Unit 4: 7 + 5 + 5 + 5 = 22
-- Chapter Test: 14
+- Unit 1: Check Up 4 + 2 + 1 + 2, exercise A 7, B 4, C 5 = 25
+- Unit 2: Check Up 1 + 1, exercise A 6, B 3, C 5 = 16
+- Unit 3: Check Up 2 + 2, exercise A 9, B 4, C 5 = 22
+- Unit 4: Check Up 3 + 3, exercise A 6, B 4, C 6 = 22
+- Chapter Test: 21
 
-Student book: **0** items written. See skips below.
+Workbook: **105** items, already in the `wb-c02-*.json` files. Not rewritten.
 
-## Skipped — student book (no answer key in the images)
+## Kept as printed
 
-The stems below were read on the page. No answer was guessed. Nothing was written for them.
-
-- p. 24 Check up 1 items 1–4; Check up 2 items 1–2
-- p. 25 POINT 2 check-up (the “We may see a rainbow” meaning item); POINT 3 check-up items 1–2
-- p. 26 Unit exercise A1–A7, B1–B4, C1–C5
-- p. 27 POINT 4 check-up (don't have to); POINT 5 check-up (shouldn't)
-- p. 28 Unit exercise A1–A6, B1–B3, C1–C5
-- p. 29 had better word-order items 1–2; used to rewrite items 1–2
-- p. 30 Unit exercise A1–A9, B1–B4, C1–C5
-- p. 31 modal-perfect choice items 1–3; should have p.p. items 1–3
-- p. 32 Unit exercise A1–A6, B1–B4, C1–C6
-- pp. 33–35 Chapter Test items 1–21
-
-## Ambiguities kept as printed
-
-- WB test 2 keeps “where she lives in now.”
-- WB test 12 keeps the error “used be” (no “to”). The key corrects it to `used to`.
-- WB Unit 04 C5 key line reads `shouldn't have told`.
-- WB Unit 01 A6 is “may not” with a lowercase m, not “May”.
-- p. 23 and the numbered grammar examples (673–) are exposition, not items.
+- POINT 2 check-up sentence is `after this rain`.
+- Unit 1 A7 underlines `might not able to enter`. The key corrects it to `be able to enter`.
+- Unit 1 A4 underlines `order`. The key is `to order`.
+- Unit 1 B says 모두 고르세요. The key is B1 ②·③, B2 ①·②, B3 ③, B4 ①·③.
+- Section C prints several short strokes and the key prints one phrase. The phrase is `accept[0]`. A second accept splits it across those strokes.
+- Unit 4 C4 key is the two blanks `might have` and `watched`, with `already` printed between them.
+- Test 8 ② Korean is `전에는 같은 방을 썼었다`.
+- Test 9 and 10 write one phrase on a line that wraps. One box.
+- Test 14–16 print `________ → ________`. The key is `will be, was`; `was used to, used to`; `should come, should have come`.
+- Odd printed English is kept: `his dish`, `will must`, `must have leave`, `should had`, `used to reading`, `may seen have`, `should have not`, `had better reading`, `because of a flu`.
