@@ -382,11 +382,11 @@
       "type": "mc",
       "promptEn": "다음 중 밑줄 친 부분이 어법상 알맞은 것을 고르세요.",
       "choices": [
-        "We decided [living] in a small town.",
-        "You need [take] a break for a while.",
-        "She practices [to play] golf every day.",
-        "The mechanic finished [to change] the tires.",
-        "They chose [to stay] in Italy for 5 more days."
+        "We [decided living] in a small town.",
+        "You [need take] a break for a while.",
+        "She [practices to play] golf every day.",
+        "The mechanic [finished to change] the tires.",
+        "They [chose to stay] in Italy for 5 more days."
       ],
       "accept": [
         "5",
@@ -428,11 +428,11 @@
       "type": "mc",
       "promptEn": "Lena decided (A) ________ French lessons. She won't give up (B) ________ French.",
       "choices": [
-        "taking / learning",
-        "taking / to learn",
-        "to take / learning",
-        "to take / to learn",
-        "to taking / learning"
+        "taking — learning",
+        "taking — to learn",
+        "to take — learning",
+        "to take — to learn",
+        "to taking — learning"
       ],
       "accept": [
         "3",
@@ -451,11 +451,11 @@
       "type": "mc",
       "promptEn": "A: How about (A) ________ tomorrow for our team project?\nB: Okay. Don't forget (B) ________ your laptop.",
       "choices": [
-        "meeting / bringing",
-        "meeting / to bring",
-        "to meet / bringing",
-        "to meet / to bring",
-        "meet / to bring"
+        "meeting — bringing",
+        "meeting — to bring",
+        "to meet — bringing",
+        "to meet — to bring",
+        "meet — to bring"
       ],
       "accept": [
         "2",
