@@ -219,9 +219,9 @@
     {
       "id": "23-24",
       "title": "[23–24]",
-      "instructionKo": "[23–24] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요.",
+      "instructionKo": "[23–24] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 틀린 말과 고친 말을 각각 쓰세요.",
       "directionKo": "[23–24] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
-      "ruleKo": "고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요.",
+      "ruleKo": "틀린 말과 고친 말을 각각 쓰세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 2,
@@ -378,7 +378,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "7",
       "type": "mc",
-      "promptEn": "① Your new scarf feels softly.\n② The pizza smells really deliciously.\n③ The towels on the table smelled roses.\n④ His voice sounded calmly.\n⑤ The baby looks sleepy.",
+      "promptEn": "① 너의 새 스카프는 부드럽게 느껴진다.\n→ Your new scarf feels softly.\n② 그 피자는 정말 맛있는 냄새가 난다.\n→ The pizza smells really deliciously.\n③ 테이블 위에 있는 그 수건들은 장미 같은 냄새가 났다.\n→ The towels on the table smelled roses.\n④ 그의 목소리는 평온하게 들렸다.\n→ His voice sounded calmly.\n⑤ 그 아기는 졸려 보인다.\n→ The baby looks sleepy.",
       "choices": [
         "Your new scarf feels softly.",
         "The pizza smells really deliciously.",
@@ -517,11 +517,12 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "13",
       "type": "sentence",
-      "promptEn": "① I went camping with my friend, Tom.\n② He cooked potato soup to me.\n③ It tasted really nice.\n④ We had a good time and felt happily.\n⑤ It was the best camping trip!\n→ (교정문)",
+      "promptEn": "① I went camping with my friend, Tom.\n② He cooked potato soup to me.\n③ It tasted really nice.\n④ We had a good time and felt happily.\n⑤ It was the best camping trip!\n________________________________\n________________________________",
       "accept": [
-        "He cooked potato soup for me.",
-        "He cooked me potato soup.",
-        "We had a good time and felt happy."
+        "He cooked potato soup for me. We had a good time and felt happy.",
+        "He cooked me potato soup. We had a good time and felt happy.",
+        "We had a good time and felt happy. He cooked potato soup for me.",
+        "We had a good time and felt happy. He cooked me potato soup."
       ]
     },
     {
@@ -533,7 +534,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "14",
       "type": "mc",
-      "promptEn": "Can I ask a favor (A) you? / He sent some books (B) his cousin.",
+      "promptEn": "Can I ask a favor (A)________ you?\nHe sent some books (B)________ his cousin.",
       "choices": [
         "to — for",
         "for — to",
@@ -556,7 +557,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "15",
       "type": "mc",
-      "promptEn": "Would you pass a pen (A) me? / She bought a scarf (B) her mom.",
+      "promptEn": "Would you pass a pen (A)________ me?\nShe bought a scarf (B)________ her mom.",
       "choices": [
         "to — for",
         "for — to",
@@ -607,7 +608,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "18",
       "type": "sentence",
-      "promptEn": "(sweet / tastes / the chocolate cake / too)\n→ ________________________________",
+      "promptEn": "그 초콜릿 케이크는 너무 단맛이 난다.\n(sweet / tastes / the chocolate cake / too)\n→ ________________________________",
       "accept": [
         "The chocolate cake tastes too sweet."
       ]
@@ -621,10 +622,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "19",
       "type": "sentence",
-      "promptEn": "(send / a gift box / did / me / to / you)\n→ ________________________________",
+      "promptEn": "네가 나에게 선물 상자를 보냈니?\n(send / a gift box / did / me / to / you)\n→ ________________________________",
       "accept": [
-        "Did you send a gift box to me?",
-        "Did you send me a gift box?"
+        "Did you send a gift box to me?"
       ]
     },
     {
@@ -636,7 +636,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "20",
       "type": "sentence",
-      "promptEn": "(basketball player / call / my / classmates / me / the best)\n→ ________________________________",
+      "promptEn": "우리 반 친구들은 나를 최고의 농구 선수라고 부른다.\n(basketball player / call / my / classmates / me / the best)\n→ ________________________________",
       "accept": [
         "My classmates call me the best basketball player."
       ]
@@ -650,7 +650,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "21",
       "type": "mc",
-      "promptEn": "다음 보기에서 고르세요.",
+      "promptEn": "① This drink tastes coffee.\n② The baby looks an angel.\n③ It sounds like a good idea.\n④ She became a great painter.\n⑤ I feel proudly of my country.",
       "accept": [
         "3|4",
         "4|3"
@@ -674,7 +674,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "22",
       "type": "mc",
-      "promptEn": "다음 보기에서 고르세요.",
+      "promptEn": "① Amy is a good doctor.\n② The soup tasted very sour.\n③ The boy got angrily at his friend.\n④ She felt like hungry after she woke up.\n⑤ This T-shirt doesn't look like small for me.",
       "accept": [
         "1|2",
         "2|1"
@@ -693,33 +693,33 @@
       "id": "q23",
       "section": "23-24",
       "sectionTitle": "[23–24]",
-      "sectionInstructionKo": "[23–24] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요.",
+      "sectionInstructionKo": "[23–24] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 틀린 말과 고친 말을 각각 쓰세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "23",
       "type": "fill",
-      "promptEn": "Regular exercise makes you health.",
-      "blanks": 1,
+      "promptEn": "Regular exercise makes you health.\n________ → ________",
+      "blanks": 2,
       "accept": [
-        "healthy"
+        "health|healthy"
       ],
-      "hintKo": "고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요."
+      "hintKo": "틀린 말과 고친 말을 각각 쓰세요."
     },
     {
       "id": "q24",
       "section": "23-24",
       "sectionTitle": "[23–24]",
-      "sectionInstructionKo": "[23–24] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요.",
+      "sectionInstructionKo": "[23–24] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 틀린 말과 고친 말을 각각 쓰세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "24",
       "type": "fill",
-      "promptEn": "I found the river very calmly.",
-      "blanks": 1,
+      "promptEn": "I found the river very calmly.\n________ → ________",
+      "blanks": 2,
       "accept": [
-        "calm"
+        "calmly|calm"
       ],
-      "hintKo": "고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요."
+      "hintKo": "틀린 말과 고친 말을 각각 쓰세요."
     },
     {
       "id": "q25",
@@ -730,10 +730,10 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "25",
       "type": "sentence",
-      "promptEn": "나는 내 남동생에게 축구공을 하나 사 주었다.\n(buy, a soccer ball, brother — 두 가지 문장)",
+      "promptEn": "나는 내 남동생에게 축구공을 하나 사 주었다.\n<조건>\n· buy, a soccer ball, brother라는 단어가 들어가게 쓸 것\n· 두 가지 문장으로 쓸 것\n· 필요한 경우 제시된 단어를 변형하여 쓸 것",
       "accept": [
-        "I bought my brother a soccer ball.",
-        "I bought a soccer ball for my brother."
+        "I bought my brother a soccer ball. I bought a soccer ball for my brother.",
+        "I bought a soccer ball for my brother. I bought my brother a soccer ball."
       ]
     }
   ],
