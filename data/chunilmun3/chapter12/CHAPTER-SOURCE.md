@@ -47,37 +47,43 @@ Chapter 12 in the answer key is `k-308.jpg` through `k-311.jpg` (the header on k
 - Test 19 (p. 175). Choices are ⓐ ⓑ ⓒ ⓓ ⓔ and a sixth circled label. On both the question and the key that sixth label reads as ①, after ⓔ, on the Jina sentence. The key line is `(1) ⓔ, was → did (2) ①, does played → did play`. The corrections are `did` and `did play`. `ⓕ` is also accepted for the sixth label because a circled f and a circled 1 are hard to tell apart at this scan size.
 - Unit 2 Section C key prints `None`, `not always`, `Neither`, `Not all`, with a capital where the word starts the sentence. The choices are the printed 보기 words `not all / none / not always / neither`.
 
-## Skipped — workbook, no answer key in k-285–k-330
+## Workbook pages
 
-Every workbook item below was read and then skipped. No answer was guessed.
+The workbook half was read after the student half. Answers are from the printed key. Nothing was guessed.
 
-Workbook Unit 1 sections A and B are on `wb11/p-265.jpg` (printed workbook p. 98). That image is filed under chapter 11. Sections C and D, Unit 2, and the workbook test are in `wb12`.
+| Image | Printed page | What is on it |
+| --- | --- | --- |
+| `wb11/p-265.jpg` | 98 | Unit 1 강조/도치, sections A and B. Filed under chapter 11. |
+| `wb12/p-266.jpg` | 99 | Unit 1 sections C and D. |
+| `wb12/p-267.jpg` | 100 | Unit 2 생략/동격/부정, sections A and B. |
+| `wb12/p-268.jpg` | 101 | Unit 2 sections C and D. |
+| `wb12/p-269.jpg` | 102 | Workbook Chapter Test 1–7. |
+| `wb12/p-270.jpg` | 103 | Workbook Chapter Test 8–12. |
 
-**Workbook p. 98** (`wb11/p-265.jpg`) — Unit 1 강조/도치
+## Workbook key pages
 
-- A1–A10, bracket choices: A1 Maria `[does / do]`; A2 `[is / was]` a backpack; A3 Paul `[does / did]`; A4 `[so / neither]`; A5 `Never [James is / is James]`; A6 Bill `[that / which]`; A7 `[so / neither]`; A8 dad `[what / that]`; A9 `Hardly [does he finish / finished he]`; A10 `[Friday / on Friday]`.
-- B1 Max came to Korea in 2012 for the first time.
-- B2 Greg will take a trip to Taiwan next weekend.
-- B3 A firefighter rescued the elderly man from the building.
-- B4 The subject was not clear on the scan. The readable line is “watered the flowers in the garden yesterday.”
-- B5 The movie made the actor popular all over the world.
-- B6 Cecil went to her cousin's wedding last month.
+Workbook chapters 08–12 and 총괄평가 2회/3회 are `k-331.jpg` through `k-344.jpg`. Chapter 12 is the header `Chapter 12 특수 구문` on `k-340.jpg`, continued on `k-341.jpg` (`Chapter Test` p.102). `k-342.jpg` is 총괄평가 3회, not this chapter.
 
-**Workbook p. 99** (`wb12/p-266.jpg`) — Unit 1 sections C and D
+- k-340: Unit 1 A–D (pp. 98–99) and Unit 2 A–C (pp. 100–101).
+- k-341: Unit 2 D (p. 101) and the workbook Chapter Test answer line plus explanations (pp. 102–103).
 
-- C1–C5 word order (follow the teacher’s advice; old photographs under the table; the cake looked tasty; Hardly … skip breakfast; Penny does like to go to the cinema).
-- D1–D6 sentence completion (sneakers; a walk in the park; a little boy on the playground; Never … grandmother; my sister helped me; my wallet on the subway).
+## Workbook item count
 
-**Workbook p. 100** (`wb12/p-267.jpg`) — Unit 2 sections A and B
+61 workbook items. No printed item was skipped.
 
-- A1–A8 mark the omission (actress / Alex / Henry / Marina / ready / Ethan / Sandra / Wendy).
-- B1–B6 underline the appositive (the news; his promise; Seoul; the idea; a thought; Alex).
+- `wb-c12-u1-A.json` 10, `wb-c12-u1-B.json` 6 (p. 98)
+- `wb-c12-u1-C.json` 5, `wb-c12-u1-D.json` 6 (p. 99)
+- `wb-c12-u2-A.json` 8, `wb-c12-u2-B.json` 6 (p. 100)
+- `wb-c12-u2-C.json` 4, `wb-c12-u2-D.json` 4 (p. 101)
+- `wb-c12-test.json` 12 (pp. 102–103)
 
-**Workbook p. 101** (`wb12/p-268.jpg`) — Unit 2 sections C and D
+The Unit 2 A 보기 (David eats healthy food and ∨ exercises regularly) is an example, not an item.
 
-- C1–C4 choose from `no / not every / not always / none`.
-- D1–D4 word order (children do not always listen; the thought of leaving for vacation; not all players can be a winner; not every book is interesting).
+## Workbook ambiguities
 
-**Workbook pp. 102–103** (`wb12/p-269.jpg`, `wb12/p-270.jpg`) — Chapter Test
-
-- 1–12. Choice items 1, 2, 5, 6, 7, 9, 10, 11. Written items 3, 4, 8, 12. All skipped with the rest of the workbook.
+- Unit 2 Section A (p. 100). The key prints a check (∨) at the omission, not the omitted words. `accept[0]` is that check-mark sentence. The words in parentheses on the question are also accepted in that spot, the same conversion the student book uses for this exercise. A7: the question has a comma after `year`; the key drops it. Both are accepted.
+- Keys printed as `that[which]`, `that[where]`, or `that[who]` (Unit 1 D1, D2, D5, D6, and test 3). `accept[0]` is the bracketed form. Each word alone is also accepted.
+- Unit 2 Section C. The key prints `Not every`, `None`, `not always`, `No`, with a capital where the word starts the blank. The 보기 is `no / not every / not always / none`.
+- Unit 2 Section D4 (p. 101). The printed stem is `I enjoys reading, but`.
+- Unit 2 Section B. The question underlines the head (`The news`, `promise`, `Seoul`, `the idea`, `a thought`, `Alex`). The key prints the appositive.
+- Chapter Test answer line on k-341: 1 ③, 2 ③·⑤, 3 `was at the bus stop that[where]`, 4 `did wake`, 5 ③·④, 6 ④, 7 ⑤, 8 `fell my brother`, 9 ③, 10 ⑤, 11 ⑤, 12 `does like the plan of going camping`. Items 2 and 5 are choose-all. Test 4 keeps `up` in the printed frame. Test 6 choice ⑤ underlines `that`; the different use is ④.
