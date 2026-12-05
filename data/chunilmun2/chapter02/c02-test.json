@@ -189,8 +189,8 @@
     {
       "id": "19-20",
       "title": "[19–20]",
-      "instructionKo": "[19–20] 다음 중 어법상 알맞지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-      "directionKo": "[19–20] 다음 중 어법상 알맞지 않은 것을 고르세요.",
+      "instructionKo": "[19–20] 다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[19–20] 다음 중 어법상 알맞지 않은 문장을 고르세요.",
       "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
@@ -204,8 +204,8 @@
     {
       "id": "21-22",
       "title": "[21–22]",
-      "instructionKo": "[21–22] <보기>와 현재완료의 의미가 같은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-      "directionKo": "[21–22] <보기>와 현재완료의 의미가 같은 문장을 고르세요.",
+      "instructionKo": "[21–22] 다음 중 현재완료의 쓰임이 <보기>와 같은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[21–22] 다음 중 현재완료의 쓰임이 <보기>와 같은 문장을 고르세요.",
       "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
@@ -386,11 +386,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "8",
       "type": "fill",
-      "promptEn": "Peter went to Italy. He is not here now.\n→ Peter ________ to Italy.",
+      "promptEn": "Peter went to Italy. He is not here now.\n→ Peter ________ ________ to Italy.",
       "accept": [
-        "has gone"
+        "has|gone"
       ],
-      "blanks": 1
+      "blanks": 2
     },
     {
       "id": "q09",
@@ -401,11 +401,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "9",
       "type": "fill",
-      "promptEn": "The man started to work for a factory in 2022. He still works for the factory.\n→ The man ________ for the factory since 2022.",
+      "promptEn": "The man started to work for a factory in 2022. He still works for the factory.\n→ The man ________ ________ for the factory since 2022.",
       "accept": [
-        "has worked"
+        "has|worked"
       ],
-      "blanks": 1
+      "blanks": 2
     },
     {
       "id": "q10",
@@ -595,7 +595,7 @@
       "id": "q19",
       "section": "19-20",
       "sectionTitle": "[19–20]",
-      "sectionInstructionKo": "[19–20] 다음 중 어법상 알맞지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "sectionInstructionKo": "[19–20] 다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "19",
@@ -618,7 +618,7 @@
       "id": "q20",
       "section": "19-20",
       "sectionTitle": "[19–20]",
-      "sectionInstructionKo": "[19–20] 다음 중 어법상 알맞지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "sectionInstructionKo": "[19–20] 다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "20",
@@ -641,12 +641,12 @@
       "id": "q21",
       "section": "21-22",
       "sectionTitle": "[21–22]",
-      "sectionInstructionKo": "[21–22] <보기>와 현재완료의 의미가 같은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "sectionInstructionKo": "[21–22] 다음 중 현재완료의 쓰임이 <보기>와 같은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "21",
       "type": "mc",
-      "promptEn": "<보기> The race has just started.\n현재완료의 의미가 <보기>와 같은 문장을 고르세요.",
+      "promptEn": "<보기> The race has just started.\n다음 중 현재완료의 쓰임이 <보기>와 같은 문장을 고르세요.",
       "accept": [
         "4",
         "④"
@@ -664,12 +664,12 @@
       "id": "q22",
       "section": "21-22",
       "sectionTitle": "[21–22]",
-      "sectionInstructionKo": "[21–22] <보기>와 현재완료의 의미가 같은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "sectionInstructionKo": "[21–22] 다음 중 현재완료의 쓰임이 <보기>와 같은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "22",
       "type": "mc",
-      "promptEn": "<보기> I have practiced the piano for two hours.\n현재완료의 의미가 <보기>와 같은 문장을 고르세요.",
+      "promptEn": "<보기> I have practiced the piano for two hours.\n다음 중 현재완료의 쓰임이 <보기>와 같은 문장을 고르세요.",
       "accept": [
         "5",
         "⑤"

@@ -15,9 +15,9 @@
     {
       "id": "B",
       "title": "Section B",
-      "instructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 5,
@@ -36,76 +36,81 @@
       "id": "b01",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B1",
       "type": "fill",
-      "promptEn": "A: Sara, what is Junho doing?\nB: He ________ ________ his bike. (ride)",
+      "promptEn": "A: Sara, what is Junho doing?\nB: He ________ his bike. (ride)",
       "accept": [
-        "is|riding"
+        "is riding"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "b02",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B2",
       "type": "fill",
-      "promptEn": "I ________ ________ at home then. (sleep)",
+      "promptEn": "I ________ at home then. (sleep)",
       "accept": [
-        "was|sleeping"
+        "was sleeping"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "b03",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B3",
       "type": "fill",
-      "promptEn": "They ________ ________ in the library yesterday. (study)",
+      "promptEn": "They ________ in the library yesterday. (study)",
       "accept": [
-        "were|studying"
+        "were studying"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "b04",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B4",
       "type": "fill",
-      "promptEn": "You ________ ________ a lie now. (tell)",
+      "promptEn": "You ________ a lie now. (tell)",
       "accept": [
-        "are|telling"
+        "are telling"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "b05",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B5",
       "type": "fill",
-      "promptEn": "My brother ________ ________ with toys last night. (play)",
+      "promptEn": "My brother ________ with toys last night. (play)",
       "accept": [
-        "was|playing"
+        "was playing"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     }
   ]
 }

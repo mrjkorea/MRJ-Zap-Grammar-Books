@@ -15,9 +15,9 @@
     {
       "id": "C",
       "title": "Section C",
-      "instructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 10,
@@ -41,151 +41,161 @@
       "id": "c01",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C1",
       "type": "fill",
-      "promptEn": "A: I called you five times. Why didn't you answer the phone?\nB: I'm sorry. I ________ ________ a movie then. (watch)",
+      "promptEn": "A: I called you five times. Why didn't you answer the phone?\nB: I'm sorry. I ________ a movie then. (watch)",
       "accept": [
-        "was|watching"
+        "was watching"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c02",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C2",
       "type": "fill",
-      "promptEn": "A: Where are John and Paul now?\nB: They ________ ________ a meeting on the third floor. (attend)",
+      "promptEn": "A: Where are John and Paul now?\nB: They ________ a meeting on the third floor. (attend)",
       "accept": [
-        "are|attending"
+        "are attending"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c03",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C3",
       "type": "fill",
-      "promptEn": "A: David, where were you at six yesterday?\nB: I ________ ________ a ticket at the train station. (buy)",
+      "promptEn": "A: David, where were you at six yesterday?\nB: I ________ a ticket at the train station. (buy)",
       "accept": [
-        "was|buying"
+        "was buying"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c04",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C4",
       "type": "fill",
-      "promptEn": "He ________ ________ at the mirror right now. (look)",
+      "promptEn": "He ________ at the mirror right now. (look)",
       "accept": [
-        "is|looking"
+        "is looking"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c05",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C5",
       "type": "fill",
-      "promptEn": "My dad and I ________ ________ by the lake yesterday. (fish)",
+      "promptEn": "My dad and I ________ by the lake yesterday. (fish)",
       "accept": [
-        "were|fishing"
+        "were fishing"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c06",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C6",
       "type": "fill",
-      "promptEn": "Jason ________ ________ the guitar last night. (practice)",
+      "promptEn": "Jason ________ the guitar last night. (practice)",
       "accept": [
-        "was|practicing"
+        "was practicing"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c07",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C7",
       "type": "fill",
-      "promptEn": "I have a math test tomorrow, so I ________ ________ now. (study)",
+      "promptEn": "I have a math test tomorrow, so I ________ now. (study)",
       "accept": [
-        "am|studying"
+        "am studying"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c08",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C8",
       "type": "fill",
-      "promptEn": "He ________ ________ the wall a few hours ago. (paint)",
+      "promptEn": "He ________ the wall a few hours ago. (paint)",
       "accept": [
-        "was|painting"
+        "was painting"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c09",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C9",
       "type": "fill",
-      "promptEn": "We ________ ________ a computer game thirty minutes ago. (play)",
+      "promptEn": "We ________ a computer game thirty minutes ago. (play)",
       "accept": [
-        "were|playing"
+        "were playing"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     },
     {
       "id": "c10",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "주어진 단어를 사용하여 현재진행형 또는 과거진행형으로 문장을 완성하세요. POINT 3·4. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C10",
       "type": "fill",
-      "promptEn": "Look at the dogs. They ________ ________ their tails now. (wag)",
+      "promptEn": "Look at the dogs. They ________ their tails now. (wag)",
       "accept": [
-        "are|wagging"
+        "are wagging"
       ],
-      "blanks": 2
+      "blanks": 1,
+      "phraseBlanks": true
     }
   ]
 }
