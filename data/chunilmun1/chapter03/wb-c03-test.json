@@ -308,8 +308,7 @@
       "promptEn": "Is you enjoying the party?",
       "blanks": 2,
       "accept": [
-        "Is you|Are you",
-        "you|Are you"
+        "Is|Are"
       ],
       "blankPartLabels": [
         "틀린 말",
@@ -329,6 +328,7 @@
       "promptEn": "They clean the streets after school. (be going to 부정문으로)",
       "accept": [
         "They are not going to clean the streets after school.",
+        "They aren't going to clean the streets after school.",
         "They're not going to clean the streets after school."
       ]
     },
@@ -478,10 +478,8 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "16",
       "type": "sentence",
-      "promptEn": "우리는 박물관에서 우리의 역사에 관해 배울 것이다.\n(go, learn)\n<조건> 미래 표현 / 다섯 단어 / 필요한 경우 단어 변형\n→ ________ about our history at the museum.",
+      "promptEn": "우리는 박물관에서 우리의 역사에 관해 배울 것이다.\n(go, learn)\n<조건>\n· 미래 표현으로 쓸 것\n· 다섯 단어로 쓸 것\n· 필요한 경우 단어를 변형하여 쓸 것\n→ ________ about our history at the museum.",
       "accept": [
-        "We will learn about our history at the museum.",
-        "We're going to learn about our history at the museum.",
         "We are going to learn about our history at the museum."
       ]
     }

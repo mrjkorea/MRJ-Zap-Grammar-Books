@@ -219,7 +219,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "2",
       "type": "mc",
-      "promptEn": "· Jake is (A) orange juice.\n· They will (B) at two o'clock.",
+      "promptEn": "· Jake is ________(A)________ orange juice.\n· They will ________(B)________ at two o'clock.",
       "choices": [
         "drink — meet",
         "drink — meeting",
@@ -242,7 +242,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "3",
       "type": "mc",
-      "promptEn": "· It won't (A) this afternoon.\n· What are you (B) to do tomorrow?",
+      "promptEn": "· It won't ________(A)________ this afternoon.\n· What are you ________(B)________ to do tomorrow?",
       "choices": [
         "snow — go",
         "snow — going",
@@ -390,7 +390,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "10",
       "type": "mc",
-      "promptEn": "① The man is read a magazine.\n② He'll looking out of the window.\n③ Is Owen washing the dishes?\n④ She is listening not to me right now.\n⑤ My sister and I am cleaning our room.",
+      "promptEn": "① 그 남자는 잡지를 읽고 있다.\n→ The man is read a magazine.\n② 그는 창밖을 보고 있다.\n→ He'll looking out of the window.\n③ Owen은 설거지하고 있니?\n→ Is Owen washing the dishes?\n④ 그녀는 지금 내 말을 듣고 있지 않다.\n→ She is listening not to me right now.\n⑤ 내 여동생과 나는 우리 방을 청소하고 있다.\n→ My sister and I am cleaning our room.",
       "choices": [
         "The man is read a magazine.",
         "He'll looking out of the window.",
@@ -413,7 +413,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "11",
       "type": "sentence",
-      "promptEn": "A: What are you going to do on Friday?\nB: (go to the movies)",
+      "promptEn": "Monday  play baseball with John\nWednesday  meet Jane after school\nFriday  go to the movies\n<보기>\nA: What are you going to do on Monday?\nB: I am going to play baseball with John.\nA: What are you going to do on Friday?\nB: ________",
       "accept": [
         "I am going to go to the movies.",
         "I'm going to go to the movies.",
@@ -501,7 +501,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "16",
       "type": "fill",
-      "promptEn": "그림: 오빠가 밖에서 자전거를 타고 있다.\nA: Is your brother outside?\nB: Yes, he is. ________ outside. (ride a bike)",
+      "promptEn": "A: Is your brother outside?\nB: Yes, he is. ________ outside. (ride a bike)",
       "blanks": 1,
       "accept": [
         "He is riding a bike",
