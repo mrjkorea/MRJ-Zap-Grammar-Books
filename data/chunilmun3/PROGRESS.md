@@ -14,13 +14,13 @@ One cloud agent per block, from `data/chunilmun3/BUILD-BRIEF.md`, working from t
 images in `data/chunilmun3/_src/<block>/`. Never from a text extract: book 3's PDF text
 layer is garbled.
 
-- Built and merged: ch01 student (47), ch02 (105), ch03 (106), ch05 (111), ch06 (173),
-  ch07 (146), ch08 (155), ch10 (61), ch11 (76), workbook 01 (70), review 01 (25).
-- Still short: ch04 (running), ch09 workbook half (running again), ch12 (agent died with no
-  branch, relaunched), review-02 (came back with 0 items, relaunched), review-03 (running).
-  Check `python3 work/zap-pdf/check_agents.py` before relaunching anything.
-- A block that reports FINISHED is not trusted until its workbook half has items: two blocks
-  came back with the student half only, and one with zero items.
+- Merged so far (items): ch01 117 (student 47 + wb 70), ch02 105, ch03 106, ch04 203,
+  ch05 111, ch06 173, ch07 146, ch08 155, ch10 61, ch11 76, ch12 51, review 01 25.
+- Still short: ch09, ch10, ch11, ch12 need the workbook half (their earlier agents copied
+  chapter 1's scope, which had none); review-02 and review-03 came back empty and are being
+  rebuilt. Every one of those has a fresh agent running, or relaunch it.
+- Two things to check after every merge: `node scripts/audit-key-answers.js` (0 failures) and
+  the item count per block, by half. A block with 10 files has no workbook half.
 - Launch more or restart a dead block: `python3 launch_bk3.py "chapter 10"` (keys:
   `workbook 01`, `chapter 02` … `chapter 12`, `review 01`, `review 02`, `review 03`).
 - Buttons for a block only after it is merged, checked and has its sound.
@@ -38,22 +38,22 @@ what the printed page says, and does it take the book's own answer.
   in both books; workbook pdf = printed + 153 (book 1), + 161 (book 2). The review
   practices carry PDF page numbers, not printed ones.
 
-## Collect a finished agent
+## Collect finished agents (one command)
 
 ```
-cd work/MRJ-Zap-Grammar-Books
-# check the fetch really worked, or you merge the previous branch again:
-if git fetch origin <branch from the agent list>; then git merge --no-ff FETCH_HEAD; fi
-git merge --no-ff FETCH_HEAD -m "<block>: built/checked from the printed pages"
-node scripts/audit-key-answers.js        # 0 failures
-node scripts/check-blank-count.js        # no new failures
-git push origin main
+cd work/zap-pdf && python3 collect.py
 ```
 
-Read an agent's own report: `python3 work/zap-pdf/check_agents.py <agent-id>`
-List every agent and its block: `python3 work/zap-pdf/check_agents.py`
+It fetches every finished agent branch, merges the ones that carry new commits, skips the
+ones already merged, and prints what failed. Then in the repo:
 
-After a merge, read that block's pages yourself (DeepSeek vision) before calling it checked.
+```
+node scripts/audit-key-answers.js      # must be 0 failures
+node scripts/check-blank-count.js      # failures are listed in data/CHECK-FINDINGS-blank-box.md
+```
+
+Then count items per block, by half, and relaunch anything short:
+`python3 launch_bk3.py "chapter 09"`, `python3 launch_check.py chunilmun1 chapter06`.
 
 ## Rules that never change
 
