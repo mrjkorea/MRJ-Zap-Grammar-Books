@@ -10,7 +10,198 @@
  "unitId": "review-02",
  "unitTitle": "총괄평가 2회 (Ch05–08)",
  "sectionsVersion": 3,
- "introKo": "이 연습은 총괄평가 2회(Chapter 05–08, 워크북 70–73쪽)로 인쇄되어 있어요. 정답 및 해설 p.58이 자료에 없어 채점 문항은 들어 있지 않아요.",
- "sections": [],
- "items": []
+ "introKo": "이 연습은 [1–3] 3문항(고르기), [4] 1문항(고르기), [5–6] 2문항(고르기)으로 되어 있어요.",
+ "sections": [
+  {
+   "id": "1-3",
+   "title": "[1–3]",
+   "instructionKo": "다음 중 빈칸에 들어갈 말로 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 빈칸에 들어갈 말로 알맞은 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 3,
+   "exampleCount": 0,
+   "labels": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "4",
+   "title": "[4]",
+   "instructionKo": "다음 중 <보기>의 밑줄 친 부분과 어법상 쓰임이 같은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 <보기>의 밑줄 친 부분과 어법상 쓰임이 같은 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 1,
+   "exampleCount": 0,
+   "labels": [
+    "4"
+   ]
+  },
+  {
+   "id": "5-6",
+   "title": "[5–6]",
+   "instructionKo": "다음 중 <보기>의 밑줄 친 부분과 의미가 같은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 <보기>의 밑줄 친 부분과 의미가 같은 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "q01",
+   "section": "1-3",
+   "sectionTitle": "[1–3]",
+   "sectionInstructionKo": "다음 중 빈칸에 들어갈 말로 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "1",
+   "type": "mc",
+   "promptEn": "These pants are as ________________ as that coat.\n① expensive\n② very expensive\n③ most expensive\n④ more expensive\n⑤ much more expensive",
+   "accept": [
+    "1",
+    "①",
+    "expensive"
+   ],
+   "choices": [
+    "expensive",
+    "very expensive",
+    "most expensive",
+    "more expensive",
+    "much more expensive"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q02",
+   "section": "1-3",
+   "sectionTitle": "[1–3]",
+   "sectionInstructionKo": "다음 중 빈칸에 들어갈 말로 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "2",
+   "type": "mc",
+   "promptEn": "When we see movies, we are often ________________ by the magical scenes.\n① amaze\n② amazed\n③ amazing\n④ to amaze\n⑤ been amazing",
+   "accept": [
+    "2",
+    "②",
+    "amazed"
+   ],
+   "choices": [
+    "amaze",
+    "amazed",
+    "amazing",
+    "to amaze",
+    "been amazing"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q03",
+   "section": "1-3",
+   "sectionTitle": "[1–3]",
+   "sectionInstructionKo": "다음 중 빈칸에 들어갈 말로 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "3",
+   "type": "mc",
+   "promptEn": "Let's not give up ________________ singing for the school concert.\n① practice\n② practiced\n③ practicing\n④ to practice\n⑤ to practicing",
+   "accept": [
+    "3",
+    "③",
+    "practicing"
+   ],
+   "choices": [
+    "practice",
+    "practiced",
+    "practicing",
+    "to practice",
+    "to practicing"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q04",
+   "section": "4",
+   "sectionTitle": "[4]",
+   "sectionInstructionKo": "다음 중 <보기>의 밑줄 친 부분과 어법상 쓰임이 같은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "4",
+   "type": "mc",
+   "promptEn": "<보기> Liam's job is <u>fixing</u> computers.\n① He is <u>studying</u> in the library now.\n② The music festival was very <u>exciting</u>.\n③ Did you see the <u>crying</u> boy over there?\n④ There are lots of <u>shining</u> stars in the sky.\n⑤ <u>Taking</u> the subway is the fastest way to come here.",
+   "accept": [
+    "5",
+    "⑤",
+    "<u>Taking</u> the subway is the fastest way to come here."
+   ],
+   "choices": [
+    "He is <u>studying</u> in the library now.",
+    "The music festival was very <u>exciting</u>.",
+    "Did you see the <u>crying</u> boy over there?",
+    "There are lots of <u>shining</u> stars in the sky.",
+    "<u>Taking</u> the subway is the fastest way to come here."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q05",
+   "section": "5-6",
+   "sectionTitle": "[5–6]",
+   "sectionInstructionKo": "다음 중 <보기>의 밑줄 친 부분과 의미가 같은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "5",
+   "type": "mc",
+   "promptEn": "<보기> I wonder <u>if</u> the store has the book I'm looking for.\n① I'll forgive Jake <u>if</u> he apologize.\n② You can join the school band <u>if</u> you want to.\n③ Could you tell me <u>if</u> this shirt has other colors?\n④ I will go to the party <u>if</u> I finish my work on time.\n⑤ The team will advance to the finals <u>if</u> it wins the game.",
+   "accept": [
+    "3",
+    "③",
+    "Could you tell me <u>if</u> this shirt has other colors?"
+   ],
+   "choices": [
+    "I'll forgive Jake <u>if</u> he apologize.",
+    "You can join the school band <u>if</u> you want to.",
+    "Could you tell me <u>if</u> this shirt has other colors?",
+    "I will go to the party <u>if</u> I finish my work on time.",
+    "The team will advance to the finals <u>if</u> it wins the game."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q06",
+   "section": "5-6",
+   "sectionTitle": "[5–6]",
+   "sectionInstructionKo": "다음 중 <보기>의 밑줄 친 부분과 의미가 같은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "6",
+   "type": "mc",
+   "promptEn": "<보기> Peter turned on the light <u>as</u> it was too dark.\n① My dog is not as big <u>as</u> yours.\n② She was cooking dinner <u>as</u> I came home.\n③ He finished the work on time <u>as</u> I asked him to.\n④ <u>As</u> Jake got off the bus, he dropped his phone.\n⑤ <u>As</u> there was no food left, we ordered more pizza.",
+   "accept": [
+    "5",
+    "⑤",
+    "<u>As</u> there was no food left, we ordered more pizza."
+   ],
+   "choices": [
+    "My dog is not as big <u>as</u> yours.",
+    "She was cooking dinner <u>as</u> I came home.",
+    "He finished the work on time <u>as</u> I asked him to.",
+    "<u>As</u> Jake got off the bus, he dropped his phone.",
+    "<u>As</u> there was no food left, we ordered more pizza."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  }
+ ]
 }
