@@ -507,7 +507,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "14",
       "type": "mc",
-      "promptEn": "<보기> My friend Lily in the U.S. will visit Korea [to see] me.",
+      "promptEn": "<보기> My friend Lily in the U.S. will visit Korea [to see] me. I decided to let Lily stay at my house for a month.",
       "accept": [
         "3|5",
         "5|3",
@@ -520,11 +520,11 @@
       ],
       "select": "multi",
       "choices": [
-        "I was sad to read the news article.",
-        "We were pleased to have many customers.",
-        "He entered the store to buy a bottle of water.",
-        "The story is hard to believe.",
-        "Jake went into his room in order to focus on the book."
+        "I was sad [to read] the news article.",
+        "We were pleased [to have] many customers.",
+        "He entered the store [to buy] a bottle of water.",
+        "The story is hard [to believe].",
+        "Jake went into his room [in order to focus] on the book."
       ],
       "hintKo": "보기를 눌러 고르세요. 번호는 쓰지 않습니다."
     },
