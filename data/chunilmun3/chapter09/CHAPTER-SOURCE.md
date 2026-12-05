@@ -1,6 +1,6 @@
 # Chapter 09 — 관계사
 
-Student-book unit exercises and the chapter test are built from the page images and the book's own answer key. Workbook items are not in the JSON: the workbook answer pages are not in the key scan.
+Student-book unit exercises, the student chapter test, and the workbook are built from the page images and the book's own answer key.
 
 ## Printed pages used
 
@@ -73,16 +73,26 @@ Unit 2 A has one grey `<보기>` worked example (`exampleCount` 1). It is not an
 - Unit 2 C5 (`He avoids whatever makes him feel stressed.`) is O. No underline was clear on the page, so the sentence has no `<u>` tag.
 - Unit 2 B word bank, each used once: for, on, with, about.
 
-## Skipped — workbook, no answer key in this scan
+## Workbook
 
-Workbook corners say 정답 및 해설 p.60 (pp. 76–78) and p.61 (pp. 79–81). Answer page 25 is k-299. Page 60 would be about k-334. The key folder ends at k-330, and k-329–k-330 are still workbook Chapter 08. No workbook Chapter 09 answers were readable. Those items are not invented.
+Pages read: review-02/p-241 (WB 74), wb09/p-242 through p-248 (WB 75–81). p-249 is Chapter 10 and was not used.
 
-- WB p.74 Unit 1 A1–A10, B1–B8 (18)
-- WB p.75 Unit 1 C1–C7, D1–D11 (18)
-- WB p.76 Unit 2 A1–A5, B1–B5 (10)
-- WB p.77 Unit 2 C1–C6, D1–D11 (17)
-- WB p.78 Unit 3 A1–A5, B1–B5 (10)
-- WB p.79 Unit 3 C1–C11, D1–D9 (20)
-- WB pp.80–81 Chapter Test 1–15 (15)
+Key pages read: k-331 is 총괄평가 2회 (chapters 05–08), not this block. Chapter 09 workbook answers start at the bottom of k-332 (정답 p.59, Unit 1 A), continue on k-333 (p.60, Unit 1 B–D and Unit 2 A–D), and finish on k-334 (Unit 3 A–D on the left, Chapter Test 1–15 on the right, header p.80).
 
-108 workbook items skipped. No `wb-c09-*.json` files.
+108 items, none skipped:
+
+- `wb-c09-u1-A.json` 10, `wb-c09-u1-B.json` 8, `wb-c09-u1-C.json` 7, `wb-c09-u1-D.json` 11 (pp. 74–75)
+- `wb-c09-u2-A.json` 5, `wb-c09-u2-B.json` 5, `wb-c09-u2-C.json` 6, `wb-c09-u2-D.json` 11 (pp. 76–77)
+- `wb-c09-u3-A.json` 5, `wb-c09-u3-B.json` 5, `wb-c09-u3-C.json` 11, `wb-c09-u3-D.json` 9 (pp. 78–79)
+- `wb-c09-test.json` 15 (pp. 80–81)
+
+Unit 2 A has one grey `<보기>` worked example (`exampleCount` 1). It is not an item.
+
+## Workbook ambiguities kept from the key
+
+- Bracket keys stay as printed in `accept[0]` / `rewriteAccept[0]`: `who[that]`, `which[that]`, `who[whom]`, `who[whom, that]`. Each alternative is also accepted as a full phrase.
+- Unit 2 B is two boxes (preposition + relative pronoun). `accept[0]` is the printed phrase; a `word|word` form is stored after it.
+- Chapter Test 4–5 keys are `that, which` and `are, is`. Two boxes, wrong word then correction, with the printed phrase first.
+- Chapter Test 9 key prints `lots of students who take notes on table PCs`. The item's word bank prints `tablet PCs`. `accept[0]` is the key's `table`; `tablet` is also accepted.
+- Chapter Test 10 key is `①, ②`. Both sentences are required (`select: multi`).
+- Unit 2 D10 key prints `Whatever` with a capital W. Unit 3 D5 underlines `Whenever`.
