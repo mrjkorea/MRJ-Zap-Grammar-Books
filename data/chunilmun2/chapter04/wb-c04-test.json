@@ -147,9 +147,9 @@
     {
       "id": "16",
       "title": "[16]",
-      "instructionKo": "16 우리말과 일치하도록 조건에 맞게 문장을 쓰세요. should, pay를 쓰고 능동태와 수동태를 모두 쓰세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "16 우리말과 일치하도록 조건에 맞게 문장을 쓰세요. should, pay를 쓰고 능동태와 수동태를 모두 쓰세요. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "16 우리말과 일치하도록 조건에 맞게 문장을 쓰세요. should, pay를 쓰고 능동태와 수동태를 모두 쓰세요.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 1,
@@ -466,16 +466,17 @@
       "id": "q16",
       "section": "16",
       "sectionTitle": "[16]",
-      "sectionInstructionKo": "16 우리말과 일치하도록 조건에 맞게 문장을 쓰세요. should, pay를 쓰고 능동태와 수동태를 모두 쓰세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "16 우리말과 일치하도록 조건에 맞게 문장을 쓰세요. should, pay를 쓰고 능동태와 수동태를 모두 쓰세요. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "16",
       "type": "fill",
-      "promptEn": "소비자들은 농부들에게 공정한 가격을 지불해야 한다.\n(1) Consumers ________ a fair price to farmers.\n(2) A fair price ________ ________ consumers.",
+      "promptEn": "소비자들은 농부들에게 공정한 가격을 지불해야 한다.\n(1) Consumers ________ a fair price to farmers.\n(2) A fair price ________ to farmers ________.",
       "accept": [
-        "should pay|should be paid|by"
+        "should pay|should be paid|by consumers"
       ],
-      "blanks": 3
+      "blanks": 3,
+      "phraseBlanks": true
     }
   ]
 }
