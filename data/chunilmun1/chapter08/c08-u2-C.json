@@ -41,11 +41,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C1",
       "type": "fill",
-      "promptEn": "너는 얼마나 자주 야구를 하니? (play)\n→ ________ ________ ________ ________ ________ baseball?",
-      "blanks": 5,
+      "promptEn": "너는 얼마나 자주 야구를 하니? (play)\n→ ________ ________ ________ ________ baseball?",
+      "blanks": 4,
+      "phraseBlanks": true,
       "accept": [
         "How often do you play",
-        "How|often|do|you|play"
+        "How often|do|you|play"
       ]
     },
     {
@@ -57,13 +58,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C2",
       "type": "fill",
-      "promptEn": "Frank는 지금 누구와 통화 중이니? (talk)\n→ ________ ________ ________ ________ ________ with on the phone now?",
-      "blanks": 5,
+      "promptEn": "Frank는 지금 누구와 통화 중이니? (talk)\n→ ________ ________ ________ ________ with on the phone now?",
+      "blanks": 4,
       "accept": [
-        "Who is Frank talking with",
-        "Who is Frank talking to",
-        "Who|is|Frank|talking|with",
-        "Who|is|Frank|talking|to"
+        "Who is Frank talking",
+        "Who|is|Frank|talking"
       ]
     },
     {
