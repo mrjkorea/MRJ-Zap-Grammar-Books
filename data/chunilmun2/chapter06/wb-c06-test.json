@@ -261,10 +261,10 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "4",
       "type": "fill",
-      "promptEn": "He plays chess very well.\n= He is good ________ chess.",
-      "blanks": 1,
+      "promptEn": "He plays chess very well.\n= He is good ________ ________ chess.",
+      "blanks": 2,
       "accept": [
-        "at playing"
+        "at|playing"
       ]
     },
     {
@@ -316,11 +316,11 @@
       "type": "mc",
       "promptEn": "Mary and I agreed (A) ________ part in an English speaking contest. So we will practice (B) ________ English every day from now.",
       "choices": [
-        "take / speak",
-        "taking / to speak",
-        "taking / speaking",
-        "to take / to speak",
-        "to take / speaking"
+        "take — speak",
+        "taking — to speak",
+        "taking — speaking",
+        "to take — to speak",
+        "to take — speaking"
       ],
       "accept": [
         "5",
@@ -413,7 +413,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "12",
       "type": "mc",
-      "promptEn": "A: Did you pay our cell phone bills?\nB: Oh, I'm sorry. I forgot ________.",
+      "promptEn": "A: Did you pay our cell phone bills?\nB: Oh, I'm sorry. I forgot ________ them.",
       "choices": [
         "pay",
         "paying",
@@ -459,7 +459,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "14",
       "type": "fill",
-      "promptEn": "Job: tour guide\nFavorite thing: to visit other countries\nFuture plan: to open a travel agency\n\nRachel Watson\n(1) Rachel's job is ________ foreign tourists. (guide)\n(2) She enjoys ________ other countries. (visit)\n(3) She plans ________ a travel agency in the future. (open)",
+      "promptEn": "Job: tour guide\nFavorite thing: to visit other countries\nFuture plan: to open a travel agency\n\nRachel Watson\n(1) Rachel's job is ________ foreign tourists. (guide)\n(2) She enjoys ________ other countries. (visit)\n(3) She plans ________ her own travel agency in the future. (open)",
       "blanks": 3,
       "blankPartLabels": [
         "(1)",

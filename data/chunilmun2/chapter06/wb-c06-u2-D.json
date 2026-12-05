@@ -45,7 +45,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D1",
       "type": "ox",
-      "promptEn": "Snow started [to fall] in some areas.",
+      "promptEn": "Snow [started to fall] in some areas.",
       "accept": [
         "O"
       ],
@@ -64,7 +64,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D2",
       "type": "ox",
-      "promptEn": "You need [to thinking] about your future.",
+      "promptEn": "You [need to thinking] about your future.",
       "accept": [
         "X"
       ],
@@ -73,8 +73,8 @@
         "X"
       ],
       "rewriteAccept": [
-        "to think",
-        "need to think"
+        "need to think",
+        "to think"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
     },
@@ -87,7 +87,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D3",
       "type": "ox",
-      "promptEn": "Kate is planning [to marry] soon.",
+      "promptEn": "Kate is [planning to] marry soon.",
       "accept": [
         "O"
       ],
@@ -106,7 +106,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D4",
       "type": "ox",
-      "promptEn": "You shouldn't give up [exercising] regularly.",
+      "promptEn": "You shouldn't [give up exercising] regularly.",
       "accept": [
         "O"
       ],
@@ -125,7 +125,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D5",
       "type": "ox",
-      "promptEn": "I did not expect [winning] the game.",
+      "promptEn": "I did not [expect winning] the game.",
       "accept": [
         "X"
       ],
@@ -134,8 +134,8 @@
         "X"
       ],
       "rewriteAccept": [
-        "to win",
-        "expect to win"
+        "expect to win",
+        "to win"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
     },
@@ -148,7 +148,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D6",
       "type": "ox",
-      "promptEn": "I regret [staying] up so late last night.",
+      "promptEn": "I [regret staying up] so late last night.",
       "accept": [
         "O"
       ],
@@ -167,7 +167,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D7",
       "type": "ox",
-      "promptEn": "Don't forget [going] to the dentist tomorrow.",
+      "promptEn": "Don't [forget going] to the dentist tomorrow.",
       "accept": [
         "X"
       ],
@@ -176,8 +176,8 @@
         "X"
       ],
       "rewriteAccept": [
-        "to go",
-        "forget to go"
+        "forget to go",
+        "to go"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
     },
@@ -190,7 +190,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "D8",
       "type": "ox",
-      "promptEn": "She stopped [to drink] coffee last year.",
+      "promptEn": "She [stopped to drink] coffee last year.",
       "accept": [
         "X"
       ],
@@ -199,8 +199,8 @@
         "X"
       ],
       "rewriteAccept": [
-        "drinking",
-        "stopped drinking"
+        "stopped drinking",
+        "drinking"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
     },
