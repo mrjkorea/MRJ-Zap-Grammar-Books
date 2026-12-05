@@ -1,34 +1,43 @@
 # 총괄평가 2회 — page check
 
-Printed workbook pages 70–73. Header on p.70: 총괄평가 2회, Chapter 05–08. Footer confirms the page numbers. 25 printed items, labels 1–25, in that order.
+Workbook only. Header on printed p.70: 총괄평가 2회, Chapter 05–08. 25 printed items, labels 1–25, in that order. None written. The answer page the exercise names is not in the key images, and no answer was guessed.
 
-## Pages used
+There is no student-book half of this review. Student images run `ch08/p-110.jpg` straight into `ch09/p-111.jpg` (Chapter 09, 관계대명사의 계속적 용법). 총괄평가 sits in the workbook, same as 총괄평가 1회.
+
+## Pages read
 
 | PDF image | Printed page | What is on it |
 | --- | --- | --- |
-| `data/chunilmun3/_src/wb08/p-237.jpg` | 70 | Items 1–6. First page of this review. The image is filed under `wb08`, not `review-02`. |
-| `data/chunilmun3/_src/review-02/p-238.jpg` | 71 | Items 7–14. Tab: 정답 및 해설 p.58. |
-| `data/chunilmun3/_src/review-02/p-239.jpg` | 72 | Items 15–19. |
-| `data/chunilmun3/_src/review-02/p-240.jpg` | 73 | Items 20–25. Last page of the review. |
-| `data/chunilmun3/_src/review-02/p-241.jpg` | 74 | Not this block. Header is Chapter 09 관계사, Unit 01. No review item. |
+| `data/chunilmun3/_src/wb08/p-237.jpg` | 70 | Items 1–6. First page of this review. Filed under `wb08`, not `review-02`. Footer: 70, 천일문 GRAMMAR LEVEL 3 WORKBOOK. |
+| `data/chunilmun3/_src/review-02/p-238.jpg` | 71 | Items 7–14. Top-right tab: 정답 및 해설 p.58. Footer: 총괄평가 2회 71. |
+| `data/chunilmun3/_src/review-02/p-239.jpg` | 72 | Items 15–19. Footer: 72, 천일문 GRAMMAR LEVEL 3 WORKBOOK. |
+| `data/chunilmun3/_src/review-02/p-240.jpg` | 73 | Items 20–25. Footer: 총괄평가 2회 73. |
+| `data/chunilmun3/_src/review-02/p-241.jpg` | 74 | Not this block. Header: Chapter 09 관계사, Unit 01 관계대명사. No review item. |
 
-## Key pages
+`pages` on the practice stays `70–73`.
 
-Answer-key images are `data/chunilmun3/_src/_keys/k-285.jpg` … `k-330.jpg`. Footers run 정답 및 해설 12 through 57 (k-315 is p.42, k-325 is p.52, k-330 is p.57). There is no image for p.58.
+## Key pages read
 
-- k-322.jpg (p.49) and the top of k-323.jpg (p.50) are 총괄평가 1회 (Chapter 01–04), then Chapter 05 starts.
-- k-329.jpg (p.56) opens Chapter 08 접속사.
-- k-330.jpg (p.57) is still Chapter 08 (Unit 03 and Chapter Test, workbook p.68). The review does not start on this page.
+Images on disk: `k-285.jpg`–`k-330.jpg` only. No `k-331`. Footers read off the images:
 
-No key page header names 총괄평가 2회 or Chapter 05–08. A full pass of k-285–k-330 does not contain this review’s sentences (Busan, Children’s Day, the gift-box item, the machine-noise item). The exercise tab points at p.58, the next page after the set ends. That page was not read because it is not in the source.
+- `k-285.jpg` is 정답 및 해설 11. `k-311.jpg` is 정답 및 해설 37. That is the student-book key (27 images, pages 11–37). Pages 1–10 of the key are not in the folder.
+- `k-312.jpg` is 정답 및 해설 39. Workbook keys then run one page per image through `k-330.jpg`, 정답 및 해설 57. Page 38 is not in the folder. It sits between the student key and workbook Chapter 01, so it is not this review.
+- `k-322.jpg` (p.49) is the only 총괄평가 header in the set: 총괄평가 1회, Chapter 01–04, workbook p.36. `k-323.jpg` (p.50) finishes that review and starts workbook Chapter 05.
+- `k-329.jpg` (p.56) opens workbook Chapter 08 접속사.
+- `k-330.jpg` (p.57) is still Chapter 08. It holds Unit 03 and the Chapter Test for workbook p.68. The review does not start on this page.
+
+A header-and-footer pass of `k-312`–`k-330` has no 총괄평가 2회 and none of this review’s sentences (the machine-noise item, the gift box, Children’s Day, Busan). The exercise tab on p.71 points at p.58, the next page after the set ends. That page was not read because it is not in the source.
 
 ## Item count
 
-Printed items: 25. Items written in `review-02.json`: 0. Every printed item is skipped below. No answer was guessed.
+| Half | Printed | Written |
+| --- | --- | --- |
+| Student book | 0 (no review pages) | 0 |
+| Workbook | 25 | 0 |
+
+`review-02.json` keeps an empty `sections` and `items`. Every workbook item below is skipped. The stem is what is printed, so a later pass can fill `accept` from 정답 및 해설 p.58 without re-reading the exercise.
 
 ## Skipped items
-
-The answer for each of these is on the missing key page. The stem is what is printed, so a later pass can fill `accept` from p.58 without re-reading the exercise.
 
 | Label | Printed page | What is printed |
 | --- | --- | --- |
@@ -60,7 +69,7 @@ The answer for each of these is on the missing key page. The stem is what is pri
 
 ## Ambiguities
 
-- The p.58 tab is only a few pixels tall. Three readings of the enlarged tab agree on 58, and it matches the key sequence (Chapter 08 still running on answer p.57).
+- The p.58 tab is small. A crop of the top-right badge on p.71 reads 정답 및 해설 p.58, and that matches the key sequence (Chapter 08 still running on answer p.57).
 - Items 7, 8, 24, and 25 print a two-part line (wrong part, then the correction, with an arrow). The key’s exact wording for that line was not available.
 - Item 5 choice ① is printed “if he apologize.” (no -s). Left as printed.
 - Item 21’s English line ends “that novel.” The Korean is “저 소설책”.
