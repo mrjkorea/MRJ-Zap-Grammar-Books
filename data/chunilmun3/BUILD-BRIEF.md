@@ -8,9 +8,12 @@ This book (`bookId: chunilmun-grammar-3`) is being built the same way as book 2
 - Page images, one JPG per printed page: `data/chunilmun3/_src/<block>/p-NNN.jpg`.
   `NNN` is the PDF page number, printed on nothing; the *printed* page number is in the
   bottom corner of the image and is the number you put in `pages`.
-- Answer keys for the whole book: `data/chunilmun3/_src/_keys/k-285.jpg` … `k-330.jpg`
-  (printed pages 295–340). Each key page names its chapter in the header, e.g.
-  `Chapter 03 수동태`. Find the key pages for your chapter and read every answer from them.
+- Answer keys for the whole book: `data/chunilmun3/_src/_keys/k-285.jpg` … `k-330.jpg`.
+  Each key page names its chapter in the header, e.g. `Chapter 03 수동태`.
+  **Two key sections exist.** Student-book answers are `k-285` to `k-311`; the
+  **workbook** answers are `k-312` to `k-330` (their headers say `WORKBOOK` or name a
+  `Unit Exercise` under the chapter). Read both before you decide a key is missing: a
+  workbook item whose key you cannot find is usually on `k-312` to `k-330`.
 - The finished chapter 1 of book 3 is the format model: `data/chunilmun3/chapter01/*.json`.
 - Book 2, same chapters, is the second model: `data/chunilmun2/chapterNN/*.json`,
   including `CHAPTER-SOURCE.md` (a short note of page facts found while checking).
@@ -62,7 +65,15 @@ text. Use it; do not hand-write the Korean rule lines.
    capital letters. Keep the Korean in `promptKo` exactly as printed.
 7. `pages` is the printed page range, e.g. `"34–35"`.
 
-## 5. What you must check before you finish
+## 5. Completeness gate (this is where blocks fail)
+
+A block is NOT finished until **both halves** are in the JSON: the student-book unit
+exercises and chapter test, AND the workbook unit exercises and workbook chapter test.
+Before you report, add up the printed items on every page you read and compare the total
+with `len(items)` across your files, per half. If a half has fewer items than the pages
+show, you are not finished. Never report a block as done because one half is done.
+
+## 6. What you must check before you finish
 
 - `node scripts/audit-key-answers.js` → 0 failures from your files.
 - `node scripts/check-blank-count.js` → 0 failures from your files.
@@ -71,14 +82,14 @@ text. Use it; do not hand-write the Korean rule lines.
 - Write `data/chunilmun3/chapterNN/CHAPTER-SOURCE.md` with: printed pages used, key pages
   used, item count, and every place the print was ambiguous or you had to skip.
 
-## 6. Forbidden
+## 7. Forbidden
 
 - No audio files, no `audio/` change, no `version.json`, no `assets/js/catalog.js`.
 - No edit outside your own block folder.
 - No guessed item to fill a gap. A missing item is reported, not invented.
 - No commit to `main`. Work on your own branch only.
 
-## 7. Report back
+## 8. Report back
 
 One short message: block name, files written, item count, the two audit results, and any
 item you could not build with the printed page number.
