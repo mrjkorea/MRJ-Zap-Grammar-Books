@@ -10,7 +10,7 @@
  "unitId": "review-02",
  "unitTitle": "총괄평가 2회 (Ch05–08)",
  "sectionsVersion": 3,
- "introKo": "이 연습은 [1–3] 3문항(고르기), [4] 1문항(고르기), [5–6] 2문항(고르기), [7–8] 2문항(빈칸 말만 쓰기), [9–10] 2문항(고르기), [11–12] 2문항(고르기), [13–14] 2문항(빈칸 말만 쓰기)으로 되어 있어요.",
+ "introKo": "이 연습은 [1–3] 3문항(고르기), [4] 1문항(고르기), [5–6] 2문항(고르기), [7–8] 2문항(빈칸 말만 쓰기), [9–10] 2문항(고르기), [11–12] 2문항(고르기), [13–14] 2문항(빈칸 말만 쓰기), [15] 1문항(고르기), [16–17] 2문항(고르기), [18] 1문항(고르기), [19] 1문항(고르기)으로 되어 있어요.",
  "sections": [
   {
    "id": "1-3",
@@ -115,6 +115,63 @@
    "labels": [
     "13",
     "14"
+   ]
+  },
+  {
+   "id": "15",
+   "title": "[15]",
+   "instructionKo": "다음 중 주어진 우리말과 일치하지 않는 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 주어진 우리말과 일치하지 않는 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 1,
+   "exampleCount": 0,
+   "labels": [
+    "15"
+   ]
+  },
+  {
+   "id": "16-17",
+   "title": "[16–17]",
+   "instructionKo": "다음 중 주어진 우리말을 바르게 영작한 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 주어진 우리말을 바르게 영작한 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "16",
+    "17"
+   ]
+  },
+  {
+   "id": "18",
+   "title": "[18]",
+   "instructionKo": "다음 중 문장의 전환이 어법상 알맞지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 문장의 전환이 어법상 알맞지 않은 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 1,
+   "exampleCount": 0,
+   "labels": [
+    "18"
+   ]
+  },
+  {
+   "id": "19",
+   "title": "[19]",
+   "instructionKo": "짝지어진 두 문장의 의미가 같지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "짝지어진 두 문장의 의미가 같지 않은 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 1,
+   "exampleCount": 0,
+   "labels": [
+    "19"
    ]
   }
  ],
@@ -424,6 +481,129 @@
    "blanks": 1,
    "promptKo": "너는 무엇이 Sam을 화나게 했는지 아니?",
    "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+  },
+  {
+   "id": "q15",
+   "section": "15",
+   "sectionTitle": "[15]",
+   "sectionInstructionKo": "다음 중 주어진 우리말과 일치하지 않는 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "15",
+   "type": "mc",
+   "promptEn": "① Russia is the largest country in the world.\n② The largest country in the world is Russia.\n③ Russia is not as large as any other country in the world.\n④ No other country in the world is larger than Russia.\n⑤ No other country in the world is as large as Russia.",
+   "accept": [
+    "3",
+    "③",
+    "Russia is not as large as any other country in the world."
+   ],
+   "choices": [
+    "Russia is the largest country in the world.",
+    "The largest country in the world is Russia.",
+    "Russia is not as large as any other country in the world.",
+    "No other country in the world is larger than Russia.",
+    "No other country in the world is as large as Russia."
+   ],
+   "promptKo": "러시아는 세계에서 가장 큰 나라이다.",
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q16",
+   "section": "16-17",
+   "sectionTitle": "[16–17]",
+   "sectionInstructionKo": "다음 중 주어진 우리말을 바르게 영작한 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "16",
+   "type": "mc",
+   "promptEn": "① The importance of the environment is getting the bigger.\n② The importance of the environment is getting the biggest.\n③ The importance of the environment is getting big and big.\n④ The importance of the environment is getting bigger and bigger.\n⑤ The importance of the environment is getting more and more bigger.",
+   "accept": [
+    "4",
+    "④",
+    "The importance of the environment is getting bigger and bigger."
+   ],
+   "choices": [
+    "The importance of the environment is getting the bigger.",
+    "The importance of the environment is getting the biggest.",
+    "The importance of the environment is getting big and big.",
+    "The importance of the environment is getting bigger and bigger.",
+    "The importance of the environment is getting more and more bigger."
+   ],
+   "promptKo": "환경의 중요성이 점점 더 커지고 있다.",
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q17",
+   "section": "16-17",
+   "sectionTitle": "[16–17]",
+   "sectionInstructionKo": "다음 중 주어진 우리말을 바르게 영작한 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "17",
+   "type": "mc",
+   "promptEn": "① I exercised regularly I could stay healthy.\n② I exercised so regularly I could stay healthy.\n③ I exercised regularly that I could stay healthy.\n④ I exercised so regularly that I could stay healthy.\n⑤ I exercised regularly so that I could stay healthy.",
+   "accept": [
+    "5",
+    "⑤",
+    "I exercised regularly so that I could stay healthy."
+   ],
+   "choices": [
+    "I exercised regularly I could stay healthy.",
+    "I exercised so regularly I could stay healthy.",
+    "I exercised regularly that I could stay healthy.",
+    "I exercised so regularly that I could stay healthy.",
+    "I exercised regularly so that I could stay healthy."
+   ],
+   "promptKo": "나는 건강해지기 위해서 규칙적으로 운동했다.",
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q18",
+   "section": "18",
+   "sectionTitle": "[18]",
+   "sectionInstructionKo": "다음 중 문장의 전환이 어법상 알맞지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "18",
+   "type": "mc",
+   "promptEn": "① This new laptop is not so light as the old one.\n— The old laptop is lighter than this new one.\n② Autumn is the most beautiful of all the seasons.\n— No other season is as beautiful as autumn.\n③ Let me know your schedule as soon as possible.\n— Let me know your schedule as soon as you can.\n④ You cannot pass the test if you don't do your best.\n— You cannot pass the test unless you don't do your best.\n⑤ That building is the tallest building in this city.\n— No other building in this city is taller than that building.",
+   "accept": [
+    "4",
+    "④",
+    "You cannot pass the test if you don't do your best.\n— You cannot pass the test unless you don't do your best."
+   ],
+   "choices": [
+    "This new laptop is not so light as the old one.\n— The old laptop is lighter than this new one.",
+    "Autumn is the most beautiful of all the seasons.\n— No other season is as beautiful as autumn.",
+    "Let me know your schedule as soon as possible.\n— Let me know your schedule as soon as you can.",
+    "You cannot pass the test if you don't do your best.\n— You cannot pass the test unless you don't do your best.",
+    "That building is the tallest building in this city.\n— No other building in this city is taller than that building."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q19",
+   "section": "19",
+   "sectionTitle": "[19]",
+   "sectionInstructionKo": "짝지어진 두 문장의 의미가 같지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "19",
+   "type": "mc",
+   "promptEn": "① He stopped to answer the phone.\n= He stopped answering the phone.\n② They began to prepare for the party.\n= They began preparing for the party.\n③ Sophia loves to ride a bicycle in the park.\n= Sophia loves riding a bicycle in the park.\n④ We were satisfied with the result of the contest.\n= The result of the contest was satisfying to us.\n⑤ Because he told a lie, he was scolded by his teacher.\n= Telling a lie, he was scolded by his teacher.",
+   "accept": [
+    "1",
+    "①",
+    "He stopped to answer the phone.\n= He stopped answering the phone."
+   ],
+   "choices": [
+    "He stopped to answer the phone.\n= He stopped answering the phone.",
+    "They began to prepare for the party.\n= They began preparing for the party.",
+    "Sophia loves to ride a bicycle in the park.\n= Sophia loves riding a bicycle in the park.",
+    "We were satisfied with the result of the contest.\n= The result of the contest was satisfying to us.",
+    "Because he told a lie, he was scolded by his teacher.\n= Telling a lie, he was scolded by his teacher."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   }
  ]
 }
