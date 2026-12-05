@@ -43,8 +43,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D1",
       "type": "sentence",
-      "promptEn": "(concert / go / a / to / let's) tonight.",
+      "promptEn": "오늘 밤 음악회에 가자. (concert / go / a / to / let's)\n→ ________ tonight.",
       "accept": [
+        "Let's go to a concert",
         "Let's go to a concert tonight."
       ]
     },
@@ -57,8 +58,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D2",
       "type": "sentence",
-      "promptEn": "(teeth / your / brush) after dinner.",
+      "promptEn": "저녁 식사 후에 이를 닦아라. (teeth / your / brush)\n→ ________ after dinner.",
       "accept": [
+        "Brush your teeth",
         "Brush your teeth after dinner."
       ]
     },
@@ -71,10 +73,10 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D3",
       "type": "sentence",
-      "promptEn": "(interesting / what / an / is / book / it) !",
+      "promptEn": "그것은 정말 재미있는 책이구나! (interesting / what / an / is / book / it)\n→ ________!",
       "accept": [
-        "What an interesting book it is!",
-        "What an interesting book!"
+        "What an interesting book it is",
+        "What an interesting book it is!"
       ]
     },
     {
@@ -86,7 +88,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D4",
       "type": "sentence",
-      "promptEn": "(shake / your / don't / legs) .",
+      "promptEn": "다리를 떨지 마라. (shake / your / don't / legs)\n→ ________.",
       "accept": [
         "Don't shake your legs."
       ]
@@ -100,7 +102,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D5",
       "type": "sentence",
-      "promptEn": "(small / world / how / the / is) !",
+      "promptEn": "세상 정말 좁구나! (small / world / how / the / is)\n→ ________!",
       "accept": [
         "How small the world is!"
       ]
@@ -114,7 +116,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D6",
       "type": "sentence",
-      "promptEn": "(too / play / often / computer games / don't) .",
+      "promptEn": "컴퓨터 게임을 너무 자주 하지 마라. (too / play / often / computer games / don't)\n→ ________.",
       "accept": [
         "Don't play computer games too often."
       ]
@@ -128,8 +130,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D7",
       "type": "sentence",
-      "promptEn": "(take a rest / let's / at / home) today.",
+      "promptEn": "오늘은 집에서 쉬자. (take a rest / let's / at / home)\n→ ________ today.",
       "accept": [
+        "Let's take a rest at home",
         "Let's take a rest at home today."
       ]
     }

@@ -43,8 +43,9 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C1",
       "type": "fill",
-      "promptEn": "________ in the school cafeteria. (your turn, wait for)",
+      "promptEn": "학교 식당에서 너의 차례를 기다려라. (your turn, wait for)\n→ ________ in the school cafeteria.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "Wait for your turn"
       ]
@@ -58,10 +59,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C2",
       "type": "fill",
-      "promptEn": "________ at your friends. (yell)",
+      "promptEn": "너의 친구들에게 소리 지르지 마라. (yell)\n→ ________ at your friends.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
-        "Don't yell"
+        "Don't yell",
+        "Do not yell"
       ]
     },
     {
@@ -73,8 +76,9 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C3",
       "type": "fill",
-      "promptEn": "________ to your guests. (polite)",
+      "promptEn": "손님들에게 예의 바르게 대해라. (polite)\n→ ________ to your guests.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "Be polite"
       ]
@@ -88,8 +92,9 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C4",
       "type": "fill",
-      "promptEn": "________ together after school. (English, study)",
+      "promptEn": "방과 후에 함께 영어를 공부하자. (English, study)\n→ ________ together after school.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "Let's study English"
       ]
@@ -103,8 +108,9 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C5",
       "type": "fill",
-      "promptEn": "________ on an icy road. (careful)",
+      "promptEn": "빙판길에서는 주의하라. (careful)\n→ ________ on an icy road.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "Be careful"
       ]
@@ -118,8 +124,9 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C6",
       "type": "fill",
-      "promptEn": "________ for Cathy. (a birthday present, buy)",
+      "promptEn": "Cathy를 위해 생일 선물을 사자. (a birthday present, buy)\n→ ________ for Cathy.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "Let's buy a birthday present"
       ]
@@ -133,10 +140,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C7",
       "type": "fill",
-      "promptEn": "________ again for the class. (late)",
+      "promptEn": "다시는 수업에 늦지 마라. (late)\n→ ________ again for the class.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
-        "Don't be late"
+        "Don't be late",
+        "Do not be late"
       ]
     }
   ]
