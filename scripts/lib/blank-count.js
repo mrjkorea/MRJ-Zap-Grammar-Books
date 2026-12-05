@@ -5,8 +5,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const BOOKS = ["green1", "green2", "green3", "green4", "blue1", "blue2", "blue3", "blue4", "red1", "red2"];
-const BOOK_NAMES = { green1: "GreenZap 1", green2: "GreenZap 2", green3: "GreenZap 3", green4: "GreenZap 4", blue1: "BlueZap 1", blue2: "BlueZap 2", blue3: "BlueZap 3", blue4: "BlueZap 4", red1: "RedZap 1", red2: "RedZap 2" };
+const BOOKS = ["green1", "green2", "green3", "green4", "blue1", "blue2", "blue3", "blue4", "red1", "red2", "chunilmun1", "chunilmun2", "chunilmun3"];
+const BOOK_NAMES = { green1: "GreenZap 1", green2: "GreenZap 2", green3: "GreenZap 3", green4: "GreenZap 4", blue1: "BlueZap 1", blue2: "BlueZap 2", blue3: "BlueZap 3", blue4: "BlueZap 4", red1: "RedZap 1", red2: "RedZap 2", chunilmun1: "천일문 1", chunilmun2: "천일문 2", chunilmun3: "천일문 3" };
 const BLANK_RE = /_{2,}/g;
 
 function practiceFiles(repo) {

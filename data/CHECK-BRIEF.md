@@ -25,6 +25,13 @@ gives, and to fix only what the page proves wrong.
 5. Every printed item must exist in the JSON, and every JSON item must exist on the page.
    Report any item that is missing in either direction.
 
+## Known list to work through
+
+`data/CHECK-FINDINGS-blank-box.md` lists, per block, every item where the number of
+`____` blanks and the number of input boxes disagree, or where a one-word box holds a
+phrase. Take your block's entries and settle each one against the printed page: fix it,
+or record why the print keeps it that way.
+
 ## What to fix
 
 Fix only what the printed page proves: a wrong English line, a wrong choice, a wrong label,
