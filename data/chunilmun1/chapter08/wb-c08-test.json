@@ -260,10 +260,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "2",
       "type": "fill",
-      "promptEn": "Let's forget not our promise.",
+      "promptEn": "Let's forget not our promise.\n________ → ________",
       "blanks": 2,
       "accept": [
-        "not forget|Let's not forget"
+        "Let's forget not|Let's not forget",
+        "forget not|not forget"
       ],
       "blankPartLabels": [
         "틀린 말",
@@ -305,8 +306,8 @@
       "type": "sentence",
       "promptEn": "The question is really easy. → How ________!",
       "accept": [
-        "How easy the question is!",
-        "How easy it is!"
+        "easy the question is",
+        "How easy the question is!"
       ]
     },
     {
@@ -318,7 +319,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "5",
       "type": "mc",
-      "promptEn": "(A) polite to your grandparents. / (B) swim in the river.",
+      "promptEn": "(A) ________ polite to your grandparents.\n(B) ________ swim in the river. It's too deep.",
       "choices": [
         "Be — Don't",
         "Be — Doesn't",
@@ -341,7 +342,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "6",
       "type": "mc",
-      "promptEn": "(A) did you visit your grandmother? / (B) did you get there?",
+      "promptEn": "A: (A) ________ did you visit your grandmother?\nB: Last month.\nA: (B) ________ did you get there?\nB: I went by bus.",
       "choices": [
         "When — What",
         "What — Where",
@@ -412,10 +413,10 @@
         "________ many children do you have?"
       ],
       "accept": [
-        "2",
-        "②"
+        "3",
+        "③"
       ],
-      "answer": "2"
+      "answer": "3"
     },
     {
       "id": "q10",
@@ -472,8 +473,9 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "12-1",
       "type": "fill",
-      "promptEn": "(1) ________ is the park? / It's about 2 kilometers from here.",
+      "promptEn": "조건: 동일한 의문사를 사용할 것\nA: (1) ________ is the park?\nB: It's about 2 kilometers from here.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "How far"
       ]
@@ -487,11 +489,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "12-2",
       "type": "fill",
-      "promptEn": "(2) How ________ get there?",
+      "promptEn": "조건: 동일한 의문사를 사용할 것\nA: (2) ________ get there?\nB: You can take a bus over there.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
-        "do you",
-        "can you"
+        "How can I"
       ]
     },
     {
@@ -555,7 +557,7 @@
         "ⓒ, ⓓ, ⓕ",
         "ⓐ, ⓓ, ⓕ",
         "ⓑ, ⓒ, ⓓ",
-        "ⓑ, ⓒ, ⓔ"
+        "ⓑ, ⓓ, ⓔ, ⓕ"
       ],
       "accept": [
         "4",
@@ -572,7 +574,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "16-1",
       "type": "fill",
-      "promptEn": "You can't join us, ________?",
+      "promptEn": "보기: Kate and Mike often meet, don't they?\n(1) You can't join us, ________?",
       "blanks": 1,
       "accept": [
         "can you"
@@ -587,7 +589,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "16-2",
       "type": "fill",
-      "promptEn": "She went to the museum, ________?",
+      "promptEn": "보기: Kate and Mike often meet, don't they?\n(2) She went to the museum, ________?",
       "blanks": 1,
       "accept": [
         "didn't she"
@@ -602,7 +604,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "16-3",
       "type": "fill",
-      "promptEn": "They were in New York last month, ________?",
+      "promptEn": "보기: Kate and Mike often meet, don't they?\n(3) They were in New York last month, ________?",
       "blanks": 1,
       "accept": [
         "weren't they"
