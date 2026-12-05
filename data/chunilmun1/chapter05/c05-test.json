@@ -89,8 +89,8 @@
   {
    "id": "9-12",
    "title": "[9–12]",
-   "instructionKo": "[9–12] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-   "directionKo": "[9–12] 다음 중 알맞은 것을 고르세요.",
+   "instructionKo": "[9] 다음 중 어법상 알맞지 않은 문장을 고르세요. [10] 다음 중 빈칸에 들어갈 단어가 나머지와 다른 하나를 고르세요. [11] 다음 중 주어진 우리말을 바르게 영작한 것을 고르세요. [12] 다음 중 어법상 알맞은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "[9] 다음 중 어법상 알맞지 않은 문장을 고르세요. [10] 다음 중 빈칸에 들어갈 단어가 나머지와 다른 하나를 고르세요. [11] 다음 중 주어진 우리말을 바르게 영작한 것을 고르세요. [12] 다음 중 어법상 알맞은 문장을 고르세요.",
    "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
@@ -228,13 +228,13 @@
    "answerModeTag": "Choose · 고르기",
    "label": "4",
    "type": "mc",
-   "promptEn": "① My brother has many friends.\n② Mrs. Brown has five childs.\n③ I know many interesting stories.\n④ Look at the benches over there.\n⑤ Tony brushes his teeth every morning.",
+   "promptEn": "① My brother has <u>many friends</u>.\n② Mrs. Brown has <u>five childs</u>.\n③ I know many <u>interesting stories</u>.\n④ Look at <u>the benches</u> over there.\n⑤ Tony brushes <u>his teeth</u> every morning.",
    "choices": [
-    "My brother has many friends.",
-    "Mrs. Brown has five childs.",
-    "I know many interesting stories.",
-    "Look at the benches over there.",
-    "Tony brushes his teeth every morning."
+    "My brother has <u>many friends</u>.",
+    "Mrs. Brown has <u>five childs</u>.",
+    "I know many <u>interesting stories</u>.",
+    "Look at <u>the benches</u> over there.",
+    "Tony brushes <u>his teeth</u> every morning."
    ],
    "accept": [
     "2",
@@ -251,13 +251,13 @@
    "answerModeTag": "Choose · 고르기",
    "label": "5",
    "type": "mc",
-   "promptEn": "① I ate three pieces of chocolate cake.\n② John will have a bowl of salad.\n③ Can I have two slices of mango juice?\n④ Helen bought two bottles of milk at the grocery.\n⑤ Mom always drinks a cup of coffee after a meal.",
+   "promptEn": "① I ate <u>three pieces of chocolate cake</u>.\n② John will have <u>a bowl of salad</u>.\n③ Can I have <u>two slices of mango juice</u>?\n④ Helen bought <u>two bottles of milk</u> at the grocery.\n⑤ Mom always drinks <u>a cup of coffee</u> after a meal.",
    "choices": [
-    "I ate three pieces of chocolate cake.",
-    "John will have a bowl of salad.",
-    "Can I have two slices of mango juice?",
-    "Helen bought two bottles of milk at the grocery.",
-    "Mom always drinks a cup of coffee after a meal."
+    "I ate <u>three pieces of chocolate cake</u>.",
+    "John will have <u>a bowl of salad</u>.",
+    "Can I have <u>two slices of mango juice</u>?",
+    "Helen bought <u>two bottles of milk</u> at the grocery.",
+    "Mom always drinks <u>a cup of coffee</u> after a meal."
    ],
    "accept": [
     "3",
@@ -324,7 +324,8 @@
    "blanks": 1,
    "accept": [
     "three slices of pizza"
-   ]
+   ],
+   "phraseBlanks": true
   },
   {
    "id": "q08b",
@@ -340,13 +341,14 @@
    "accept": [
     "Two glasses of orange juice",
     "two glasses of orange juice"
-   ]
+   ],
+   "phraseBlanks": true
   },
   {
    "id": "q09",
    "section": "9-12",
    "sectionTitle": "[9–12]",
-   "sectionInstructionKo": "[9–12] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "[9] 다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "9",
@@ -369,7 +371,7 @@
    "id": "q10",
    "section": "9-12",
    "sectionTitle": "[9–12]",
-   "sectionInstructionKo": "[9–12] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "[10] 다음 중 빈칸에 들어갈 단어가 나머지와 다른 하나를 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "10",
@@ -392,7 +394,7 @@
    "id": "q11",
    "section": "9-12",
    "sectionTitle": "[9–12]",
-   "sectionInstructionKo": "[9–12] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "[11] 다음 중 주어진 우리말을 바르게 영작한 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "11",
@@ -415,7 +417,7 @@
    "id": "q12",
    "section": "9-12",
    "sectionTitle": "[9–12]",
-   "sectionInstructionKo": "[9–12] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "[12] 다음 중 어법상 알맞은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "12",

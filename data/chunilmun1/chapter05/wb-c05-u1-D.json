@@ -42,11 +42,10 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "D1",
       "type": "fill",
-      "promptEn": "I'll have only ________ for breakfast. (bread)",
+      "promptEn": "나는 아침으로 빵 한 덩이만 먹을 거야.\n(bread)\n→ I'll have only ________ for breakfast.",
       "blanks": 1,
       "accept": [
-        "a loaf of bread",
-        "a loaf of"
+        "a loaf of bread"
       ]
     },
     {
@@ -58,10 +57,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "D2",
       "type": "fill",
-      "promptEn": "Could you give us ________? (orange juice)",
+      "promptEn": "저희에게 오렌지 주스 두 잔을 주시겠어요?\n(orange juice)\n→ Could you give us ________ ?",
       "blanks": 1,
       "accept": [
-        "two glasses of orange juice"
+        "two glasses of orange juice",
+        "two cups of orange juice"
       ]
     },
     {
@@ -73,7 +73,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "D3",
       "type": "fill",
-      "promptEn": "My father told interesting ________ to us. (story)",
+      "promptEn": "우리 아버지는 우리에게 재미있는 이야기들을 말씀해주셨다.\n(story)\n→ My father told interesting ________ to us.",
       "blanks": 1,
       "accept": [
         "stories"
@@ -88,9 +88,10 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "D4",
       "type": "fill",
-      "promptEn": "We left ________ last night. (pizza)",
+      "promptEn": "우리는 어젯밤에 피자 5조각을 남겼다.\n(pizza)\n→ We left ________ last night.",
       "blanks": 1,
       "accept": [
+        "five slices of pizza",
         "five pieces of pizza"
       ]
     },
@@ -103,7 +104,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "D5",
       "type": "fill",
-      "promptEn": "The chef is cutting some ________ for French fries. (potato)",
+      "promptEn": "요리사가 감자튀김을 위한 감자 몇 개를 썰고 있다.\n(potato)\n→ The chef is cutting some ________ for French fries.",
       "blanks": 1,
       "accept": [
         "potatoes"
@@ -118,7 +119,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "D6",
       "type": "fill",
-      "promptEn": "The ________ and cats in the movie are very cute. (mouse)",
+      "promptEn": "그 영화 속의 쥐들과 고양이들은 아주 귀여웠다.\n(mouse)\n→ The ________ and cats in the movie are very cute.",
       "blanks": 1,
       "accept": [
         "mice"

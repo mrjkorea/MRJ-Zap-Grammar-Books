@@ -40,11 +40,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B1",
       "type": "fill",
-      "promptEn": "그림: 점심으로 피자 두 조각.\nWe had ________ ________ pizza for lunch. (slice)",
-      "blanks": 2,
+      "promptEn": "그림: 점심으로 피자 두 조각.\nWe had ________ pizza for lunch. (slice)",
+      "blanks": 1,
       "accept": [
-        "two|slices of"
-      ]
+        "two slices of"
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "b02",
@@ -55,11 +56,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B2",
       "type": "fill",
-      "promptEn": "그림: 매일 우유 두 잔.\nLaura drinks ________ ________ milk every day. (glass)",
-      "blanks": 2,
+      "promptEn": "그림: 매일 우유 두 잔.\nLaura drinks ________ milk every day. (glass)",
+      "blanks": 1,
       "accept": [
-        "two|glasses of"
-      ]
+        "two glasses of"
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "b03",
@@ -70,11 +72,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B3",
       "type": "fill",
-      "promptEn": "그림: 아침으로 밥 한 그릇.\nMinsu ate ________ ________ rice for breakfast. (bowl)",
-      "blanks": 2,
+      "promptEn": "그림: 아침으로 밥 한 그릇.\nMinsu ate ________ rice for breakfast. (bowl)",
+      "blanks": 1,
       "accept": [
-        "a|bowl of"
-      ]
+        "a bowl of"
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "b04",
@@ -85,11 +88,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B4",
       "type": "fill",
-      "promptEn": "그림: 오늘 커피 두 잔.\nMy sister drank ________ ________ coffee today. (cup)",
-      "blanks": 2,
+      "promptEn": "그림: 오늘 커피 두 잔.\nMy sister drank ________ coffee today. (cup)",
+      "blanks": 1,
       "accept": [
-        "two|cups of"
-      ]
+        "two cups of"
+      ],
+      "phraseBlanks": true
     }
   ]
 }
