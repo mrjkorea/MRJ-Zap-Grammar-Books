@@ -42,11 +42,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C1",
       "type": "fill",
-      "promptEn": "I am ________ ________ my little brother. (patient)",
-      "blanks": 3,
+      "promptEn": "I am ________ my little brother. (patient)",
+      "blanks": 1,
       "accept": [
         "more patient than"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "c02",
@@ -57,11 +58,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C2",
       "type": "fill",
-      "promptEn": "This is ________ ________ from my house. (close, supermarket)",
-      "blanks": 3,
+      "promptEn": "This is ________ from my house. (close, supermarket)",
+      "blanks": 1,
       "accept": [
         "the closest supermarket"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "c03",
@@ -72,11 +74,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C3",
       "type": "fill",
-      "promptEn": "This book is ________ ________ that book. (thick)",
-      "blanks": 2,
+      "promptEn": "This book is ________ that book. (thick)",
+      "blanks": 1,
       "accept": [
         "thicker than"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "c04",
@@ -87,11 +90,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C4",
       "type": "fill",
-      "promptEn": "Lake Baikal is ________ ________ in the world. (lake, deep)",
-      "blanks": 3,
+      "promptEn": "Lake Baikal is ________ in the world. (lake, deep)",
+      "blanks": 1,
       "accept": [
         "the deepest lake"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "c05",
@@ -102,11 +106,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C5",
       "type": "fill",
-      "promptEn": "Terry got ________ ________ in the contest. (result, good)",
-      "blanks": 3,
+      "promptEn": "Terry got ________ in the contest. (result, good)",
+      "blanks": 1,
       "accept": [
         "the best result"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "c06",
@@ -117,11 +122,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C6",
       "type": "fill",
-      "promptEn": "Her health is ________ ________ last week. (bad)",
-      "blanks": 2,
+      "promptEn": "Her health is ________ last week. (bad)",
+      "blanks": 1,
       "accept": [
         "worse than"
-      ]
+      ],
+      "phraseBlanks": true
     }
   ]
 }

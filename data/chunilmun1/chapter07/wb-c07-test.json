@@ -327,8 +327,8 @@
         "different — differently"
       ],
       "accept": [
-        "4",
-        "④"
+        "1",
+        "①"
       ],
       "answer": "4"
     },
@@ -350,8 +350,8 @@
         "ⓔ"
       ],
       "accept": [
-        "1",
-        "①"
+        "2",
+        "②"
       ],
       "answer": "1"
     },
@@ -498,7 +498,8 @@
       "accept": [
         "never goes out at night",
         "Sujin never goes out at night"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "q14b",
@@ -514,7 +515,8 @@
       "accept": [
         "is usually with her friends",
         "Sujin is usually with her friends"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "q15a",
@@ -529,7 +531,8 @@
       "blanks": 1,
       "accept": [
         "more expensive than"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "q15b",
@@ -544,7 +547,8 @@
       "blanks": 1,
       "accept": [
         "larger than"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "q15c",
@@ -559,7 +563,8 @@
       "blanks": 1,
       "accept": [
         "the most popular"
-      ]
+      ],
+      "phraseBlanks": true
     }
   ],
   "testId": "wb-c07-test",

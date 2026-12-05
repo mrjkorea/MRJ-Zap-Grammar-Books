@@ -45,7 +45,7 @@
       "promptEn": "There are ________ ________ on the road. (sign)",
       "blanks": 2,
       "accept": [
-        "many signs"
+        "many|signs"
       ]
     },
     {
@@ -60,8 +60,7 @@
       "promptEn": "I will go and get ________ ________. (hot, something)",
       "blanks": 2,
       "accept": [
-        "something hot",
-        "hot something"
+        "something|hot"
       ]
     },
     {
@@ -73,10 +72,10 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "D3",
       "type": "fill",
-      "promptEn": "Dongho has ________ ________ about wild flowers. (knowledge)",
-      "blanks": 2,
+      "promptEn": "Dongho has ________ ________ ________ about wild flowers. (knowledge)",
+      "blanks": 3,
       "accept": [
-        "a little knowledge"
+        "a|little|knowledge"
       ]
     },
     {
@@ -91,7 +90,7 @@
       "promptEn": "I'm planning ________ ________ this Saturday. (special, nothing)",
       "blanks": 2,
       "accept": [
-        "nothing special"
+        "nothing|special"
       ]
     },
     {
@@ -106,7 +105,7 @@
       "promptEn": "The reading club has ________ ________ ________. (member)",
       "blanks": 3,
       "accept": [
-        "a few members"
+        "a|few|members"
       ]
     },
     {
@@ -121,7 +120,7 @@
       "promptEn": "그 어린 소녀는 예의가 발랐다. (young, be, girl, the, polite)\n________ ________ ________ ________ ________.",
       "blanks": 5,
       "accept": [
-        "The young girl is polite."
+        "The|young|girl|is|polite"
       ]
     }
   ]
