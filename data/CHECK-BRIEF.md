@@ -63,6 +63,11 @@ disagreement in `data/<book>/<block>/CHAPTER-SOURCE.md`.
 - No commit to `main`. Your own branch only. No pull request.
 - No guessing. A fix you cannot prove from the page is a note, not an edit.
 
+## Push or it did not happen
+
+Your work is only real when it is committed and pushed on your own branch. A finished
+message with no pushed branch is a failed job: the work is lost and has to be redone.
+
 ## Report
 
 One short message: block, pages read, items checked, how many corrections, the two audit

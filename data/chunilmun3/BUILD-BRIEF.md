@@ -91,6 +91,11 @@ show, you are not finished. Never report a block as done because one half is don
 - No guessed item to fill a gap. A missing item is reported, not invented.
 - No commit to `main`. Work on your own branch only.
 
+## Push or it did not happen
+
+Your work is only real when it is committed and pushed on your own branch. A finished
+message with no pushed branch is a failed job: the work is lost and has to be redone.
+
 ## 8. Report back
 
 One short message: block name, files written, item count, the two audit results, and any
