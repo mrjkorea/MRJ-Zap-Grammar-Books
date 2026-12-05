@@ -159,7 +159,7 @@
         "X"
       ],
       "rewriteAccept": [
-        "Didn't she live"
+        "Didn't"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
     },
@@ -237,11 +237,14 @@
       "type": "ox",
       "promptEn": "Give him these photos, <u>won't you</u>?",
       "accept": [
-        "O"
+        "X"
       ],
       "choices": [
         "O",
         "X"
+      ],
+      "rewriteAccept": [
+        "will you"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
     }

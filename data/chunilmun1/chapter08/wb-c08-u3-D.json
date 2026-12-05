@@ -42,8 +42,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D1",
       "type": "sentence",
-      "promptEn": "The dogs weren't fat, were they? (fat, be)",
+      "promptEn": "그 개들은 뚱뚱하지 않았어, 그렇지? (fat, be)\n→ The dogs ________, ________?",
       "accept": [
+        "weren't fat, were they",
         "The dogs weren't fat, were they?"
       ]
     },
@@ -56,8 +57,10 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D2",
       "type": "sentence",
-      "promptEn": "She didn't watch the musical, did she? (watch, the musical)",
+      "promptEn": "그녀는 그 뮤지컬을 보지 않았어, 그렇지? (watch, the musical)\n→ She ________, ________?",
       "accept": [
+        "didn't watch the musical, did she",
+        "did not watch the musical, did she",
         "She didn't watch the musical, did she?"
       ]
     },
@@ -70,9 +73,10 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D3",
       "type": "sentence",
-      "promptEn": "Shall we have dinner? (dinner, have)",
+      "promptEn": "저녁 식사를 할래? (dinner, have)\n→ ________, ________?",
       "accept": [
-        "Shall we have dinner?"
+        "Let's have dinner, shall we",
+        "Let's have dinner, shall we?"
       ]
     },
     {
@@ -84,7 +88,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D4",
       "type": "sentence",
-      "promptEn": "Isn't this watch expensive? (expensive, this watch)",
+      "promptEn": "이 시계는 비싸지 않니? (expensive, this watch)\n→ ________?",
       "accept": [
         "Isn't this watch expensive?"
       ]
@@ -98,9 +102,10 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D5",
       "type": "sentence",
-      "promptEn": "Will you show me your ticket? (to me, show, your ticket)",
+      "promptEn": "저에게 당신의 티켓을 보여주실래요? (to me, show, your ticket)\n→ ________, ________?",
       "accept": [
-        "Will you show me your ticket?"
+        "Show your ticket to me, will you",
+        "Show your ticket to me, will you?"
       ]
     },
     {
@@ -112,8 +117,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D6",
       "type": "sentence",
-      "promptEn": "The museum opens every day, doesn't it? (open, every day)",
+      "promptEn": "그 박물관은 매일 문을 열어, 그렇지 않니? (open, every day)\n→ The museum ________, ________?",
       "accept": [
+        "opens every day, doesn't it",
         "The museum opens every day, doesn't it?"
       ]
     }
