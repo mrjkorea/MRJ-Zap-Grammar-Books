@@ -206,17 +206,17 @@
       "answerModeTag": "Choose · 고르기",
       "label": "1",
       "type": "mc",
-      "promptEn": "<보기> You may catch a cold. Wear a warm jacket.",
+      "promptEn": "<보기> You [may] catch a cold. Wear a warm jacket.",
       "accept": [
         "2",
         "②"
       ],
       "choices": [
-        "May I use your bike for a moment?",
-        "The work may not be difficult for you.",
-        "May I leave school earlier than usual today?",
-        "You may not bring outside food into the restaurant.",
-        "You may take a short break now."
+        "[May] I use your bike for a moment?",
+        "The work [may] not be difficult for you.",
+        "[May] I leave school earlier than usual today?",
+        "You [may] not bring outside food into the restaurant.",
+        "You [may] take a short break now."
       ],
       "answer": "2"
     },
@@ -296,11 +296,11 @@
         "①"
       ],
       "choices": [
-        "That restaurant must be famous. There's a long line.",
-        "You must obey the rules during the game.",
-        "You must discuss it with your teacher first.",
-        "You must wear sunscreen on the beach.",
-        "We must clean the living room before guests arrive."
+        "That restaurant [must] be famous. There's a long line.",
+        "You [must] obey the rules during the game.",
+        "You [must] discuss it with your teacher first.",
+        "You [must] wear sunscreen on the beach.",
+        "We [must] clean the living room before guests arrive."
       ],
       "answer": "1"
     },
@@ -382,7 +382,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "9",
       "type": "mc",
-      "promptEn": "A: Can I go outside and play now?\nB: No, don't do that. It's too cold.",
+      "promptEn": "A: Can I go outside and play now?\nB: No, [don't do that]. It's too cold.",
       "accept": [
         "2|4",
         "4|2",
@@ -459,7 +459,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "13",
       "type": "mc",
-      "promptEn": "Online shopping is very convenient. We just turn on the computer or cell phone, and order something with a single click. We ________ go to the stores.",
+      "promptEn": "Online shopping is very convenient. We just turn on the computer or cell phone, and order something with a single click. We ________ go to the store.",
       "accept": [
         "3",
         "③"
@@ -482,7 +482,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "14",
       "type": "mc",
-      "promptEn": "Friday, July 20\nThe camping trip was terrible. We ⓐ can't ⓑ started a fire because of the heavy rain. So, we ⓒ have to ⓓ ate cold food for dinner. We will ⓔ chose a better trip next time.",
+      "promptEn": "Friday, July 20\nThe camping trip was terrible. We ⓐ [can't] ⓑ [started] a fire because of the heavy rain. So, we ⓒ [have to] ⓓ [ate] cold food for dinner. We will ⓔ [chose] a better trip next time.",
       "accept": [
         "4",
         "④"
