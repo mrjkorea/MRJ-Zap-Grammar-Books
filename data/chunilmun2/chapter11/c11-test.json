@@ -309,7 +309,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "4",
       "type": "mc",
-      "promptEn": "다음 보기에서 고르세요.",
+      "promptEn": "다음 중 어법상 알맞지 않은 문장을 모두 고르세요.",
       "accept": [
         "3|4",
         "4|3",
@@ -449,13 +449,13 @@
       "answerModeTag": "Choose · 고르기",
       "label": "11",
       "type": "mc",
-      "promptEn": "• I set my alarm (A) I went to sleep.\n• My dad likes to watch a movie (B) it gives him happiness.",
+      "promptEn": "• I set my alarm ________ (A) ________ I went to sleep.\n• My dad likes to watch a movie ________ (B) ________ it gives him happiness.",
       "choices": [
         "before — so",
         "after — and",
         "before — because",
-        "when — and",
-        "after — so"
+        "when — so",
+        "after — and"
       ],
       "accept": [
         "3",
@@ -472,7 +472,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "12",
       "type": "mc",
-      "promptEn": "• Ask me (A) you don't know the way.\n• (B) you take some rest, you will get sick.",
+      "promptEn": "• Ask me ________ (A) ________ you don't know the way.\n• ________ (B) ________ you take some rest, you will get sick.",
       "choices": [
         "and — Unless",
         "and — If",
@@ -554,7 +554,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "16",
       "type": "sentence",
-      "promptEn": "Clair: Why did you look so tired this morning?\nEric: I woke up too late. So I had to run to school.\n→ Eric woke up ________.",
+      "promptEn": "Clair: Why did you look so tired this morning?\nEric: I woke up too late. So I had to run to school.\n→ Eric woke up ________ to school. (so ~ that)",
       "accept": [
         "Eric woke up so late that he had to run to school.",
         "Eric woke up so late that he had to run.",
