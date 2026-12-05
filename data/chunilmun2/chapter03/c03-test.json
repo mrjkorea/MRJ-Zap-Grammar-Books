@@ -198,11 +198,11 @@
         "④"
       ],
       "choices": [
-        "Can you imagine the world without the Internet?",
-        "He can repair almost everything with the right tools.",
-        "He can dance various styles, from jazz to hip-hop.",
-        "Can I have some more juice on the table?",
-        "How fast can you run 100 meters?"
+        "[Can] you imagine the world without internet?",
+        "He [can] repair almost everything with the right tools.",
+        "He [can] dance various styles, from jazz to hip-hop.",
+        "[Can] I have some more juice on the table?",
+        "How fast [can] you run 100 meters?"
       ],
       "answer": "4"
     },
@@ -252,11 +252,11 @@
         "③"
       ],
       "choices": [
-        "Lora could not find anything to eat.",
-        "Thanks to your help, I could pass the exam.",
-        "Could you show me the way to the National Museum?",
-        "He was very sick, so he could not go to school yesterday.",
-        "I could not sleep well last night."
+        "Lora [could] not find anything to eat.",
+        "Thanks to your help, I [could] pass the exam.",
+        "[Could] you show me the way to the National Museum?",
+        "He was very sick, so he [could] not go to school yesterday.",
+        "I [could] not sleep well last night."
       ],
       "answer": "3"
     },
@@ -275,11 +275,11 @@
         "①"
       ],
       "choices": [
-        "Tom must complete his report by 10 o'clock.",
-        "Susan must be tired after her hard work.",
-        "She must be angry at his rude actions.",
-        "There must be something in the box. It looks so heavy.",
-        "The rumor about him must be true."
+        "Tom [must] complete his report by 10 o'clock.",
+        "Susan [must] be tired after her hard work.",
+        "She [must] get angry at his rude actions.",
+        "There [must] be something in the box. It looks so heavy.",
+        "The rumor about him [must] be true."
       ],
       "answer": "1"
     },
@@ -298,11 +298,11 @@
         "⑤"
       ],
       "choices": [
-        "Jane may agree with the decision.",
-        "She may need some help with her project.",
-        "Bill may be late for the class because he woke up late.",
-        "There may be heavy rain later, so bring an umbrella.",
-        "You may visit us at any time."
+        "Jane [may] agree with the decision.",
+        "She [may] need some help with her project.",
+        "Bill [may] be late for the class because he woke up late.",
+        "There [may] be heavy rain later, so bring an umbrella.",
+        "You [may] visit us at any time."
       ],
       "answer": "5"
     },
@@ -404,7 +404,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "12a",
       "type": "sentence",
-      "promptEn": "Sumi: Mom, can I have more rice?\nMom: Yes, but (1) 조금 천천히 먹는 게 좋겠어. (better, eat slowly)",
+      "promptEn": "Sumi: Mom, can I have more rice?\nMom: Yes, but (1) [너는 천천히 먹는 게 좋겠어.] (better, eat slowly)",
       "accept": [
         "you had better eat slowly",
         "You had better eat slowly",
@@ -420,7 +420,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "12b",
       "type": "sentence",
-      "promptEn": "Sumi: Okay. I want something to drink.\nMom: (2) 물 좀 마실래? (would, you, drink)",
+      "promptEn": "Sumi: Okay. I want something to drink.\nMom: (2) [물 좀 마실래?] (would, you, drink)\n(2) ________________ some water?",
       "accept": [
         "Would you like to drink some water",
         "Would you like to drink some water?"
