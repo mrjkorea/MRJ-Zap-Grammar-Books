@@ -15,6 +15,8 @@ This book (`bookId: chunilmun-grammar-3`) is being built the same way as book 2
   `Unit Exercise` under the chapter). Read both before you decide a key is missing: a
   workbook item whose key you cannot find is usually on `k-312` to `k-330`.
 - The finished chapter 1 of book 3 is the format model: `data/chunilmun3/chapter01/*.json`.
+  Careful: chapter 1 currently has its STUDENT half only. Do not copy that gap: your block
+  needs the workbook half too (`wb-cNN-*.json`).
 - Book 2, same chapters, is the second model: `data/chunilmun2/chapterNN/*.json`,
   including `CHAPTER-SOURCE.md` (a short note of page facts found while checking).
 
