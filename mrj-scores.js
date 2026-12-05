@@ -143,6 +143,14 @@
           unit_title: opts.unitTitle || undefined,
           item_id: itemId,
           item_type: opts.itemType || "activity",
+          /* The question as the student saw it, and what they answered against the
+             key. Columns AQ, AS and AT exist in ClassroomMetrics; without these
+             three a wrong answer list cannot be built from the sheet. */
+          item_prompt: opts.itemPrompt ? String(opts.itemPrompt).slice(0, 400) : undefined,
+          submitted_answer:
+            opts.submittedAnswer != null ? String(opts.submittedAnswer).slice(0, 500) : undefined,
+          correct_answer:
+            opts.correctAnswer != null ? String(opts.correctAnswer).slice(0, 500) : undefined,
           score_value: typeof opts.scoreValue === "number" ? opts.scoreValue : "",
           score_max: typeof opts.scoreMax === "number" ? opts.scoreMax : "",
           score_pct: pct,

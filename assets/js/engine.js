@@ -325,7 +325,81 @@
     return [{ id: item.id, subId: item.id, correct: gradeItem(item, resp) }];
   }
 
-  function postQuestionMetric(practice, metricItemId, correct, durationSeconds) {
+  /* What the student gave and what the key wanted, for the score book.
+     Logging only: grading above is unchanged. */
+  function listText(v) {
+    if (v == null) return "";
+    return Array.isArray(v) ? v.join(" | ") : String(v);
+  }
+
+  function choiceText(item, indexes) {
+    var choices = item.choices || [];
+    return indexes
+      .map(function (i) {
+        return (CIRCLED_CHOICES.charAt(i) || "") + " " + String(choices[i] == null ? "" : choices[i]);
+      })
+      .join(" | ");
+  }
+
+  function answerOfUnit(item, resp, unit) {
+    resp = resp || {};
+    if (item.type === "match") {
+      var pairs = matchPairsOf(item);
+      var pair = pairs[unit && unit.pairIndex != null ? unit.pairIndex : 0];
+      if (!pair) return { given: "", key: "" };
+      var links = resp.links || {};
+      var chosen = links[pair.left];
+      return { given: chosen == null ? "" : String(chosen), key: String(pair.right == null ? "" : pair.right) };
+    }
+    if (item.type === "ox") {
+      var g = gradeOxParts(item, resp);
+      return {
+        given: g.picked + (g.needsRewrite ? " / " + String(resp.rewrite || "") : ""),
+        key: g.key + (g.needsRewrite ? " / " + listText(item.rewriteAccept) : ""),
+      };
+    }
+    if (item.type === "mc") {
+      return {
+        given: choiceText(item, selectedChoiceIndexes(item, resp)),
+        key: choiceText(item, expectedChoiceIndexes(item)) || listText(item.accept),
+      };
+    }
+    if (item.type === "parts") {
+      var spec = item.parts || [];
+      var got = resp.parts ? resp.parts.slice() : String(resp.value == null ? "" : resp.value).split("|");
+      var givenParts = [], keyParts = [];
+      for (var i = 0; i < spec.length; i++) {
+        var part = spec[i], raw = got[i];
+        if (part.kind === "mc" && part.choices) {
+          var gi = choiceIndexFromToken({ choices: part.choices }, raw);
+          givenParts.push(gi >= 0 ? String(part.choices[gi]) : String(raw == null ? "" : raw));
+          var ki = choiceIndexFromToken({ choices: part.choices }, (part.accept || [""])[0]);
+          keyParts.push(ki >= 0 ? String(part.choices[ki]) : listText(part.accept));
+        } else {
+          givenParts.push(String(raw == null ? "" : raw));
+          keyParts.push(listText(part.accept));
+        }
+      }
+      return { given: givenParts.join(" | "), key: keyParts.join(" | ") };
+    }
+    return {
+      given: resp.parts ? listText(resp.parts) : String(resp.value == null ? "" : resp.value),
+      key: listText(item.accept),
+    };
+  }
+
+  function promptOfUnit(item, unit) {
+    var text = item.promptKo || item.prompt || item.stem || "";
+    if (!text && item.type === "match") {
+      var pairs = matchPairsOf(item);
+      var pair = pairs[unit && unit.pairIndex != null ? unit.pairIndex : 0];
+      if (pair) text = "pair " + ((unit.pairIndex || 0) + 1) + ": " + pair.left;
+    }
+    if (!text && item.label) text = item.label;
+    return String(text).slice(0, 400);
+  }
+
+  function postQuestionMetric(practice, metricItemId, correct, durationSeconds, given, key, prompt) {
     if (!root.MRJ_SCORES) return;
     var pid = practiceIdOf(practice);
     var ctx = metricsContext(practice);
@@ -337,6 +411,9 @@
       unitTitle: ctx.unitTitle,
       itemId: itemMetricId(pid, metricItemId),
       itemType: "question",
+      itemPrompt: prompt || "",
+      submittedAnswer: given == null ? "" : String(given).slice(0, 500),
+      correctAnswer: key == null ? "" : String(key).slice(0, 500),
       scoreValue: correct ? 1 : 0,
       scoreMax: 1,
       scorePct: correct ? 100 : 0,
@@ -368,9 +445,10 @@
           metricId: itemMetricId(pid, u.subId),
           correct: u.correct,
         });
-        if (item.type === "match") {
-          postQuestionMetric(practice, u.subId, u.correct, duration);
-        }
+        /* Every question of every practice is recorded right or wrong, with the
+           student's answer and the key, so a wrong answer list always exists. */
+        var ans = answerOfUnit(item, resp, u);
+        postQuestionMetric(practice, u.subId, u.correct, duration, ans.given, ans.key, promptOfUnit(item, u));
       });
       results.push({ id: item.id, correct: itemOk });
     });
