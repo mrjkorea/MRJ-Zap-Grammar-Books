@@ -14,15 +14,15 @@ One cloud agent per block, from `data/chunilmun3/BUILD-BRIEF.md`, working from t
 images in `data/chunilmun3/_src/<block>/`. Never from a text extract: book 3's PDF text
 layer is garbled.
 
-- Book 3 now holds 1,398 items. Blocks with both halves: ch01–ch08 (ch01 117, ch02 105,
-  ch03 106, ch04 203, ch05 111, ch06 173, ch07 146, ch08 155).
-- Still student-only, workbook half missing: ch09 (69), ch10 (61), ch11 (76), ch12 (51).
-  Reviews: 01 has 25 items, 02 and 03 came back empty.
-- Three agents reported finished without pushing their branch, so their work was lost:
-  ch12 build, book 1 ch05 check (34 corrections), book 2 ch09 check. All relaunched.
-  Both briefs now say a job that does not push counts as failed.
-- After every merge: `node scripts/audit-key-answers.js` (0 failures, now 20,154 items) and
-  the item count per block by half (a block with 10 files has no workbook half).
+- Book 3 holds 1,448 items. Complete (both halves): ch01–ch08. Student-only, rebuild
+  running: ch09, ch10, ch11, ch12, review 02, review 03.
+- Why four rebuilds produced no workbook half: the launch prompt gave one broken folder
+  path ("ch10 wb10 (both folders)"), so the agents read the student folder only. The
+  launcher now names both folders on separate lines and says both halves are required.
+- Losses: three agents ended without pushing (book 1 ch05 check, book 2 ch09 check, book 3
+  ch12). Briefs and launchers now say: push one commit first, then after every unit.
+- Merge conflicts: the newer agent's rebuild wins on its own block folder; shared notes keep
+  main's copy. `collect.py` does that automatically.
 - Launch more or restart a dead block: `python3 launch_bk3.py "chapter 10"` (keys:
   `workbook 01`, `chapter 02` … `chapter 12`, `review 01`, `review 02`, `review 03`).
 - Buttons for a block only after it is merged, checked and has its sound.
