@@ -323,12 +323,13 @@
       "answerModeTag": "Choose · 고르기",
       "label": "4",
       "type": "mc",
-      "promptEn": "I remember ① the song ② which ③ she ④ taught to me.",
+      "promptEn": "I remember ① <u>the song</u> ② <u>which</u> ③ <u>she</u> ④ <u>taught to</u> ⑤ <u>me</u>.",
       "choices": [
         "the song",
         "which",
         "she",
-        "taught to me"
+        "taught to",
+        "me"
       ],
       "accept": [
         "2",
