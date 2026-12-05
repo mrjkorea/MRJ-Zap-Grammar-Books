@@ -14,8 +14,14 @@ One cloud agent per block, from `data/chunilmun3/BUILD-BRIEF.md`, working from t
 images in `data/chunilmun3/_src/<block>/`. Never from a text extract: book 3's PDF text
 layer is garbled.
 
-- Book 3 holds 1,448 items. Complete (both halves): ch01–ch08. Student-only, rebuild
-  running: ch09, ch10, ch11, ch12, review 02, review 03.
+- Book 3 holds 1,448 items. Complete (both halves): ch01, ch04, ch05, ch06, ch07, ch08.
+  Student half missing: ch02, ch03. Workbook half missing: ch09, ch10, ch11, ch12,
+  review 02, review 03.
+- ROOT CAUSE found 2026-12-06 07:55: the key image set stopped at k-330 (workbook ch08).
+  Student keys for ch01–03 (k-274 to k-284) and workbook keys for ch08–12 and reviews
+  2–3 (k-331 to k-344) were never rendered, so the agents correctly refused to guess and
+  wrote nothing. All 71 key pages are now in `_src/_keys/` (k-274 to k-344) and the
+  brief lists the true ranges. Six workbook halves and two student halves relaunched.
 - Why four rebuilds produced no workbook half: the launch prompt gave one broken folder
   path ("ch10 wb10 (both folders)"), so the agents read the student folder only. The
   launcher now names both folders on separate lines and says both halves are required.
