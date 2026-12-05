@@ -335,12 +335,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "8",
       "type": "fill",
-      "promptKo": "저 집은 깨끗하지 않아.",
-      "promptEn": "That house ________ ________ ________ . (clean)",
-      "blanks": 3,
+      "promptKo": "저 집은 깨끗하지 않아. (clean)",
+      "promptEn": "That house ________ ________ .",
+      "blanks": 2,
       "accept": [
-        "is|not|clean",
-        "is|not|clean."
+        "isn't|clean"
       ]
     },
     {
