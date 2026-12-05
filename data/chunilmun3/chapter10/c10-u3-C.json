@@ -4,7 +4,7 @@
  "appName": "천일문 Grammar 3",
  "practiceId": "cm3:c10:u3-C",
  "title": "Unit Exercise — Section C",
- "subtitle": "주의해야 할 가정법 · POINT 5·6 (p. 147)",
+ "subtitle": "주의해야 할 가정법 빈칸 · POINT 5·6 (p. 147)",
  "pages": "147",
  "timerMinutes": 20,
  "unitId": "chapter-10",
@@ -47,7 +47,12 @@
    ],
    "blanks": 3,
    "promptKo": "날씨가 시원하다면, 야외에서 바비큐 파티를 할 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "blankPartLabels": [
+    "1",
+    "2",
+    "3"
+   ]
   },
   {
    "id": "c02",
@@ -64,7 +69,12 @@
    ],
    "blanks": 3,
    "promptKo": "에어컨이 없다면, 여름에 우리 교실은 무척 더울 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "blankPartLabels": [
+    "1",
+    "2",
+    "3"
+   ]
   },
   {
    "id": "c03",
@@ -81,7 +91,13 @@
    ],
    "blanks": 4,
    "promptKo": "커피가 없다면, 나는 하루를 시작하지 못할 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "blankPartLabels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
   },
   {
    "id": "c04",
@@ -92,14 +108,20 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "C4",
    "type": "fill",
-   "promptEn": "우리가 방을 정리할 시간이야. 너무 지저분해. (time, it's, clean up, we)\n→ ________________ ________________ ________________ ________________ the room. It's so messy.",
+   "promptEn": "우리가 방을 정리할 시간이야. 너무 지저분해. (time, it's, clean up, we)\n→ ________________ ________________ ________________ ________________ ________________ the room. It's so messy.",
    "accept": [
-    "It's|time|we|cleaned up"
+    "It's|time|we|cleaned|up"
    ],
-   "blanks": 4,
+   "blanks": 5,
    "promptKo": "우리가 방을 정리할 시간이야. 너무 지저분해.",
    "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
-   "phraseBlanks": true
+   "blankPartLabels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
   },
   {
    "id": "c05",
@@ -110,13 +132,20 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "C5",
    "type": "fill",
-   "promptEn": "CCTV가 없었다면, 경찰은 그 범인을 잡지 못했을 텐데. (not, be, for, it)\n→ ________________ ________________ ________________ ________________ ________________ the CCTV, the police might not have caught the criminal.",
+   "promptEn": "CCTV가 없었다면, 경찰은 그 범인을 잡지 못했을 텐데. (not, be, for, it)\n→ ________________ ________________ ________________ ________________ the CCTV, the police might not have caught the criminal.",
    "accept": [
-    "Had|it|not|been|for"
+    "Had it|not|been|for"
    ],
-   "blanks": 5,
+   "blanks": 4,
    "promptKo": "CCTV가 없었다면, 경찰은 그 범인을 잡지 못했을 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true,
+   "blankPartLabels": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
   }
  ]
 }

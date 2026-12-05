@@ -4,7 +4,7 @@
  "appName": "천일문 Grammar 3",
  "practiceId": "cm3:c10:u1-B",
  "title": "Unit Exercise — Section B",
- "subtitle": "가정법 과거·과거완료 · POINT 1·2 (p. 142)",
+ "subtitle": "가정법 과거·과거완료 문장 완성 · POINT 1·2 (p. 142)",
  "pages": "142",
  "timerMinutes": 20,
  "unitId": "chapter-10",
@@ -40,13 +40,18 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "B1",
    "type": "fill",
-   "promptEn": "내가 영화감독이 된다면, 액션 영화를 만들 텐데. (become, will, make)\n→ If ________________ a movie director, I ________________ ________________ an action film.",
+   "promptEn": "내가 영화감독이 된다면, 액션 영화를 만들 텐데. (become, will, make)\n→ If I ________________ a movie director, I ________________ an action film.",
    "accept": [
-    "became|would|make"
+    "became|would make"
    ],
-   "blanks": 3,
+   "blanks": 2,
    "promptKo": "내가 영화감독이 된다면, 액션 영화를 만들 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true,
+   "blankPartLabels": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "b02",
@@ -57,13 +62,18 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "B2",
    "type": "fill",
-   "promptEn": "지나가 오디션을 봤다면, 가수가 될 수 있었을 텐데. (take, can, be)\n→ If Jina ________________ ________________ the audition, she ________________ ________________ ________________ a singer.",
+   "promptEn": "지나가 오디션을 봤다면, 가수가 될 수 있었을 텐데. (take, can, be)\n→ If Jina ________________ the audition, she ________________ a singer.",
    "accept": [
-    "had|taken|could|have|been"
+    "had taken|could have been"
    ],
-   "blanks": 5,
+   "blanks": 2,
    "promptKo": "지나가 오디션을 봤다면, 가수가 될 수 있었을 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true,
+   "blankPartLabels": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "b03",
@@ -74,13 +84,18 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "B3",
    "type": "fill",
-   "promptEn": "우리가 제주도를 여행한다면, 한라산을 오를 텐데. (take, will, climb)\n→ If we ________________ a trip to Jeju Island, we ________________ ________________ Mt. Halla.",
+   "promptEn": "우리가 제주도를 여행한다면, 한라산을 오를 텐데. (take, will, climb)\n→ If we ________________ a trip to Jeju Island, we ________________ Mt. Halla.",
    "accept": [
-    "took|would|climb"
+    "took|would climb"
    ],
-   "blanks": 3,
+   "blanks": 2,
    "promptKo": "우리가 제주도를 여행한다면, 한라산을 오를 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true,
+   "blankPartLabels": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "b04",
@@ -91,13 +106,18 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "B4",
    "type": "fill",
-   "promptEn": "그가 Amy에게 사과했다면, 그녀는 그를 용서했을 텐데. (apologize, may, forgive)\n→ If he ________________ ________________ to Amy, she ________________ ________________ ________________ him.",
+   "promptEn": "그가 Amy에게 사과했다면, 그녀는 그를 용서했을 텐데. (apologize, may, forgive)\n→ If he ________________ to Amy, she ________________ him.",
    "accept": [
-    "had|apologized|might|have|forgiven"
+    "had apologized|might have forgiven"
    ],
-   "blanks": 5,
+   "blanks": 2,
    "promptKo": "그가 Amy에게 사과했다면, 그녀는 그를 용서했을 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true,
+   "blankPartLabels": [
+    "1",
+    "2"
+   ]
   }
  ]
 }

@@ -154,6 +154,7 @@
     "have known",
     "will put"
    ],
+   "promptKo": "내가 기타를 연주하는 법을 안다면, 나는 너를 위해 연주할 텐데.",
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   },
   {
@@ -178,6 +179,7 @@
     "would get",
     "would have gotten"
    ],
+   "promptKo": "우리가 더 일찍 표를 예매했다면, 우리는 더 좋은 좌석을 얻을 수 있었을 텐데.",
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   },
   {
@@ -193,14 +195,14 @@
    "accept": [
     "2",
     "②",
-    "If Mina spoke kindly, many people would like her. → Many people don't like Mina because she speaks kindly."
+    "If Mina spoke kindly, many people would like her. — Many people don't like Mina because she speaks kindly."
    ],
    "choices": [
-    "If he had a key, he could open the door. → He doesn't have a key, so he can't open the door.",
-    "If Mina spoke kindly, many people would like her. → Many people don't like Mina because she speaks kindly.",
-    "If I had woken up early, I would not have missed the bus. → As I didn't wake up early, I missed the bus.",
-    "If the restaurant didn't close early, I could have dinner there. → Because the restaurant closes early, I cannot have dinner there.",
-    "If Kate had followed the traffic signal, the police would not have caught her. → Kate didn't follow the traffic signal, so the police caught her."
+    "If he had a key, he could open the door. — He doesn't have a key, so he can't open the door.",
+    "If Mina spoke kindly, many people would like her. — Many people don't like Mina because she speaks kindly.",
+    "If I had woken up early, I would not have missed the bus. — As I didn't wake up early, I missed the bus.",
+    "If the restaurant didn't close early, I could have dinner there. — Because the restaurant closes early, I cannot have dinner there.",
+    "If Kate had followed the traffic signal, the police would not have caught her. — Kate didn't follow the traffic signal, so the police caught her."
    ],
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   },
@@ -218,6 +220,7 @@
     "could have had"
    ],
    "blanks": 1,
+   "promptKo": "Oliver가 어젯밤에 잠들지 않았다면, 그는 시험공부를 할 시간이 더 많았을 텐데.",
    "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
   },
   {
@@ -235,7 +238,9 @@
     "wouldn't make"
    ],
    "blanks": 1,
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "promptKo": "네가 집중한다면, 너는 같은 실수를 하지 않을 텐데.",
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true
   },
   {
    "id": "q06",
@@ -252,11 +257,11 @@
     "②|④"
    ],
    "choices": [
-    "① 그 박물관이 월요일에 문을 열면 좋을 텐데. → I wish the museum opens on Monday.",
-    "② 그 사진 속의 사자는 마치 살아있는 것처럼 보인다. → The lion in the picture looks as if it were alive.",
-    "③ Jay가 조심했다면, 접시를 깨뜨리지 않았을 텐데. → If Jay were careful, he would not have broken the dish.",
-    "④ Sam이 치과에 정기적으로 갔다면, 충치가 생기지 않았을 텐데. → If Sam had been to the dentist regularly, he would not have had bad teeth.",
-    "⑤ 내가 아프지 않다면, 나는 내 친구들과 수영하러 갈 수 있을 텐데. → I could go swimming with my friends if I had not been sick."
+    "그 박물관이 월요일에 문을 열면 좋을 텐데. — I wish the museum opens on Monday.",
+    "그 사진 속의 사자는 마치 살아있는 것처럼 보인다. — The lion in the picture looks as if it were alive.",
+    "Jay가 조심했다면, 접시를 깨뜨리지 않았을 텐데. — If Jay were careful, he would not have broken the dish.",
+    "Sam이 치과에 정기적으로 갔다면, 충치가 생기지 않았을 텐데. — If Sam had been to the dentist regularly, he would not have had bad teeth.",
+    "내가 아프지 않다면, 나는 내 친구들과 수영하러 갈 수 있을 텐데. — I could go swimming with my friends if I had not been sick."
    ],
    "select": "multi",
    "hintKo": "보기 중에서 알맞은 것을 모두 골라 누르세요. (직접 쓰지 않아요.)"
@@ -276,8 +281,13 @@
     "weren't|would invite"
    ],
    "blanks": 2,
+   "promptKo": "내가 그를 내 생일 파티에 초대하지 않을 것인데, 그가 요즘 바쁘기 때문이다.",
    "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
-   "phraseBlanks": true
+   "phraseBlanks": true,
+   "blankPartLabels": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "q08",
@@ -294,8 +304,13 @@
     "hadn't missed|could have answered"
    ],
    "blanks": 2,
+   "promptKo": "Vicky가 지난 수업에 빠졌기 때문에, 그녀는 그 질문에 대답할 수 없었다.",
    "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
-   "phraseBlanks": true
+   "phraseBlanks": true,
+   "blankPartLabels": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "q09",
@@ -311,7 +326,9 @@
     "I could finish"
    ],
    "blanks": 1,
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "promptKo": "나는 오늘 오후까지 내 숙제를 끝내지 못해서 유감이다.",
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true
   },
   {
    "id": "q10",
@@ -322,7 +339,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "10",
    "type": "mc",
-   "promptEn": "다음 중 <보기>와 의미가 같은 것을 고르세요. 보기: Without your help, I could not have fixed my bike.",
+   "promptEn": "<보기> Without your help, I could not have fixed my bike.",
    "accept": [
     "5",
     "⑤",
@@ -335,6 +352,7 @@
     "If it had not been for your help, I could not fixed my bike.",
     "If it had not been for your help, I could not have fixed my bike."
    ],
+   "promptKo": "네 도움이 없었다면, 나는 내 자전거를 고칠 수 없었을 텐데.",
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
   },
   {
@@ -352,7 +370,8 @@
    ],
    "blanks": 1,
    "promptKo": "내가 언니가 있다면, 언니에게 내 고민을 공유할 수 있을 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true
   },
   {
    "id": "q12",
@@ -369,7 +388,8 @@
    ],
    "blanks": 1,
    "promptKo": "내가 더 자신감이 있었다면, 노래 대회에 참가했을 텐데.",
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "phraseBlanks": true
   },
   {
    "id": "q13",

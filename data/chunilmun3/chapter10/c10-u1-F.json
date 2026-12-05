@@ -1,0 +1,55 @@
+{
+ "bookId": "chunilmun-grammar-3",
+ "bookTitle": "천일문 GRAMMAR LEVEL 3",
+ "appName": "천일문 Grammar 3",
+ "practiceId": "cm3:c10:u1-F",
+ "title": "Check Up — Section F",
+ "subtitle": "가정법 과거와 직설법 · Check Up 3 (p. 140)",
+ "pages": "140",
+ "timerMinutes": 20,
+ "unitId": "chapter-10",
+ "unitTitle": "Chapter 10 — 가정법",
+ "sectionsVersion": 3,
+ "introKo": "이 연습은 Section F 1문항(고르기)으로 되어 있어요.",
+ "sections": [
+  {
+   "id": "F",
+   "title": "Section F",
+   "instructionKo": "<보기>의 문장과 의미가 같은 것을 고르세요. 보기: If I had enough money, I could buy this bag. Check Up 3. POINT 1. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "<보기>의 문장과 의미가 같은 것을 고르세요. 보기: If I had enough money, I could buy this bag. Check Up 3. POINT 1.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 1,
+   "exampleCount": 1,
+   "labels": [
+    "1"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "f01",
+   "section": "F",
+   "sectionTitle": "Section F",
+   "sectionInstructionKo": "<보기>의 문장과 의미가 같은 것을 고르세요. 보기: If I had enough money, I could buy this bag. Check Up 3. POINT 1. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "1",
+   "type": "mc",
+   "promptEn": "<보기> If I had enough money, I could buy this bag.",
+   "accept": [
+    "3",
+    "③",
+    "I can't buy this bag, because I don't have enough money."
+   ],
+   "choices": [
+    "As I have enough money, I can buy this bag.",
+    "Because I don't have enough money, I can buy this bag.",
+    "I can't buy this bag, because I don't have enough money."
+   ],
+   "promptKo": "내가 돈이 충분히 있다면, 이 가방을 살 수 있을 텐데.",
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  }
+ ]
+}

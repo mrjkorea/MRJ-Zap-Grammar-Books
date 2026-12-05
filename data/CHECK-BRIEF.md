@@ -63,6 +63,17 @@ disagreement in `data/<book>/<block>/CHAPTER-SOURCE.md`.
 - No commit to `main`. Your own branch only. No pull request.
 - No guessing. A fix you cannot prove from the page is a note, not an edit.
 
+## Save as you go (this is a hard rule)
+
+1. Your very first act: make your branch and push one empty commit, so the branch exists
+   before any work is lost. If your session dies after that, the branch is still there.
+2. After every unit (one section file, one test file, one chapter): commit and push again.
+   Never hold more than one unit of unsaved work.
+3. The last act before you report: commit and push, then say the branch name in your report.
+
+A job with no pushed branch is a failed job: the work is lost and the chapter has to be paid
+for twice.
+
 ## Push or it did not happen
 
 Your work is only real when it is committed and pushed on your own branch. A finished
