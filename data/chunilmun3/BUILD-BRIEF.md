@@ -8,15 +8,19 @@ This book (`bookId: chunilmun-grammar-3`) is being built the same way as book 2
 - Page images, one JPG per printed page: `data/chunilmun3/_src/<block>/p-NNN.jpg`.
   `NNN` is the PDF page number, printed on nothing; the *printed* page number is in the
   bottom corner of the image and is the number you put in `pages`.
-- Answer keys for the whole book: `data/chunilmun3/_src/_keys/k-285.jpg` … `k-330.jpg`.
+- Answer keys for the whole book: `data/chunilmun3/_src/_keys/k-274.jpg` … `k-344.jpg`.
   Each key page names its chapter in the header, e.g. `Chapter 03 수동태`.
-  **Two key sections exist.** Student-book answers are `k-285` to `k-311`; the
-  **workbook** answers are `k-312` to `k-330` (their headers say `WORKBOOK` or name a
-  `Unit Exercise` under the chapter). Read both before you decide a key is missing: a
-  workbook item whose key you cannot find is usually on `k-312` to `k-330`.
+  **The ranges (checked 2026-12-06):**
+  - Student book: `k-274` to `k-311` (chapters 01–03 are `k-274` to `k-284`,
+    chapters 04–12 are `k-285` to `k-311`).
+  - Workbook: `k-312` to `k-344` (chapters 01–08 are `k-312` to `k-330`; chapters
+    08–12 and 총괄평가 2회·3회 are `k-331` to `k-344`).
+  Read the whole range before you decide a key is missing. A key page's header names its
+  chapter, so search by header, not by page number. Never report a missing key without
+  opening `k-274`–`k-344` first.
 - The finished chapter 1 of book 3 is the format model: `data/chunilmun3/chapter01/*.json`.
-  Careful: chapter 1 currently has its STUDENT half only. Do not copy that gap: your block
-  needs the workbook half too (`wb-cNN-*.json`).
+  It has both halves (7 student files, 9 workbook files). Your block needs both halves too
+  (`cNN-*.json` and `wb-cNN-*.json`).
 - Book 2, same chapters, is the second model: `data/chunilmun2/chapterNN/*.json`,
   including `CHAPTER-SOURCE.md` (a short note of page facts found while checking).
 
