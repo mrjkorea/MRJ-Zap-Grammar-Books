@@ -74,9 +74,9 @@
   {
    "id": "8",
    "title": "[8]",
-   "instructionKo": "[8] 주어진 단어를 올바르게 배열하여 다음 대화를 완성하세요. (필요시 단어의 형태를 바꿀 것) 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "instructionKo": "[8] 주어진 단어를 올바르게 배열하여 다음 대화를 완성하세요. (필요시 단어의 형태를 바꿀 것) 빈칸에 들어갈 말을 쓰세요. (한 칸에 여러 단어가 들어갈 수 있어요.)",
    "directionKo": "[8] 주어진 단어를 올바르게 배열하여 다음 대화를 완성하세요. (필요시 단어의 형태를 바꿀 것)",
-   "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "ruleKo": "빈칸에 들어갈 말을 쓰세요. (한 칸에 여러 단어가 들어갈 수 있어요.)",
    "answerMode": "words",
    "answerModeTag": "Words only · 빈칸 말만",
    "itemCount": 2,
@@ -315,7 +315,7 @@
    "id": "q08a",
    "section": "8",
    "sectionTitle": "[8]",
-   "sectionInstructionKo": "[8] 주어진 단어를 올바르게 배열하여 다음 대화를 완성하세요. (필요시 단어의 형태를 바꿀 것) 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "sectionInstructionKo": "[8] 주어진 단어를 올바르게 배열하여 다음 대화를 완성하세요. (필요시 단어의 형태를 바꿀 것) 빈칸에 들어갈 말을 쓰세요. (한 칸에 여러 단어가 들어갈 수 있어요.)",
    "answerMode": "words",
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "8-1",
@@ -324,13 +324,14 @@
    "blanks": 1,
    "accept": [
     "three slices of pizza"
-   ]
+   ],
+   "phraseBlanks": true
   },
   {
    "id": "q08b",
    "section": "8",
    "sectionTitle": "[8]",
-   "sectionInstructionKo": "[8] 주어진 단어를 올바르게 배열하여 다음 대화를 완성하세요. (필요시 단어의 형태를 바꿀 것) 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "sectionInstructionKo": "[8] 주어진 단어를 올바르게 배열하여 다음 대화를 완성하세요. (필요시 단어의 형태를 바꿀 것) 빈칸에 들어갈 말을 쓰세요. (한 칸에 여러 단어가 들어갈 수 있어요.)",
    "answerMode": "words",
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "8-2",
@@ -340,7 +341,8 @@
    "accept": [
     "Two glasses of orange juice",
     "two glasses of orange juice"
-   ]
+   ],
+   "phraseBlanks": true
   },
   {
    "id": "q09",

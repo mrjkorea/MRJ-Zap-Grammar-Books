@@ -10,16 +10,16 @@
   "unitId": "wb-chapter-05",
   "unitTitle": "Ch 05 WB — 명사와 관사",
   "sectionsVersion": 2,
-  "introKo": "이 연습은 Section D 7문항(문장 전체 쓰기)으로 되어 있어요.",
+  "introKo": "이 연습은 Section D 7문항(빈칸 말만 쓰기)으로 되어 있어요.",
   "sections": [
     {
       "id": "D",
       "title": "Section D",
-      "instructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
+      "instructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6.",
-      "ruleKo": "문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 7,
       "exampleCount": 0,
       "labels": [
@@ -38,102 +38,106 @@
       "id": "d01",
       "section": "D",
       "sectionTitle": "Section D",
-      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "D1",
-      "type": "sentence",
-      "promptEn": "There is good news for my family. (good news)",
+      "type": "fill",
+      "promptEn": "우리 가족에게 좋은 소식이 있다. (good news)\n→ ________________ ________________ ________________ ________________ for my family.",
       "accept": [
-        "There is good news for my family.",
-        "There's good news for my family."
-      ]
+        "There|is|good|news"
+      ],
+      "blanks": 4
     },
     {
       "id": "d02",
       "section": "D",
       "sectionTitle": "Section D",
-      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "D2",
-      "type": "sentence",
-      "promptEn": "There was ice on the windows. (ice)",
+      "type": "fill",
+      "promptEn": "창문에 얼음이 얼어 있었다. (ice)\n→ ________________ ________________ ________________ on the windows.",
       "accept": [
-        "There was ice on the windows."
-      ]
+        "There|was|ice"
+      ],
+      "blanks": 3
     },
     {
       "id": "d03",
       "section": "D",
       "sectionTitle": "Section D",
-      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "D3",
-      "type": "sentence",
-      "promptEn": "Are there any towels in the bathroom? (any towels)",
+      "type": "fill",
+      "promptEn": "욕실에 수건이 있니? (any towels)\n→ ________________ ________________ ________________ ________________ in the bathroom?",
       "accept": [
-        "Are there any towels in the bathroom?"
-      ]
+        "Are|there|any|towels"
+      ],
+      "blanks": 4
     },
     {
       "id": "d04",
       "section": "D",
       "sectionTitle": "Section D",
-      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "D4",
-      "type": "sentence",
-      "promptEn": "There were many trees on the mountain. (many trees)",
+      "type": "fill",
+      "promptEn": "그 산에는 많은 나무들이 있었다. (many trees)\n→ ________________ ________________ ________________ ________________ on the mountain.",
       "accept": [
-        "There were many trees on the mountain."
-      ]
+        "There|were|many|trees"
+      ],
+      "blanks": 4
     },
     {
       "id": "d05",
       "section": "D",
       "sectionTitle": "Section D",
-      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "D5",
-      "type": "sentence",
-      "promptEn": "There weren't lots of cars on the street. (lots of cars)",
+      "type": "fill",
+      "promptEn": "길에 차가 많이 없었다. (lots of cars)\n→ ________________ ________________ ________________ ________________ ________________ on the street.",
       "accept": [
-        "There weren't lots of cars on the street.",
-        "There were not lots of cars on the street."
-      ]
+        "There|weren't|lots|of|cars"
+      ],
+      "blanks": 5
     },
     {
       "id": "d06",
       "section": "D",
       "sectionTitle": "Section D",
-      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "D6",
-      "type": "sentence",
-      "promptEn": "Is there a flower in the vase? (a flower)",
+      "type": "fill",
+      "promptEn": "꽃병에 꽃이 한 송이 있니? (a flower)\n→ ________________ ________________ ________________ ________________ in the vase?",
       "accept": [
-        "Is there a flower in the vase?"
-      ]
+        "Is|there|a|flower"
+      ],
+      "blanks": 4
     },
     {
       "id": "d07",
       "section": "D",
       "sectionTitle": "Section D",
-      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. POINT 6. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "D7",
-      "type": "sentence",
-      "promptEn": "There wasn't a jacket in my room. (a jacket)",
+      "type": "fill",
+      "promptEn": "내 방에 재킷은 없었다. (a jacket)\n→ ________________ ________________ ________________ ________________ in my room.",
       "accept": [
-        "There wasn't a jacket in my room.",
-        "There was not a jacket in my room."
-      ]
+        "There|wasn't|a|jacket"
+      ],
+      "blanks": 4
     }
   ]
 }

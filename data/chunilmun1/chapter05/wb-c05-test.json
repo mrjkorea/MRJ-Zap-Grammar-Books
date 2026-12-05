@@ -243,7 +243,7 @@
    "answerModeTag": "Full sentence · 문장 전체",
    "label": "6",
    "type": "sentence",
-   "promptEn": "(apple juice / are / two / there / of / glass)",
+   "promptEn": "두 잔의 사과 주스가 있다.\n(apple juice / are / two / there / of / glass)",
    "accept": [
     "There are two glasses of apple juice."
    ]
@@ -257,7 +257,7 @@
    "answerModeTag": "Full sentence · 문장 전체",
    "label": "7",
    "type": "sentence",
-   "promptEn": "(was / meat / not / there) in the refrigerator.",
+   "promptEn": "냉장고에 고기가 없었다.\n(was / meat / not / there) in the refrigerator.",
    "accept": [
     "There was not meat in the refrigerator.",
     "There wasn't meat in the refrigerator."
@@ -272,7 +272,7 @@
    "answerModeTag": "Full sentence · 문장 전체",
    "label": "8",
    "type": "sentence",
-   "promptEn": "(there / many child / are) on the beach?",
+   "promptEn": "해변에 아이들이 많이 있니?\n(there / many child / are) on the beach?",
    "accept": [
     "Are there many children on the beach?"
    ]
@@ -305,12 +305,12 @@
    "id": "q10",
    "section": "10",
    "sectionTitle": "[10]",
-   "sectionInstructionKo": "[10] 그림을 보고 문장을 완성하세요. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
+   "sectionInstructionKo": "[10] 다음 그림을 보고 주어진 단어를 사용하여 <보기>와 같이 문장을 완성하세요. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
    "answerMode": "sentence",
    "answerModeTag": "Full sentence · 문장 전체",
    "label": "10",
    "type": "sentence",
-   "promptEn": "그림: 나뭇가지 위에 새 두 마리.\n________ on the branch. (bird, two)",
+   "promptEn": "<보기> There is a lion on the rock.\n그림: 나뭇가지 위에 새 두 마리.\n________________ on the branch. (bird, two)",
    "accept": [
     "There are two birds on the branch."
    ]
@@ -342,12 +342,12 @@
    "id": "q12",
    "section": "11-14",
    "sectionTitle": "[11–14]",
-   "sectionInstructionKo": "[11–14] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "[12] 다음 중 빈칸에 들어갈 말이 순서대로 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "12",
    "type": "mc",
-   "promptEn": "A giraffe and an elephant are in the zoo.",
+   "promptEn": "________________ giraffe and ________________ elephant are in the zoo. ________________ giraffe has a long neck, and ________________ elephant has a long nose.",
    "choices": [
     "A — an — A — the",
     "The — the — A — an",
@@ -365,12 +365,12 @@
    "id": "q13",
    "section": "11-14",
    "sectionTitle": "[11–14]",
-   "sectionInstructionKo": "[11–14] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "[13] 다음 중 어법상 알맞은 문장의 개수를 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "13",
    "type": "mc",
-   "promptEn": "① 1개\n② 2개\n③ 3개\n④ 4개\n⑤ 5개",
+   "promptEn": "ⓐ Is there cat in your picture?\nⓑ There is a big bed in my room.\nⓒ There are many islands in Japan.\nⓓ There are two rabbits in the park.\nⓔ Is there nice restaurants around here?",
    "choices": [
     "1개",
     "2개",
@@ -388,12 +388,12 @@
    "id": "q14",
    "section": "11-14",
    "sectionTitle": "[11–14]",
-   "sectionInstructionKo": "[11–14] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "[14] 우리말과 일치하도록 빈칸에 들어갈 말이 순서대로 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "14",
    "type": "mc",
-   "promptEn": "Suji had an egg, two tomatoes, a bowl of soup, and a loaf of bread for dinner.",
+   "promptEn": "수지는 저녁으로 계란 한 개와 토마토 두 개, 수프 한 그릇, 빵 한 덩이를 먹었다.\n→ Suji had ________________ egg, two ________________, a ________________ of soup, and a ________________ of bread for dinner.",
    "choices": [
     "a — tomatos — loaf — bowl",
     "a — tomatoes — loaf — bowl",
@@ -402,10 +402,10 @@
     "the — tomatoes — loaf — bowl"
    ],
    "accept": [
-    "2",
-    "②"
+    "4",
+    "④"
    ],
-   "answer": "2"
+   "answer": "4"
   }
  ],
  "testId": "wb-c05-test",
