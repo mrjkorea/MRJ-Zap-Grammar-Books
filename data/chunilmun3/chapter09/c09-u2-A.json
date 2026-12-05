@@ -21,7 +21,7 @@
    "answerMode": "words",
    "answerModeTag": "Words only · 빈칸 말만",
    "itemCount": 4,
-   "exampleCount": 1,
+   "exampleCount": 0,
    "labels": [
     "A1",
     "A2",
@@ -74,14 +74,13 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "A3",
    "type": "fill",
-   "promptEn": "그는 자신의 사촌에게 인사를 건넸는데, 그를 오랫동안 보지 못했었다. (hadn't seen, his cousin, in a long time, he)\n→ He greeted ________________.",
+   "promptEn": "그는 자신의 사촌에게 인사를 건넸는데, 그를 오랫동안 보지 못했다. (hadn't seen, his cousin, in a long time, he)\n→ He greeted ________________.",
    "accept": [
-    "his cousin, who[whom] he hadn't seen in a long time",
     "his cousin, who he hadn't seen in a long time",
     "his cousin, whom he hadn't seen in a long time"
    ],
    "blanks": 1,
-   "promptKo": "그는 자신의 사촌에게 인사를 건넸는데, 그를 오랫동안 보지 못했었다.",
+   "promptKo": "그는 자신의 사촌에게 인사를 건넸는데, 그를 오랫동안 보지 못했다.",
    "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
   },
   {

@@ -61,9 +61,9 @@
   {
    "id": "8-9",
    "title": "Section 8-9",
-   "instructionKo": "[8–9] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.) 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
+   "instructionKo": "[8–9] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
    "directionKo": "[8–9] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
-   "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.) 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
+   "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
    "answerMode": "words",
    "answerModeTag": "Words only · 빈칸 말만",
    "itemCount": 2,
@@ -105,8 +105,8 @@
   {
    "id": "13",
    "title": "Section 13",
-   "instructionKo": "다음 중 <보기>의 밑줄 친 부분과 쓰임이 다른 것을 고르세요. 보기: That's exactly <u>what</u> I want to say. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-   "directionKo": "다음 중 <보기>의 밑줄 친 부분과 쓰임이 다른 것을 고르세요. 보기: That's exactly <u>what</u> I want to say.",
+   "instructionKo": "다음 중 <보기>의 밑줄 친 부분과 쓰임이 다른 것을 고르세요. 보기: That's exactly what I want to say. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 <보기>의 밑줄 친 부분과 쓰임이 다른 것을 고르세요. 보기: That's exactly what I want to say.",
    "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
@@ -214,7 +214,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "1",
    "type": "mc",
-   "promptEn": "• I watched the movie (A) ________________ is now showing in the theater.\n• I watched the movie (B) ________________ director is very famous.",
+   "promptEn": "· I watched the movie (A) ________________ is now showing in the theater.\n· I watched the movie (B) ________________ director is very famous.",
    "accept": [
     "4",
     "④",
@@ -238,7 +238,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "2",
    "type": "mc",
-   "promptEn": "• I miss the days (A) ________________ we were young.\n• I miss the days (B) ________________ we spent on the beach.",
+   "promptEn": "· I miss the days (A) ________________ we were young.\n· I miss the days (B) ________________ we spent on the beach.",
    "accept": [
     "5",
     "⑤",
@@ -262,7 +262,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "3",
    "type": "mc",
-   "promptEn": "• We adopted an injured cat, (A) ________________ recovered quickly.\n• I want to meet the author, (B) ________________ wrote my favorite novel.",
+   "promptEn": "· We adopted an injured cat, (A) ________________ recovered quickly.\n· I want to meet the author, (B) ________________ wrote my favorite novel.",
    "accept": [
     "3",
     "③",
@@ -318,7 +318,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "6",
    "type": "mc",
-   "promptEn": "[6–7] 다음 중 빈칸에 들어갈 관계대명사가 나머지와 다른 하나를 고르세요.",
+   "promptEn": "다음 중 빈칸에 들어갈 관계대명사가 나머지와 다른 하나를 고르세요.",
    "accept": [
     "4",
     "④",
@@ -342,7 +342,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "7",
    "type": "mc",
-   "promptEn": "[6–7] 다음 중 빈칸에 들어갈 관계대명사가 나머지와 다른 하나를 고르세요.",
+   "promptEn": "다음 중 빈칸에 들어갈 관계대명사가 나머지와 다른 하나를 고르세요.",
    "accept": [
     "4",
     "④",
@@ -361,41 +361,35 @@
    "id": "q08",
    "section": "8-9",
    "sectionTitle": "Section 8-9",
-   "sectionInstructionKo": "[8–9] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.) 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
+   "sectionInstructionKo": "[8–9] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
    "answerMode": "words",
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "8",
    "type": "fill",
-   "promptEn": "The boy who carries the old man's heavy luggage are nice.\n________________ → ________________",
+   "promptEn": "The boy who carries the old man's heavy luggage are nice.\n→ ________________",
    "accept": [
-    "are|is"
+    "are, is",
+    "is"
    ],
-   "blanks": 2,
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.) 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
-   "blankPartLabels": [
-    "틀린 말",
-    "고친 말"
-   ]
+   "blanks": 1,
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
   },
   {
    "id": "q09",
    "section": "8-9",
    "sectionTitle": "Section 8-9",
-   "sectionInstructionKo": "[8–9] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.) 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
+   "sectionInstructionKo": "[8–9] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
    "answerMode": "words",
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "9",
    "type": "fill",
-   "promptEn": "That the Little Mermaid wanted was a voice.\n________________ → ________________",
+   "promptEn": "That the Little Mermaid wanted was a voice.\n→ ________________",
    "accept": [
-    "That|What"
+    "That, What",
+    "What"
    ],
-   "blanks": 2,
-   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.) 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
-   "blankPartLabels": [
-    "틀린 말",
-    "고친 말"
-   ]
+   "blanks": 1,
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
   },
   {
    "id": "q10",
@@ -406,7 +400,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "10",
    "type": "mc",
-   "promptEn": "Where is our family photo? Mom is looking for it.\n→ Where is our family photo ________________ Mom is looking?",
+   "promptEn": "Where is our family photo? Mom is looking for it.\n→ Where is our family photo ________________\nMom is looking?",
    "accept": [
     "4",
     "④",
@@ -430,7 +424,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "11",
    "type": "mc",
-   "promptEn": "Cecil drinks coffee with some sugar. It makes her coffee sweet.\n→ Cecil drinks coffee with some sugar, ________________ makes her coffee sweet.",
+   "promptEn": "Cecil drinks coffee with some sugar. It makes her coffee sweet.\n→ Cecil drinks coffee with some sugar,\n________________ makes her coffee sweet.",
    "accept": [
     "2",
     "②",
@@ -473,7 +467,7 @@
    "id": "q13",
    "section": "13",
    "sectionTitle": "Section 13",
-   "sectionInstructionKo": "다음 중 <보기>의 밑줄 친 부분과 쓰임이 다른 것을 고르세요. 보기: That's exactly <u>what</u> I want to say. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "sectionInstructionKo": "다음 중 <보기>의 밑줄 친 부분과 쓰임이 다른 것을 고르세요. 보기: That's exactly what I want to say. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
    "answerMode": "choice",
    "answerModeTag": "Choose · 고르기",
    "label": "13",
@@ -553,7 +547,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "17",
    "type": "mc",
-   "promptEn": "주어진 우리말을 바르게 영작하지 않은 것을 고르세요.\n나는 돌봐야 할 고양이가 한 마리 있다.",
+   "promptEn": "주어진 우리말을 바르게 영작하지 않은 것을 고르세요.",
    "accept": [
     "3",
     "③",
@@ -566,7 +560,8 @@
     "I have a cat for which I have to care.",
     "I have a cat which I have to care for."
    ],
-   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "promptKo": "나는 돌봐야 할 고양이가 한 마리 있다."
   },
   {
    "id": "q18",
@@ -577,7 +572,7 @@
    "answerModeTag": "Choose · 고르기",
    "label": "18",
    "type": "mc",
-   "promptEn": "A: Jenny is the kind of person ① who ② follows fashion.\nB: I know ③ that you mean. She always wears clothes ④ which ⑤ are trendy.",
+   "promptEn": "A: Jenny is the kind of person ① who\n② follows fashion.\nB: I know ③ that you mean. She always\nwears clothes ④ which ⑤ are trendy.",
    "accept": [
     "3",
     "③",
@@ -609,7 +604,7 @@
    "choices": [
     "보람: ⓐ의 who는 생략할 수 있어.",
     "유나: ⓑ의 what은 선행사를 포함하고 있어.",
-    "호진: ⓒ의 which는 that으로 바꿀 수 있어.",
+    "호진: ⓒ의 which는 that으로 바꿔 쓸 수 있어.",
     "수진: ⓓ의 how 앞에 the way를 쓸 수 있어.",
     "민수: ⓔ의 that은 목적격 관계대명사야."
    ],
@@ -625,7 +620,7 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "20",
    "type": "fill",
-   "promptEn": "(best friend, my)\n→ Everybody loves ________________.",
+   "promptEn": "모든 사람이 Amy를 무척 좋아하는데, 그녀는 나의 가장 친한 친구이다. (best friend, my)\n→ Everybody loves ________________.",
    "accept": [
     "Amy, who is my best friend"
    ],
@@ -642,7 +637,7 @@
    "answerModeTag": "Words only · 빈칸 말만",
    "label": "21",
    "type": "fill",
-   "promptEn": "(her ring, very expensive)\n→ Cindy lost ________________.",
+   "promptEn": "Cindy는 그녀의 반지를 잃어버렸는데, 그것은 매우 비싸다. (her ring, very expensive)\n→ Cindy lost ________________.",
    "accept": [
     "her ring, which is very expensive"
    ],
