@@ -288,7 +288,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "5",
       "type": "mc",
-      "promptEn": "다음 보기에서 고르세요.",
+      "promptEn": "① Mix eggs with <u>a few</u> flour.\n② Do you have <u>plenty of</u> money?\n③ Mom didn't make <u>much</u> sandwiches.\n④ The team won <u>much</u> games this week.\n⑤ He gained <u>a little</u> weight, but he still looks slim.",
       "accept": [
         "2|5",
         "5|2"
@@ -393,7 +393,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "10",
       "type": "mc",
-      "promptEn": "The library in my town is a ① hundred-years-old building. I ② always study in the reading room, because there is ③ little noise. But the nearby cafe ④ is usually crowded. I ⑤ go rarely there.",
+      "promptEn": "The library in my town is a ① <u>hundred-years-old</u> building. I ② <u>always study</u> in the reading room, because there ③ <u>is little noise</u>. But the nearby cafe ④ <u>is usually crowded</u>. I ⑤ <u>go rarely</u> there.",
       "accept": [
         "1|5",
         "5|1"
@@ -401,10 +401,10 @@
       "select": "multi",
       "choices": [
         "hundred-years-old",
-        "always",
-        "little",
-        "is",
-        "go"
+        "always study",
+        "is little noise",
+        "is usually crowded",
+        "go rarely"
       ],
       "hintKo": "보기를 눌러 고르세요. 번호는 쓰지 않습니다."
     },
@@ -440,7 +440,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "12",
       "type": "mc",
-      "promptEn": "① The coat wasn't warm enough for the cold weather.\n② The land was dry and hard from the drought.\n③ Bora and I always take a bus early.\n④ Sam lived here for nearly 3 years.\n⑤ I visited Italy in lately summer.",
+      "promptEn": "① The coat wasn't <u>warm enough</u> for the cold weather.\n② The land was dry and <u>hard</u> from the drought.\n③ Bora and I always take a bus <u>early</u>.\n④ Sam lived here for <u>nearly</u> 3 years.\n⑤ I visited Italy in <u>lately</u> summer.",
       "choices": [
         "The coat wasn't warm enough for the cold weather.",
         "The land was dry and hard from the drought.",
@@ -463,7 +463,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "13",
       "type": "mc",
-      "promptEn": "① Ann always stay so quietly in her classroom.\n② Do you feel comfortably with the new sofa?\n③ The cute dog doesn't look dangerously.\n④ You should spend your money wise.\n⑤ The long journey is finally over.",
+      "promptEn": "① Ann always stay so <u>quietly</u> in her classroom.\n② Do you feel <u>comfortably</u> with the new sofa?\n③ The cute dog doesn't look <u>dangerously</u>.\n④ You should spend your money <u>wise</u>.\n⑤ The long journey is <u>finally</u> over.",
       "choices": [
         "Ann always stay so quietly in her classroom.",
         "Do you feel comfortably with the new sofa?",
@@ -509,7 +509,7 @@
       "answerModeTag": "Choose + write · 고르고 쓰기",
       "label": "15",
       "type": "parts",
-      "promptEn": "There are ⓐ the number of restaurants ⓑ near my house. One of them is ⓒ high famous and crowded. ⓓ Many people always wait ⓔ long for their turn.",
+      "promptEn": "There are ⓐ the number of restaurants ⓑ near my house. One of them is ⓒ high famous and crowded. ⓓ Many people always wait ⓔ long for their turn.\n(1) ________ → ________\n(2) ________ → ________",
       "blanks": 4,
       "accept": [
         "a|a number of|c|highly",

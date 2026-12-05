@@ -174,8 +174,8 @@
     {
       "id": "17",
       "title": "[17]",
-      "instructionKo": "[17] 다음 대화에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 틀린 말과 고친 말을 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
-      "directionKo": "[17] 다음 대화에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
+      "instructionKo": "[17] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 틀린 말과 고친 말을 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "directionKo": "[17] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요.",
       "ruleKo": "틀린 말과 고친 말을 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
@@ -322,7 +322,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "4",
       "type": "mc",
-      "promptEn": "① Many animals are in the zoo.\n② There are few plants in the desert.\n③ She went outside a little hours ago.\n④ My sister made me a lot of cookies.\n⑤ People use too many plastic bottles these days.",
+      "promptEn": "① <u>Many</u> animals are in the zoo.\n② There are <u>few</u> plants in the desert.\n③ She went outside <u>a little</u> hours ago.\n④ My sister made me <u>a lot of</u> cookies.\n⑤ People use too <u>many</u> plastic bottles these days.",
       "choices": [
         "Many animals are in the zoo.",
         "There are few plants in the desert.",
@@ -345,7 +345,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "5",
       "type": "mc",
-      "promptEn": "① This steak smells delicious.\n② His hair style is very unique.\n③ Please sit quietly in your seat.\n④ The singer's voice sounds beautifully.\n⑤ Surprisingly, penguins have long legs.",
+      "promptEn": "① This steak smells <u>delicious</u>.\n② His hair style is very <u>unique</u>.\n③ Please sit <u>quietly</u> in your seat.\n④ The singer's voice sounds <u>beautifully</u>.\n⑤ <u>Surprisingly</u>, penguins have long legs.",
       "choices": [
         "This steak smells delicious.",
         "His hair style is very unique.",
@@ -459,13 +459,13 @@
       "answerModeTag": "Choose · 고르기",
       "label": "10",
       "type": "mc",
-      "promptEn": "There is (A) ________ juice in the bottle. Do you want some more?\n(B) ________ people visited a new shopping mall.\n① a few – Many\n② a little – Many\n③ a little – Much\n④ little – A little\n⑤ little – Much",
+      "promptEn": "There is (A) ________ juice in the bottle. Do you want some more?\n(B) ________ people visited a new shopping mall.\n① a few – Many\n② a little – Many\n③ a little – Much\n④ little – Much\n⑤ little – A little",
       "choices": [
         "a few – Many",
         "a little – Many",
         "a little – Much",
-        "little – A little",
-        "little – Much"
+        "little – Much",
+        "little – A little"
       ],
       "accept": [
         "2",
@@ -482,11 +482,11 @@
       "answerModeTag": "Choose · 고르기",
       "label": "11",
       "type": "mc",
-      "promptEn": "Jinho (A) ________ takes the subway to school.\nMy uncle works (B) ________ every day. He is always tired.\n① hard – hard\n② hard – hardly\n③ hardly – hardly\n④ hardly – hard\n⑤ hardly – hards",
+      "promptEn": "Jinho (A) ________ takes the subway to school.\nMy uncle works (B) ________ every day. He is always tired.\n① hard – hard\n② hardly – hardly\n③ hard – hardly\n④ hardly – hard\n⑤ hardly – hards",
       "choices": [
         "hard – hard",
-        "hard – hardly",
         "hardly – hardly",
+        "hard – hardly",
         "hardly – hard",
         "hardly – hards"
       ],
@@ -525,14 +525,14 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "13",
       "type": "mc",
-      "promptEn": "A: Many students don't get sleep ① enough. It's becoming a big problem.\nB: What happens when they don't sleep ② well?\nA: They can't focus in class.\nA: Do you have any ③ useful advice for the students?\nB: They should go to bed ④ early and get a ⑤ deeply sleep.",
+      "promptEn": "A: Many students don't get ① <u>sleep enough</u>. It's becoming a big problem. What happens when they don't sleep ② <u>well</u>?\nB: They can't focus in class.\nA: Do you have any ③ <u>useful</u> advice for the students?\nB: They should go to bed ④ <u>early</u> and get a ⑤ <u>deeply</u> sleep.",
       "accept": [
         "1|5",
         "5|1"
       ],
       "select": "multi",
       "choices": [
-        "enough",
+        "sleep enough",
         "well",
         "useful",
         "early",
@@ -549,7 +549,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "14",
       "type": "mc",
-      "promptEn": "① Few kids play in the playground on a rainy day.\n② He found strange something in the book.\n③ Much students didn't attend the class yesterday.\n④ A number of students has bad eyesight.\n⑤ The young usually has interest in fashion.\n⑥ Samuel is carrying a three-kilogram box.\n① 1개  ② 2개  ③ 3개  ④ 4개  ⑤ 없음",
+      "promptEn": "ⓐ Few kids play in the playground on a rainy day.\nⓑ He found strange something in the book.\nⓒ Much students didn't attend the class yesterday.\nⓓ A number of students has bad eyesight.\nⓔ The young usually has interest in fashion.\nⓕ Samuel is carrying a three-kilogram box.\n① 1개  ② 2개  ③ 3개  ④ 4개  ⑤ 없음",
       "choices": [
         "1개",
         "2개",
@@ -572,7 +572,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "15",
       "type": "mc",
-      "promptEn": "① The Chinese class was very hard.\n② Jane spent near all day in the library.\n③ The theater has seats enough for us.\n④ There are many highly buildings in the city.\n⑤ We had better not eat something lately at night.",
+      "promptEn": "① The Chinese class was very <u>hard</u>.\n② Jane spent <u>near</u> all day in the library.\n③ The theater has <u>seats enough</u> for us.\n④ There are many <u>highly</u> buildings in the city.\n⑤ We had better not eat something <u>lately</u> at night.",
       "choices": [
         "The Chinese class was very hard.",
         "Jane spent near all day in the library.",
@@ -613,12 +613,12 @@
       "id": "q17",
       "section": "17",
       "sectionTitle": "[17]",
-      "sectionInstructionKo": "[17] 다음 대화에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 틀린 말과 고친 말을 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[17] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 틀린 말과 고친 말을 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "17",
       "type": "fill",
-      "promptEn": "A: I moved here a few days ago. I have little friends.\nB: You can join our club. We usually read a weekly magazine on Sundays. After reading, we go often on a picnic.",
+      "promptEn": "A: I moved here a few days ago. I have little friends.\nB: You can join our club. We usually read a weekly magazine on Sundays. After reading, we go often on a picnic.\n(1) ________ → ________\n(2) ________ → ________",
       "promptKo": "A: 나는 며칠 전에 여기로 이사 왔어. 나는 친구가 거의 없어.\nB: 너는 우리 클럽에 가입해도 돼. 우리는 보통 일요일마다 주간지를 읽어. 독서 후에 우리는 자주 소풍을 가.",
       "blanks": 4,
       "blankPartLabels": [
@@ -640,7 +640,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "18",
       "type": "fill",
-      "promptEn": "① My uncle welcomed me warm.\n② The thunder was too loud last night.\n③ He can ride a skateboard pretty good.\n④ Wilson doesn't read the instructions close.\n⑤ The number of polar bears is decreasing.",
+      "promptEn": "① My uncle welcomed me <u>warm</u>.\n② The thunder was too <u>loud</u> last night.\n③ He can ride a skateboard pretty <u>good</u>.\n④ Wilson doesn't read the instructions <u>close</u>.\n⑤ <u>The number of</u> polar bears is decreasing.",
       "promptKo": "① 우리 삼촌은 나를 따뜻하게 맞이해 주셨다.\n② 어젯밤 천둥소리가 너무 컸다.\n③ 그는 스케이트보드를 꽤 잘 탈 수 있다.\n④ Wilson은 설명서를 자세히 읽지 않는다.\n⑤ 북극곰의 수가 줄어들고 있다.",
       "blanks": 2,
       "unordered": true,
@@ -664,7 +664,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "19",
       "type": "fill",
-      "promptEn": "① I rarely listen to music.\n② He is hardly familiar with the game.\n③ She will never give up her dream.\n④ Water boils always at 100 degrees.\n⑤ Paul and I eat sometimes out for dinner.",
+      "promptEn": "① I <u>rarely</u> listen to music.\n② He is <u>hardly</u> familiar with the game.\n③ She will <u>never</u> give up her dream.\n④ Water boils <u>always</u> at 100 degrees.\n⑤ Paul and I eat <u>sometimes</u> out for dinner.",
       "promptKo": "① 나는 음악을 거의 듣지 않는다.\n② 그는 그 게임에 거의 익숙하지 않다.\n③ 그녀는 자신의 꿈을 절대 포기하지 않을 것이다.\n④ 물은 항상 100도에서 끓는다.\n⑤ Paul과 나는 저녁 식사로 가끔 외식을 한다.",
       "blanks": 3,
       "unordered": true,
