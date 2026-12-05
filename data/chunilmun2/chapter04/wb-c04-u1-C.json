@@ -10,16 +10,16 @@
   "unitId": "wb-chapter-04",
   "unitTitle": "Ch 04 WB — 수동태",
   "sectionsVersion": 3,
-  "introKo": "이 연습은 Section C 6문항(문장 전체 쓰기)으로 되어 있어요.",
+  "introKo": "이 연습은 Section C 6문항(빈칸 말만 쓰기)으로 되어 있어요.",
   "sections": [
     {
       "id": "C",
       "title": "Section C",
-      "instructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "directionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3.",
-      "ruleKo": "문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "instructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "directionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3.",
+      "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 6,
       "exampleCount": 0,
       "labels": [
@@ -37,90 +37,98 @@
       "id": "c01",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "C1",
-      "type": "sentence",
-      "promptEn": "Jake washed the dishes after lunch.",
+      "type": "fill",
+      "promptEn": "Jake washed the dishes after lunch.\n→ ________ after lunch.",
       "accept": [
+        "The dishes were washed by Jake",
         "The dishes were washed by Jake after lunch"
-      ]
+      ],
+      "blanks": 1
     },
     {
       "id": "c02",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "C2",
-      "type": "sentence",
-      "promptEn": "Anne wrote this diary during the vacation.",
+      "type": "fill",
+      "promptEn": "Anne wrote this diary during the vacation.\n→ ________ during the vacation.",
       "accept": [
+        "This diary was written by Anne",
         "This diary was written by Anne during the vacation"
-      ]
+      ],
+      "blanks": 1
     },
     {
       "id": "c03",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "C3",
-      "type": "sentence",
-      "promptEn": "My mom will bake a cake for the party.",
+      "type": "fill",
+      "promptEn": "My mom will bake a cake for the party.\n→ ________ for the party.",
       "accept": [
+        "A cake will be baked by my mom",
         "A cake will be baked by my mom for the party"
       ],
-      "blanks": 1,
-      "hintKo": "고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요."
+      "blanks": 1
     },
     {
       "id": "c04",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "C4",
-      "type": "sentence",
-      "promptEn": "My family plants a few trees each year.",
+      "type": "fill",
+      "promptEn": "My family plants a few trees each year.\n→ ________ each year.",
       "accept": [
+        "A few trees are planted by my family",
         "A few trees are planted by my family each year"
       ],
-      "blanks": 1,
-      "hintKo": "고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요."
+      "blanks": 1
     },
     {
       "id": "c05",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "C5",
-      "type": "sentence",
-      "promptEn": "After his speech, many people admired him.",
+      "type": "fill",
+      "promptEn": "After his speech, many people admired him.\n→ After his speech, ________.",
       "accept": [
-        "After his speech, he was admired by many people",
-        "He was admired by many people after his speech"
-      ]
+        "he was admired by many people",
+        "He was admired by many people",
+        "After his speech, he was admired by many people"
+      ],
+      "blanks": 1
     },
     {
       "id": "c06",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓰세요. POINT 1·2·3. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "sectionInstructionKo": "주어진 문장을 수동태 문장으로 바꿔 쓸 때, 빈칸에 알맞은 말을 쓰세요. POINT 1·2·3. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
       "label": "C6",
-      "type": "sentence",
-      "promptEn": "Many viewers watch the TV show all over the world.",
+      "type": "fill",
+      "promptEn": "Many viewers watch the TV show all over the world.\n→ ________ all over the world.",
       "accept": [
+        "The TV show is watched by many viewers",
         "The TV show is watched by many viewers all over the world"
-      ]
+      ],
+      "blanks": 1
     }
   ]
 }

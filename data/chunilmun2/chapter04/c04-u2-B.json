@@ -39,11 +39,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B1",
       "type": "fill",
-      "promptEn": "A: ________ you ________ by Mr. Collins?\nB: Yes, I was. I was invited by him last week.",
+      "promptEn": "A: ________ you ________ ________ Mr. Collins?\nB: Yes, I was. I was invited by him last week.",
       "accept": [
-        "Were|invited"
+        "Were|invited|by"
       ],
-      "blanks": 2
+      "blanks": 3
     },
     {
       "id": "b02",
