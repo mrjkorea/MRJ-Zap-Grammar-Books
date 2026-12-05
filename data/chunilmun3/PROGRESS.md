@@ -14,8 +14,13 @@ One cloud agent per block, from `data/chunilmun3/BUILD-BRIEF.md`, working from t
 images in `data/chunilmun3/_src/<block>/`. Never from a text extract: book 3's PDF text
 layer is garbled.
 
-- ch01 student: built (47 items).
-- ch02–ch12 student+workbook, workbook 01, reviews 01–03: launched as agents. See the list.
+- Built and merged: ch01 student (47), ch02 (105), ch03 (106), ch05 (111), ch06 (173),
+  ch07 (146), ch08 (155), ch10 (61), ch11 (76), workbook 01 (70), review 01 (25).
+- Still short: ch04 (running), ch09 workbook half (running again), ch12 (agent died with no
+  branch, relaunched), review-02 (came back with 0 items, relaunched), review-03 (running).
+  Check `python3 work/zap-pdf/check_agents.py` before relaunching anything.
+- A block that reports FINISHED is not trusted until its workbook half has items: two blocks
+  came back with the student half only, and one with zero items.
 - Launch more or restart a dead block: `python3 launch_bk3.py "chapter 10"` (keys:
   `workbook 01`, `chapter 02` … `chapter 12`, `review 01`, `review 02`, `review 03`).
 - Buttons for a block only after it is merged, checked and has its sound.
@@ -37,7 +42,8 @@ what the printed page says, and does it take the book's own answer.
 
 ```
 cd work/MRJ-Zap-Grammar-Books
-git fetch origin <branch from the agent list>
+# check the fetch really worked, or you merge the previous branch again:
+if git fetch origin <branch from the agent list>; then git merge --no-ff FETCH_HEAD; fi
 git merge --no-ff FETCH_HEAD -m "<block>: built/checked from the printed pages"
 node scripts/audit-key-answers.js        # 0 failures
 node scripts/check-blank-count.js        # no new failures
