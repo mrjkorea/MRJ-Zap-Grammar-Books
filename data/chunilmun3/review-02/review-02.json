@@ -10,7 +10,7 @@
  "unitId": "review-02",
  "unitTitle": "총괄평가 2회 (Ch05–08)",
  "sectionsVersion": 3,
- "introKo": "이 연습은 [1–3] 3문항(고르기), [4] 1문항(고르기), [5–6] 2문항(고르기)으로 되어 있어요.",
+ "introKo": "이 연습은 [1–3] 3문항(고르기), [4] 1문항(고르기), [5–6] 2문항(고르기), [7–8] 2문항(빈칸 말만 쓰기), [9–10] 2문항(고르기), [11–12] 2문항(고르기), [13–14] 2문항(빈칸 말만 쓰기)으로 되어 있어요.",
  "sections": [
   {
    "id": "1-3",
@@ -55,6 +55,66 @@
    "labels": [
     "5",
     "6"
+   ]
+  },
+  {
+   "id": "7-8",
+   "title": "[7–8]",
+   "instructionKo": "다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "directionKo": "다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
+   "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "7",
+    "8"
+   ]
+  },
+  {
+   "id": "9-10",
+   "title": "[9–10]",
+   "instructionKo": "다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 어법상 알맞지 않은 문장을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "9",
+    "10"
+   ]
+  },
+  {
+   "id": "11-12",
+   "title": "[11–12]",
+   "instructionKo": "다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "11",
+    "12"
+   ]
+  },
+  {
+   "id": "13-14",
+   "title": "[13–14]",
+   "instructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "directionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요.",
+   "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "13",
+    "14"
    ]
   }
  ],
@@ -202,6 +262,168 @@
     "<u>As</u> there was no food left, we ordered more pizza."
    ],
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q07",
+   "section": "7-8",
+   "sectionTitle": "[7–8]",
+   "sectionInstructionKo": "다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "7",
+   "type": "fill",
+   "promptEn": "The noise of the machine is very annoy.\n________________ → ________________",
+   "accept": [
+    "annoy|annoying"
+   ],
+   "blanks": 2,
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+  },
+  {
+   "id": "q08",
+   "section": "7-8",
+   "sectionTitle": "[7–8]",
+   "sectionInstructionKo": "다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "8",
+   "type": "fill",
+   "promptEn": "You can succeed not by waiting for luck but trying hard to get a chance.\n________________ → ________________",
+   "accept": [
+    "trying|by trying"
+   ],
+   "blanks": 2,
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+  },
+  {
+   "id": "q09",
+   "section": "9-10",
+   "sectionTitle": "[9–10]",
+   "sectionInstructionKo": "다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "9",
+   "type": "mc",
+   "promptEn": "① Michael is the funniest boy in my class.\n② The better I know Tom, the more I like him.\n③ He gave us a bottle of wine made in France.\n④ Arrived not on time, she couldn't take the plane.\n⑤ Interested in history, Kelly likes to visit the National Museum.",
+   "accept": [
+    "4",
+    "④",
+    "Arrived not on time, she couldn't take the plane."
+   ],
+   "choices": [
+    "Michael is the funniest boy in my class.",
+    "The better I know Tom, the more I like him.",
+    "He gave us a bottle of wine made in France.",
+    "Arrived not on time, she couldn't take the plane.",
+    "Interested in history, Kelly likes to visit the National Museum."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q10",
+   "section": "9-10",
+   "sectionTitle": "[9–10]",
+   "sectionInstructionKo": "다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "10",
+   "type": "mc",
+   "promptEn": "① Paul heard someone shouting his name.\n② Neither Nancy nor her sister likes rock music.\n③ We couldn't help being touched by her story.\n④ He finished his speech without making any mistakes.\n⑤ John asked me that I could come to his birthday party.",
+   "accept": [
+    "5",
+    "⑤",
+    "John asked me that I could come to his birthday party."
+   ],
+   "choices": [
+    "Paul heard someone shouting his name.",
+    "Neither Nancy nor her sister likes rock music.",
+    "We couldn't help being touched by her story.",
+    "He finished his speech without making any mistakes.",
+    "John asked me that I could come to his birthday party."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q11",
+   "section": "11-12",
+   "sectionTitle": "[11–12]",
+   "sectionInstructionKo": "다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "11",
+   "type": "mc",
+   "promptEn": "• The student kept (A) ________________ the same question.\n• Sharon is (B) ________________ as her sister.\n① ask — as not diligent\n② asking — not as diligent\n③ asking — diligent as not\n④ to ask — diligent as not\n⑤ to ask — not as diligent",
+   "accept": [
+    "2",
+    "②",
+    "asking — not as diligent"
+   ],
+   "choices": [
+    "ask — as not diligent",
+    "asking — not as diligent",
+    "asking — diligent as not",
+    "to ask — diligent as not",
+    "to ask — not as diligent"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q12",
+   "section": "11-12",
+   "sectionTitle": "[11–12]",
+   "sectionInstructionKo": "다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "12",
+   "type": "mc",
+   "promptEn": "• Harry had the gift box (A) ________________ with a red ribbon.\n• I remember (B) ________________ her at the party, but I don't remember her name.\n① wrap — meet\n② wrapping — meeting\n③ wrapped — to meet\n④ wrapping — to meet\n⑤ wrapped — meeting",
+   "accept": [
+    "5",
+    "⑤",
+    "wrapped — meeting"
+   ],
+   "choices": [
+    "wrap — meet",
+    "wrapping — meeting",
+    "wrapped — to meet",
+    "wrapping — to meet",
+    "wrapped — meeting"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q13",
+   "section": "13-14",
+   "sectionTitle": "[13–14]",
+   "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "13",
+   "type": "fill",
+   "promptEn": "(forget, call)\n→ It seems that James ________________ this morning.",
+   "accept": [
+    "forget calling me"
+   ],
+   "blanks": 1,
+   "promptKo": "James는 오늘 아침에 나에게 전화했던 것을 잊어버린 것 같다.",
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+  },
+  {
+   "id": "q14",
+   "section": "13-14",
+   "sectionTitle": "[13–14]",
+   "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 사용하여 문장을 완성하세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "14",
+   "type": "fill",
+   "promptEn": "(Sam, upset, make)\n→ Do you know ________________ ?",
+   "accept": [
+    "what made Sam upset"
+   ],
+   "blanks": 1,
+   "promptKo": "너는 무엇이 Sam을 화나게 했는지 아니?",
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
   }
  ]
 }
