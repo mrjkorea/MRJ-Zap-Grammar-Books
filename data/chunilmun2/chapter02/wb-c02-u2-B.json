@@ -71,12 +71,12 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B3",
       "type": "fill",
-      "promptEn": "You ________ the drawing course successfully. (현재완료 긍정문)\nYou ________ the drawing course successfully. (현재완료 부정문)\n________ you ________ the drawing course successfully? (현재완료 의문문)",
+      "promptEn": "You ________ successfully ________ the drawing course. (현재완료 긍정문)\nYou ________ successfully ________ the drawing course. (현재완료 부정문)\n________ you successfully ________ the drawing course? (현재완료 의문문)",
       "accept": [
-        "have completed|haven't completed|Have|completed",
-        "have completed|have not completed|Have|completed"
+        "have|completed|have not|completed|Have|completed",
+        "have|completed|haven't|completed|Have|completed"
       ],
-      "blanks": 4
+      "blanks": 6
     }
   ]
 }
