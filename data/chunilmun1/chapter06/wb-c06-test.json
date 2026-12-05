@@ -10,7 +10,7 @@
   "unitId": "wb-chapter-06",
   "unitTitle": "Ch 06 WB — 대명사",
   "sectionsVersion": 3,
-  "introKo": "이 연습은 [1–2] 2문항(고르기), [3] 1문항(고르기), [4] 3문항(빈칸 말만 쓰기), [5–7] 3문항(고르기), [8–10] 3문항(고르기), [11–14] 4문항(고르기), [15] 2문항(문장 전체 쓰기)으로 되어 있어요.",
+  "introKo": "이 연습은 [1–2] 2문항(고르기), [3] 1문항(고르기), [4] 3문항(빈칸 말만 쓰기), [5–6] 2문항(고르기), [7] 1문항(고르기), [8] 1문항(고르기), [9–10] 2문항(틀린 말과 고친 말), [11] 1문항(고르기), [12–13] 2문항(고르기), [14] 1문항(고르기), [15] 2문항(문장 전체 쓰기)으로 되어 있어요.",
   "sections": [
     {
       "id": "1-2",
@@ -44,8 +44,8 @@
     {
       "id": "4",
       "title": "[4]",
-      "instructionKo": "[4] <보기>와 같이 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
-      "directionKo": "[4] <보기>와 같이 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요.",
+      "instructionKo": "[4] <보기> It's not your fault. It's mine. → my fault. 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "directionKo": "[4] <보기> It's not your fault. It's mine. → my fault. 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요.",
       "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
@@ -58,51 +58,103 @@
       ]
     },
     {
-      "id": "5-7",
-      "title": "[5–7]",
-      "instructionKo": "[5–7] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-      "directionKo": "[5–7] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요.",
+      "id": "5-6",
+      "title": "[5–6]",
+      "instructionKo": "[5–6] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[5–6] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요.",
       "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
-      "itemCount": 3,
+      "itemCount": 2,
       "exampleCount": 0,
       "labels": [
         "5",
-        "6",
+        "6"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "[7]",
+      "instructionKo": "[7] 다음 중 빈칸에 공통으로 들어갈 말로 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[7] 다음 중 빈칸에 공통으로 들어갈 말로 알맞은 것을 고르세요.",
+      "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "answerMode": "choice",
+      "answerModeTag": "Choose · 고르기",
+      "itemCount": 1,
+      "exampleCount": 0,
+      "labels": [
         "7"
       ]
     },
     {
-      "id": "8-10",
-      "title": "[8–10]",
-      "instructionKo": "[8–10] 다음 중 빈칸·밑줄 친 부분을 고르거나 고치세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-      "directionKo": "[8–10] 다음 중 빈칸·밑줄 친 부분을 고르거나 고치세요.",
+      "id": "8",
+      "title": "[8]",
+      "instructionKo": "[8] 다음 중 밑줄 친 It의 쓰임이 다른 하나를 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[8] 다음 중 밑줄 친 It의 쓰임이 다른 하나를 고르세요.",
       "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
-      "itemCount": 3,
+      "itemCount": 1,
       "exampleCount": 0,
       "labels": [
-        "8",
+        "8"
+      ]
+    },
+    {
+      "id": "9-10",
+      "title": "[9–10]",
+      "instructionKo": "[9–10] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요.",
+      "directionKo": "[9–10] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
+      "ruleKo": "첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요.",
+      "answerMode": "words",
+      "answerModeTag": "Words only · 빈칸 말만",
+      "itemCount": 2,
+      "exampleCount": 0,
+      "labels": [
         "9",
         "10"
       ]
     },
     {
-      "id": "11-14",
-      "title": "[11–14]",
-      "instructionKo": "[11–14] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-      "directionKo": "[11–14] 다음 중 알맞은 것을 고르세요.",
+      "id": "11",
+      "title": "[11]",
+      "instructionKo": "[11] 다음 중 밑줄 친 It(it)의 쓰임이 같은 것끼리 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[11] 다음 중 밑줄 친 It(it)의 쓰임이 같은 것끼리 바르게 짝지어진 것을 고르세요.",
       "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
-      "itemCount": 4,
+      "itemCount": 1,
       "exampleCount": 0,
       "labels": [
-        "11",
+        "11"
+      ]
+    },
+    {
+      "id": "12-13",
+      "title": "[12–13]",
+      "instructionKo": "[12–13] 다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[12–13] 다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요.",
+      "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "answerMode": "choice",
+      "answerModeTag": "Choose · 고르기",
+      "itemCount": 2,
+      "exampleCount": 0,
+      "labels": [
         "12",
-        "13",
+        "13"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "[14]",
+      "instructionKo": "[14] 다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[14] 다음 중 어법상 알맞지 않은 문장을 고르세요.",
+      "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "answerMode": "choice",
+      "answerModeTag": "Choose · 고르기",
+      "itemCount": 1,
+      "exampleCount": 0,
+      "labels": [
         "14"
       ]
     },
@@ -196,12 +248,12 @@
       "id": "q04a",
       "section": "4",
       "sectionTitle": "[4]",
-      "sectionInstructionKo": "[4] <보기>와 같이 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[4] <보기> It's not your fault. It's mine. → my fault. 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "4-1",
       "type": "fill",
-      "promptEn": "It's his problem, not <u>hers</u>. →",
+      "promptEn": "<보기> It's not your fault. It's mine.\n→ my fault\n\nIt's his problem, not <u>hers</u>.\n→ ________",
       "blanks": 1,
       "accept": [
         "her problem"
@@ -211,12 +263,12 @@
       "id": "q04b",
       "section": "4",
       "sectionTitle": "[4]",
-      "sectionInstructionKo": "[4] <보기>와 같이 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[4] <보기> It's not your fault. It's mine. → my fault. 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "4-2",
       "type": "fill",
-      "promptEn": "Their apartment is next to <u>ours</u>. →",
+      "promptEn": "<보기> It's not your fault. It's mine.\n→ my fault\n\nTheir apartment is next to <u>ours</u>.\n→ ________",
       "blanks": 1,
       "accept": [
         "our apartment"
@@ -226,12 +278,12 @@
       "id": "q04c",
       "section": "4",
       "sectionTitle": "[4]",
-      "sectionInstructionKo": "[4] <보기>와 같이 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[4] <보기> It's not your fault. It's mine. → my fault. 밑줄 친 단어가 가리키는 것이 무엇인지 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "4-3",
       "type": "fill",
-      "promptEn": "These books are not ours. They are <u>theirs</u>. →",
+      "promptEn": "<보기> It's not your fault. It's mine.\n→ my fault\n\nThese books are not ours. They are <u>theirs</u>.\n→ ________",
       "blanks": 1,
       "accept": [
         "their books"
@@ -239,14 +291,14 @@
     },
     {
       "id": "q05",
-      "section": "5-7",
-      "sectionTitle": "[5–7]",
-      "sectionInstructionKo": "[5–7] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "5-6",
+      "sectionTitle": "[5–6]",
+      "sectionInstructionKo": "[5–6] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "5",
       "type": "mc",
-      "promptEn": "David is (A) friend. (B) are in the same class. Everybody likes (C).",
+      "promptEn": "David is (A) friend. (B) are in the same class. He is very kind and smart.\nEverybody likes (C).",
       "choices": [
         "me — We — him",
         "me — Us — his",
@@ -262,14 +314,14 @@
     },
     {
       "id": "q06",
-      "section": "5-7",
-      "sectionTitle": "[5–7]",
-      "sectionInstructionKo": "[5–7] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "5-6",
+      "sectionTitle": "[5–6]",
+      "sectionInstructionKo": "[5–6] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "6",
       "type": "mc",
-      "promptEn": "Nobody (A) rude people. / famous for (B) night view. / picture of (C).",
+      "promptEn": "Nobody (A) rude people.\nThis place is famous for (B) night view.\nEric and I took a picture of (C).",
       "choices": [
         "like — it's — us",
         "likes — its — ourselves",
@@ -285,14 +337,14 @@
     },
     {
       "id": "q07",
-      "section": "5-7",
-      "sectionTitle": "[5–7]",
-      "sectionInstructionKo": "[5–7] 다음 중 (A), (B), (C)에 어법상 알맞은 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "7",
+      "sectionTitle": "[7]",
+      "sectionInstructionKo": "[7] 다음 중 빈칸에 공통으로 들어갈 말로 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "7",
       "type": "mc",
-      "promptEn": "________ are not my socks. / ________ scissors are Evan's.",
+      "promptEn": "________ are not my socks.\n________ scissors are Evan's.",
       "choices": [
         "It",
         "This",
@@ -308,14 +360,14 @@
     },
     {
       "id": "q08",
-      "section": "8-10",
-      "sectionTitle": "[8–10]",
-      "sectionInstructionKo": "[8–10] 다음 중 빈칸·밑줄 친 부분을 고르거나 고치세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "8",
+      "sectionTitle": "[8]",
+      "sectionInstructionKo": "[8] 다음 중 밑줄 친 It의 쓰임이 다른 하나를 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "8",
       "type": "mc",
-      "promptEn": "Different usage of It:",
+      "promptEn": "① It is snowing in Busan.\n② It is my favorite song.\n③ It's already dark outside.\n④ Hurry up! It is 8 o'clock.\n⑤ It is 2 kilometers to the station.",
       "choices": [
         "It is snowing in Busan.",
         "It is my favorite song.",
@@ -331,41 +383,41 @@
     },
     {
       "id": "q09",
-      "section": "8-10",
-      "sectionTitle": "[8–10]",
-      "sectionInstructionKo": "[8–10] 다음 중 빈칸·밑줄 친 부분을 고르거나 고치세요. 밑줄 친 말을 어법에 맞게 고친 말만 쓰세요.",
+      "section": "9-10",
+      "sectionTitle": "[9–10]",
+      "sectionInstructionKo": "[9–10] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "9",
       "type": "fill",
-      "promptEn": "The store has only short pants. I need long <u>one</u>.",
-      "blanks": 1,
+      "promptEn": "The store has only short pants. I need long <u>one</u>.\n________ → ________",
+      "blanks": 2,
       "accept": [
-        "ones"
+        "one|ones"
       ],
-      "hintKo": "틀린 부분을 바르게 고친 말만 쓰세요. 틀린 말, X, 화살표, 쉼표를 앞에 붙이지 마세요."
+      "hintKo": "첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요."
     },
     {
       "id": "q10",
-      "section": "8-10",
-      "sectionTitle": "[8–10]",
-      "sectionInstructionKo": "[8–10] 다음 중 빈칸·밑줄 친 부분을 고르거나 고치세요. 밑줄 친 말을 어법에 맞게 고친 말만 쓰세요.",
+      "section": "9-10",
+      "sectionTitle": "[9–10]",
+      "sectionInstructionKo": "[9–10] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "10",
       "type": "fill",
-      "promptEn": "Everyone <u>feel</u> lonely sometimes.",
-      "blanks": 1,
+      "promptEn": "Everyone <u>feel</u> lonely sometimes.\n________ → ________",
+      "blanks": 2,
       "accept": [
-        "feels"
+        "feel|feels"
       ],
-      "hintKo": "틀린 부분을 바르게 고친 말만 쓰세요. 틀린 말, X, 화살표, 쉼표를 앞에 붙이지 마세요."
+      "hintKo": "첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요."
     },
     {
       "id": "q11",
-      "section": "11-14",
-      "sectionTitle": "[11–14]",
-      "sectionInstructionKo": "[11] 밑줄 친 it이 같은 용법으로 쓰인 문장끼리 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "11",
+      "sectionTitle": "[11]",
+      "sectionInstructionKo": "[11] 다음 중 밑줄 친 It(it)의 쓰임이 같은 것끼리 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "11",
@@ -386,9 +438,9 @@
     },
     {
       "id": "q12",
-      "section": "11-14",
-      "sectionTitle": "[11–14]",
-      "sectionInstructionKo": "[11–14] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "12-13",
+      "sectionTitle": "[12–13]",
+      "sectionInstructionKo": "[12–13] 다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "12",
@@ -409,9 +461,9 @@
     },
     {
       "id": "q13",
-      "section": "11-14",
-      "sectionTitle": "[11–14]",
-      "sectionInstructionKo": "[11–14] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "12-13",
+      "sectionTitle": "[12–13]",
+      "sectionInstructionKo": "[12–13] 다음 중 (A), (B)에 들어갈 말이 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "13",
@@ -432,9 +484,9 @@
     },
     {
       "id": "q14",
-      "section": "11-14",
-      "sectionTitle": "[11–14]",
-      "sectionInstructionKo": "[11–14] 다음 중 알맞은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "section": "14",
+      "sectionTitle": "[14]",
+      "sectionInstructionKo": "[14] 다음 중 어법상 알맞지 않은 문장을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "14",
