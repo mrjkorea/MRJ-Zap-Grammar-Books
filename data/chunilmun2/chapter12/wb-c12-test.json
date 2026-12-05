@@ -255,7 +255,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "4",
       "type": "fill",
-      "promptEn": "I can't hear ③ that ④ you ⑤ are saying!",
+      "promptEn": "I ① <u>can't</u> ② <u>hear</u> ③ <u>that</u> ④ <u>you</u> ⑤ <u>are saying</u>!",
       "blanks": 2,
       "accept": [
         "3|what",
@@ -278,7 +278,7 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "5",
       "type": "fill",
-      "promptEn": "Jack works for ② a company ③ who makes shoes.",
+      "promptEn": "Jack ① <u>works for</u> ② <u>a company</u> ③ <u>who</u> ④ <u>makes</u> ⑤ <u>shoes</u>.",
       "blanks": 2,
       "accept": [
         "3|which",
@@ -441,6 +441,7 @@
       "type": "fill",
       "promptEn": "• This is the TV show __________ I like most.\n• Who is that girl __________ is playing tennis?",
       "blanks": 1,
+      "sharedAnswer": true,
       "accept": [
         "that",
         "That"

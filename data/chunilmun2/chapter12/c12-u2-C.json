@@ -82,7 +82,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "C3",
       "type": "sentence",
-      "promptEn": "That lady is an artist. I respect her very much.\n→ That lady is ________________.",
+      "promptEn": "That lady is an artist. I respect her very much. (관계사 생략)\n→ That lady is ________________.",
       "accept": [
         "That lady is an artist I respect very much.",
         "That lady is an artist I respect very much",
@@ -107,7 +107,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "C4",
       "type": "sentence",
-      "promptEn": "I dropped my cell phone. I bought it yesterday.\n→ I dropped ________________.",
+      "promptEn": "I dropped my cell phone. I bought it yesterday. (관계사 생략)\n→ I dropped ________________.",
       "accept": [
         "I dropped my cell phone I bought yesterday.",
         "I dropped my cell phone I bought yesterday",
