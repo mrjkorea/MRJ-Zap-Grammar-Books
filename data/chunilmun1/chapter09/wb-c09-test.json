@@ -196,7 +196,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "1",
       "type": "mc",
-      "promptEn": "다음 보기에서 고르세요.",
+      "promptEn": "① Jack showed us his room.\n② Will you pass the cup me?\n③ Please give me a call today.\n④ Woody and I are good friends.\n⑤ You're always importantly to me.",
       "accept": [
         "2|5",
         "5|2"
@@ -220,7 +220,7 @@
       "answerModeTag": "Choose · 여러 개 고르기",
       "label": "2",
       "type": "mc",
-      "promptEn": "다음 보기에서 고르세요.",
+      "promptEn": "① The kittens look so cute.\n② She told to us the story.\n③ The pancake tasted so good.\n④ Mike sent a little present to me.\n⑤ My report card made my mom angrily.",
       "accept": [
         "2|5",
         "5|2"
@@ -290,7 +290,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "5",
       "type": "sentence",
-      "promptEn": "Her mother made me delicious pizza.\n→ ________________________________",
+      "promptEn": "<보기> She gave me a few books. → She gave a few books to me.\nHer mother made me delicious pizza.\n→ ________________________________",
       "accept": [
         "Her mother made delicious pizza for me."
       ]
@@ -304,7 +304,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "6",
       "type": "sentence",
-      "promptEn": "Mr. Smith wrote a postcard to me.\n→ ________________________________",
+      "promptEn": "<보기> He told the news to me. → He told me the news.\nMr. Smith wrote a postcard to me.\n→ ________________________________",
       "accept": [
         "Mr. Smith wrote me a postcard."
       ]
@@ -318,7 +318,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "7",
       "type": "mc",
-      "promptEn": "Your idea sounds (A).\nDon't leave the door (B).",
+      "promptEn": "Your idea sounds (A)________.\nDon't leave the door (B)________.",
       "choices": [
         "great — open",
         "great — openly",
@@ -387,7 +387,7 @@
       "answerModeTag": "Choose + write · 고르고 쓰기",
       "label": "10",
       "type": "parts",
-      "promptEn": "① It's my birthday today.\n② Mom bought me a bike.\n③ It looked great.\n④ Dad made me a birthday cake.\n⑤ It tasted like very good.\n번호 → 교정문",
+      "promptEn": "① It's my birthday today.\n② Mom bought me a bike.\n③ It looked great.\n④ Dad made me a birthday cake.\n⑤ It tasted like very good.",
       "blanks": 2,
       "accept": [
         "5|It tasted very good.",
@@ -402,11 +402,10 @@
             "Mom bought me a bike.",
             "It looked great.",
             "Dad made me a birthday cake.",
-            "It tasted like very good.\n번호 → 교정문"
+            "It tasted like very good."
           ],
           "accept": [
-            "5",
-            "It tasted like very good.\n번호 → 교정문"
+            "5"
           ]
         },
         {
@@ -453,10 +452,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "12",
       "type": "sentence",
-      "promptEn": "(the salt / to / can / pass / me / you)\n→ ________________________________________________ ?",
+      "promptEn": "나에게 소금을 건네줄래?\n(the salt / to / can / pass / me / you)\n→ ________________________________________________ ?",
       "accept": [
-        "Can you pass the salt to me?",
-        "Can you pass me the salt?"
+        "Can you pass the salt to me?"
       ]
     },
     {
@@ -468,7 +466,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "13",
       "type": "sentence",
-      "promptEn": "(keeps / beautiful / my / garden / her / grandmother)\n→ ________________________________________________ .",
+      "promptEn": "우리 할머니는 그녀의 정원을 아름다운 상태로 유지하신다.\n(keeps / beautiful / my / garden / her / grandmother)\n→ ________________________________________________ .",
       "accept": [
         "My grandmother keeps her garden beautiful."
       ]
@@ -507,6 +505,7 @@
       "type": "sentence",
       "promptEn": "Ben showed his cat us.",
       "accept": [
+        "Ben showed his cat to us.",
         "Ben showed us his cat."
       ],
       "blanks": 1,
@@ -537,7 +536,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "17",
       "type": "sentence",
-      "promptEn": "이 비누는 당신의 더러운 셔츠를 하얗게 만들어 준다.\n(make, this soap, dirty shirt — 일곱 단어)",
+      "promptEn": "이 비누는 당신의 더러운 셔츠를 하얗게 만들어 준다.\n<조건>\n· make, this soap, dirty shirt라는 단어가 들어가게 쓸 것\n· 일곱 단어의 문장으로 쓸 것\n· 필요한 경우 제시된 단어를 변형하여 쓸 것",
       "accept": [
         "This soap makes your dirty shirt white."
       ]
