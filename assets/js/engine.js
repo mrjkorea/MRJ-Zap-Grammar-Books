@@ -389,7 +389,7 @@
   }
 
   function promptOfUnit(item, unit) {
-    var text = item.promptKo || item.prompt || item.stem || "";
+    var text = item.promptKo || item.promptEn || item.prompt || item.stem || "";
     if (!text && item.type === "match") {
       var pairs = matchPairsOf(item);
       var pair = pairs[unit && unit.pairIndex != null ? unit.pairIndex : 0];
