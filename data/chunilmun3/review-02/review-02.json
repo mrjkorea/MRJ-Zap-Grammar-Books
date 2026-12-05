@@ -10,7 +10,7 @@
  "unitId": "review-02",
  "unitTitle": "총괄평가 2회 (Ch05–08)",
  "sectionsVersion": 3,
- "introKo": "이 연습은 [1–3] 3문항(고르기), [4] 1문항(고르기), [5–6] 2문항(고르기), [7–8] 2문항(빈칸 말만 쓰기), [9–10] 2문항(고르기), [11–12] 2문항(고르기), [13–14] 2문항(빈칸 말만 쓰기), [15] 1문항(고르기), [16–17] 2문항(고르기), [18] 1문항(고르기), [19] 1문항(고르기)으로 되어 있어요.",
+ "introKo": "이 연습은 [1–3] 3문항(고르기), [4] 1문항(고르기), [5–6] 2문항(고르기), [7–8] 2문항(빈칸 말만 쓰기), [9–10] 2문항(고르기), [11–12] 2문항(고르기), [13–14] 2문항(빈칸 말만 쓰기), [15] 1문항(고르기), [16–17] 2문항(고르기), [18] 1문항(고르기), [19] 1문항(고르기), [20–21] 2문항(빈칸 말만 쓰기), [22] 1문항(고르기), [23] 1문항(고르기), [24–25] 2문항(빈칸 말만 쓰기)으로 되어 있어요.",
  "sections": [
   {
    "id": "1-3",
@@ -172,6 +172,64 @@
    "exampleCount": 0,
    "labels": [
     "19"
+   ]
+  },
+  {
+   "id": "20-21",
+   "title": "[20–21]",
+   "instructionKo": "우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어를 추가하거나 형태를 바꿀 것) 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "directionKo": "우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어를 추가하거나 형태를 바꿀 것)",
+   "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "20",
+    "21"
+   ]
+  },
+  {
+   "id": "22",
+   "title": "[22]",
+   "instructionKo": "다음 중 어법상 알맞은 문장끼리 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 어법상 알맞은 문장끼리 바르게 짝지어진 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 1,
+   "exampleCount": 0,
+   "labels": [
+    "22"
+   ]
+  },
+  {
+   "id": "23",
+   "title": "[23]",
+   "instructionKo": "다음 중 주어진 우리말을 영작한 것으로 알맞지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "directionKo": "다음 중 주어진 우리말을 영작한 것으로 알맞지 않은 것을 고르세요.",
+   "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "itemCount": 1,
+   "exampleCount": 0,
+   "labels": [
+    "23"
+   ]
+  },
+  {
+   "id": "24-25",
+   "title": "[24–25]",
+   "instructionKo": "다음 글에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "directionKo": "다음 글에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
+   "ruleKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "itemCount": 2,
+   "exampleCount": 0,
+   "labels": [
+    "24",
+    "25"
    ]
   }
  ],
@@ -604,6 +662,120 @@
     "Because he told a lie, he was scolded by his teacher.\n= Telling a lie, he was scolded by his teacher."
    ],
    "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q20",
+   "section": "20-21",
+   "sectionTitle": "[20–21]",
+   "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어를 추가하거나 형태를 바꿀 것) 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "20",
+   "type": "fill",
+   "promptEn": "(with / be / event / please / the)\n→ Everyone ________________ on Children's Day.",
+   "accept": [
+    "was pleased with the event"
+   ],
+   "blanks": 1,
+   "promptKo": "모두가 그 어린이날 행사에 기뻐했다.",
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+  },
+  {
+   "id": "q21",
+   "section": "20-21",
+   "sectionTitle": "[20–21]",
+   "sectionInstructionKo": "우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어를 추가하거나 형태를 바꿀 것) 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "21",
+   "type": "fill",
+   "promptEn": "(thick / as / times / be / three)\n→ This dictionary ________________ that novel.",
+   "accept": [
+    "is three times as thick as"
+   ],
+   "blanks": 1,
+   "promptKo": "이 사전이 저 소설책보다 세 배 더 두껍다.",
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+  },
+  {
+   "id": "q22",
+   "section": "22",
+   "sectionTitle": "[22]",
+   "sectionInstructionKo": "다음 중 어법상 알맞은 문장끼리 바르게 짝지어진 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "22",
+   "type": "mc",
+   "promptEn": "ⓐ His advice was worth to follow.\nⓑ The hotter it gets, easier than I get tired.\nⓒ She tried baking a cake for the first time.\nⓓ Please tell me where is the nearest subway station.\nⓔ Think of your favorite person with your eyes closed.\nⓕ Painting by a famous artist, the artwork was sold at a high price.\n① ⓐ, ⓑ\n② ⓒ, ⓓ\n③ ⓓ, ⓔ\n④ ⓒ, ⓔ\n⑤ ⓓ, ⓕ",
+   "accept": [
+    "4",
+    "④",
+    "ⓒ, ⓔ"
+   ],
+   "choices": [
+    "ⓐ, ⓑ",
+    "ⓒ, ⓓ",
+    "ⓓ, ⓔ",
+    "ⓒ, ⓔ",
+    "ⓓ, ⓕ"
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q23",
+   "section": "23",
+   "sectionTitle": "[23]",
+   "sectionInstructionKo": "다음 중 주어진 우리말을 영작한 것으로 알맞지 않은 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+   "answerMode": "choice",
+   "answerModeTag": "Choose · 고르기",
+   "label": "23",
+   "type": "mc",
+   "promptEn": "① 최고의 선수로 뽑혀서, Tyler는 상을 받았다.\n— Chosen as the best player, Tyler got a prize.\n② 어떤 다른 과목도 나에게 영어만큼 흥미롭지 않다.\n— No other subject is as interesting as English to me.\n③ Jane은 내가 여태껏 만나본 가장 긍정적인 사람이다.\n— Jane is one of the most positive people I've ever met.\n④ 나는 너무 바빠서 네 숙제를 도와줄 수 없다.\n— I'm so busy that I can't help you with your homework.\n⑤ 사람들이 많이 모일수록 함성 소리가 더 커졌다.\n— The more a crowd gathered, the louder the shouting got.",
+   "accept": [
+    "3",
+    "③",
+    "Jane은 내가 여태껏 만나본 가장 긍정적인 사람이다.\n— Jane is one of the most positive people I've ever met."
+   ],
+   "choices": [
+    "최고의 선수로 뽑혀서, Tyler는 상을 받았다.\n— Chosen as the best player, Tyler got a prize.",
+    "어떤 다른 과목도 나에게 영어만큼 흥미롭지 않다.\n— No other subject is as interesting as English to me.",
+    "Jane은 내가 여태껏 만나본 가장 긍정적인 사람이다.\n— Jane is one of the most positive people I've ever met.",
+    "나는 너무 바빠서 네 숙제를 도와줄 수 없다.\n— I'm so busy that I can't help you with your homework.",
+    "사람들이 많이 모일수록 함성 소리가 더 커졌다.\n— The more a crowd gathered, the louder the shouting got."
+   ],
+   "hintKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)"
+  },
+  {
+   "id": "q24",
+   "section": "24-25",
+   "sectionTitle": "[24–25]",
+   "sectionInstructionKo": "다음 글에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "24",
+   "type": "fill",
+   "promptEn": "My friends suggested traveling to Busan next weekend. I felt so excited, so I couldn't sleep. We're really looking forward to visit Busan!\n________________ → ________________",
+   "accept": [
+    "visit|visiting"
+   ],
+   "blanks": 2,
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
+  },
+  {
+   "id": "q25",
+   "section": "24-25",
+   "sectionTitle": "[24–25]",
+   "sectionInstructionKo": "다음 글에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)",
+   "answerMode": "words",
+   "answerModeTag": "Words only · 빈칸 말만",
+   "label": "25",
+   "type": "fill",
+   "promptEn": "The weather is getting more and more hot. I enjoy going to beach and swimming in the water. Spending time under the Sun refreshes me.\n________________ → ________________",
+   "accept": [
+    "more and more hot|hotter and hotter"
+   ],
+   "blanks": 2,
+   "hintKo": "빈칸에 들어갈 말만 쓰세요. (문장 전체를 쓰지 마세요.)"
   }
  ]
 }
