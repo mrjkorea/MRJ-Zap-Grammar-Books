@@ -273,7 +273,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "5",
       "type": "sentence",
-      "promptEn": "그는 매일 방에서 숙제를 한다.\n(his homework, do, in the room)\n________ ________ ________ every day.",
+      "promptEn": "그는 매일 방에서 숙제를 한다.\n(his homework, do, in the room)\n________ every day.",
       "accept": [
         "He does his homework in the room.",
         "He does his homework in the room"
@@ -288,7 +288,7 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "6",
       "type": "sentence",
-      "promptEn": "Kate는 어제 재킷을 하나 샀다.\n(buy, a jacket)\n________ ________ ________ yesterday.",
+      "promptEn": "Kate는 어제 재킷을 하나 샀다.\n(buy, a jacket)\n________ yesterday.",
       "accept": [
         "Kate bought a jacket.",
         "Kate bought a jacket."
@@ -440,6 +440,7 @@
       "type": "fill",
       "promptEn": "그림: 소년은 어젯밤 햄버거를 먹었고, 컴퓨터 게임은 하지 않았다.\n(1) He ________ a hamburger last night. (eat)\n(2) He ________ computer games last night. (play)",
       "blanks": 2,
+      "phraseBlanks": true,
       "accept": [
         "ate|didn't play",
         "ate|did not play"

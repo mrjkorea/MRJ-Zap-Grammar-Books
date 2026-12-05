@@ -140,12 +140,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "A7",
       "type": "fill",
-      "promptEn": "Susan lives with her parents.\n→ Susan ________ ________ ________ with her parents.",
-      "blanks": 3,
+      "promptEn": "Susan lives with her parents.\n→ Susan ________ ________ with her parents.",
+      "blanks": 2,
       "accept": [
-        "doesn't|live|",
-        "does not|live",
-        "does|not|live"
+        "doesn't|live",
+        "does not|live"
       ]
     },
     {
@@ -157,12 +156,11 @@
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "A8",
       "type": "fill",
-      "promptEn": "Patrick has much money.\n→ Patrick ________ ________ ________ much money.",
-      "blanks": 3,
+      "promptEn": "Patrick has much money.\n→ Patrick ________ ________ much money.",
+      "blanks": 2,
       "accept": [
-        "doesn't|have|",
-        "does not|have",
-        "does|not|have"
+        "doesn't|have",
+        "does not|have"
       ]
     }
   ]
