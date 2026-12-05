@@ -118,6 +118,7 @@
         "X"
       ],
       "rewriteAccept": [
+        "my best friend",
         "is my best friend"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
@@ -169,7 +170,7 @@
       "answerModeTag": "O/X · 맞으면 O, 틀리면 고친 말",
       "label": "A7",
       "type": "ox",
-      "promptEn": "The doll <u>looks a real girl</u>.",
+      "promptEn": "The doll <u>looks</u> a real girl.",
       "accept": [
         "X"
       ],
@@ -178,7 +179,7 @@
         "X"
       ],
       "rewriteAccept": [
-        "looks like a real girl"
+        "looks like"
       ],
       "hintKo": "O 또는 X를 누르세요. X이면 틀린 부분만 바르게 고친 말을 쓰세요. X, 쉼표, 문장 전체를 붙이지 마세요. O이면 고친 말을 쓰지 않습니다."
     },

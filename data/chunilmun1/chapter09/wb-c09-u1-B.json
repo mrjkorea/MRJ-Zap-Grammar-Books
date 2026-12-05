@@ -15,9 +15,9 @@
     {
       "id": "B",
       "title": "Section B",
-      "instructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸에 들어갈 말만 쓰세요. 보기처럼 한 칸에 두 단어가 들어갈 수 있어요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "빈칸에 들어갈 말만 쓰세요. 보기처럼 한 칸에 두 단어가 들어갈 수 있어요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 4,
@@ -35,23 +35,23 @@
       "id": "b01",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸에 들어갈 말만 쓰세요. 보기처럼 한 칸에 두 단어가 들어갈 수 있어요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B1",
       "type": "fill",
-      "promptEn": "(taste)\nThe cake ________ cheese.\nThe ice cream ________ sweet.",
+      "promptEn": "<보기> (feel) Jenny's scarf feels smooth. Sometimes I feel like a fool.\n(taste)\nThe cake ________ cheese.\nThe ice cream ________ sweet.",
       "blanks": 2,
       "accept": [
-        "tastes like|tastes",
-        "tastes like|taste"
-      ]
+        "tastes like|tastes"
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "b02",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸에 들어갈 말만 쓰세요. 보기처럼 한 칸에 두 단어가 들어갈 수 있어요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B2",
@@ -59,15 +59,15 @@
       "promptEn": "(smell)\nThis shampoo ________ nice.\nThe soap ________ a lemon.",
       "blanks": 2,
       "accept": [
-        "smells|smells like",
-        "smells|smell like"
-      ]
+        "smells|smells like"
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "b03",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸에 들어갈 말만 쓰세요. 보기처럼 한 칸에 두 단어가 들어갈 수 있어요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B3",
@@ -76,13 +76,14 @@
       "blanks": 2,
       "accept": [
         "looks|looks like"
-      ]
+      ],
+      "phraseBlanks": true
     },
     {
       "id": "b04",
       "section": "B",
       "sectionTitle": "Section B",
-      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "<보기>와 같이 주어진 단어를 알맞게 변형하여 문장을 완성하세요. POINT 2. 빈칸에 들어갈 말만 쓰세요. 보기처럼 한 칸에 두 단어가 들어갈 수 있어요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "B4",
@@ -90,9 +91,9 @@
       "promptEn": "(sound)\nYour voice ________ your dad's voice.\nHer new song ________ very sad to me.",
       "blanks": 2,
       "accept": [
-        "sounds like|sounds",
-        "sounds|sounds"
-      ]
+        "sounds like|sounds"
+      ],
+      "phraseBlanks": true
     }
   ]
 }
