@@ -43,6 +43,7 @@
       "type": "sentence",
       "promptEn": "<보기> He can help you. + I think it.\n→ I think that he can help you.\n\nThe story is true. + I know it.\n→ I know ________________________________.",
       "accept": [
+        "that the story is true",
         "I know that the story is true."
       ]
     },
@@ -57,6 +58,7 @@
       "type": "sentence",
       "promptEn": "She likes my present. + I hope it.\n→ I hope ________________________________.",
       "accept": [
+        "that she likes my present",
         "I hope that she likes my present."
       ]
     },
@@ -71,6 +73,7 @@
       "type": "sentence",
       "promptEn": "Robert can be a great chef. + They believe it.\n→ They believe ________________________________.",
       "accept": [
+        "that Robert can be a great chef",
         "They believe that Robert can be a great chef."
       ]
     },
@@ -85,6 +88,7 @@
       "type": "sentence",
       "promptEn": "He is a genius. + Some people say it.\n→ Some people say ________________________________.",
       "accept": [
+        "that he is a genius",
         "Some people say that he is a genius."
       ]
     },
@@ -99,6 +103,7 @@
       "type": "sentence",
       "promptEn": "The grammar test was very difficult. + Suji thinks it.\n→ Suji thinks ________________________________.",
       "accept": [
+        "that the grammar test was very difficult",
         "Suji thinks that the grammar test was very difficult."
       ]
     }
