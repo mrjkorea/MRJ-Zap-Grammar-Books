@@ -286,6 +286,7 @@
    "type": "sentence",
    "promptEn": "우리는 영화가 시작되기 전에 팝콘을 먹었다.\n(some popcorn / the movie / before / ate / started)\n→ We ________________________________.",
    "accept": [
+    "ate some popcorn before the movie started",
     "We ate some popcorn before the movie started."
    ]
   },
@@ -300,6 +301,7 @@
    "type": "sentence",
    "promptEn": "민수는 우리가 서로 존중해야 한다고 말했다.\n(that / said / should / we / each other / respect)\n→ Minsu ________________________________.",
    "accept": [
+    "said that we should respect each other",
     "Minsu said that we should respect each other."
    ]
   },
@@ -360,8 +362,8 @@
    "type": "fill",
    "promptEn": "그림: (1) Ann은 혼자 있을 때 그림을 그린다. (2) Sam은 시간이 날 때 수영을 한다.\n<보기> (read books, bored) → Jack reads books when he is bored.\n(1) (draw pictures, alone)\nAnn ________________________________.\n(2) (go swimming, free)\nSam ________________________________.",
    "blanks": 2,
+   "phraseBlanks": true,
    "accept": [
-    "Ann draws pictures when she is alone.|Sam goes swimming when he is free.",
     "draws pictures when she is alone|goes swimming when he is free"
    ]
   },
@@ -376,8 +378,8 @@
    "type": "sentence",
    "promptEn": "나는 운동을 한 후에 아침 식사를 했다. (exercise)\n→ I had breakfast ________________________________.",
    "accept": [
-    "I had breakfast after I exercised.",
-    "after I exercised"
+    "after I exercised",
+    "I had breakfast after I exercised."
    ]
   },
   {
@@ -391,9 +393,10 @@
    "type": "sentence",
    "promptEn": "진수는 그의 선물이 그녀를 행복하게 만들길 바란다. (his gift, make, happy, will)\n→ Jinsu hopes ________________________________.",
    "accept": [
-    "Jinsu hopes his gift will make her happy.",
+    "that his gift will make her happy",
+    "his gift will make her happy",
     "Jinsu hopes that his gift will make her happy.",
-    "his gift will make her happy"
+    "Jinsu hopes his gift will make her happy."
    ]
   },
   {
@@ -407,6 +410,7 @@
    "type": "fill",
    "promptEn": "그림: (1) Ted는 스쿨버스를 놓쳐서 화나 있다. (2) John은 아파서 침대에 있어 학교에 오지 않았다.\n<조건> because 포함, 과거 시제\n(1) Ted was angry ____________________________. (the school bus, miss)\n(2) ____________________________, he didn't come to school. (sick in bed, be)",
    "blanks": 2,
+   "phraseBlanks": true,
    "accept": [
     "because he missed the school bus|Because John was sick in bed",
     "because he missed the school bus|Because he was sick in bed"
@@ -469,6 +473,7 @@
    "type": "fill",
    "promptEn": "<A> • I was in elementary school. • You go to the grocery store. • I was thirsty.\n<B> when, if, because\n(1) I drank a glass of orange juice ________________________________.\n(2) Buy me some apples ______________________________________.\n(3) I met many kind friends ___________________________________.",
    "blanks": 3,
+   "phraseBlanks": true,
    "accept": [
     "because I was thirsty|if you go to the grocery store|when I was in elementary school"
    ]
@@ -531,8 +536,8 @@
    "promptEn": "Join the English movie club!\nDo you enjoy watching and ⓐ <u>discuss</u> movies? Or do you ⓑ <u>want</u> to study English interestingly?\nCome and ⓒ <u>be</u> a member of our club! If you have any questions, ⓓ <u>meet</u> us in the media room or ⓔ <u>sends</u> us an email!\n(1) 기호 → 고친 말",
    "blanks": 2,
    "accept": [
-    "a|discussing",
     "ⓐ|discussing",
+    "a|discussing",
     "A|discussing"
    ],
    "parts": [
@@ -575,8 +580,8 @@
    "promptEn": "Join the English movie club!\nDo you enjoy watching and ⓐ <u>discuss</u> movies? Or do you ⓑ <u>want</u> to study English interestingly?\nCome and ⓒ <u>be</u> a member of our club! If you have any questions, ⓓ <u>meet</u> us in the media room or ⓔ <u>sends</u> us an email!\n(2) 기호 → 고친 말",
    "blanks": 2,
    "accept": [
-    "e|send",
     "ⓔ|send",
+    "e|send",
     "E|send"
    ],
    "blankPartLabels": [
@@ -644,8 +649,8 @@
    "type": "sentence",
    "promptEn": "My best friend, Yumi, wants to be a pianist.\nAfter school, she always practices hard. So I ________________________________ in the future.\n<조건> believe와 알맞은 접속사 사용; (the best pianist, be, will, she)",
    "accept": [
-    "So I believe that she will be the best pianist in the future.",
-    "believe that she will be the best pianist"
+    "believe that she will be the best pianist",
+    "So I believe that she will be the best pianist in the future."
    ]
   }
  ],
