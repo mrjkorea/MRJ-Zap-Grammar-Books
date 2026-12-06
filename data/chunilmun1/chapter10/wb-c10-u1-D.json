@@ -59,6 +59,7 @@
       "type": "sentence",
       "promptEn": "(be / need / alone / I / to)\n→ Sometimes _________________________________.",
       "accept": [
+        "I need to be alone",
         "Sometimes I need to be alone."
       ]
     },
@@ -87,8 +88,8 @@
       "type": "sentence",
       "promptEn": "(to / some flowers / he / buy / decided)\n→ _________________________________ for his mom's birthday.",
       "accept": [
-        "He decided to buy some flowers for his mom's birthday.",
-        "He decided to buy some flowers"
+        "He decided to buy some flowers",
+        "He decided to buy some flowers for his mom's birthday."
       ]
     },
     {
@@ -115,8 +116,9 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D6",
       "type": "sentence",
-      "promptEn": "(become / he / a lawyer / to / wishes)\n→ _________________________________.",
+      "promptEn": "(become / he / a lawyer / to / wishes)\n→ _________________________________ like his brother.",
       "accept": [
+        "He wishes to become a lawyer",
         "He wishes to become a lawyer like his brother."
       ]
     }
