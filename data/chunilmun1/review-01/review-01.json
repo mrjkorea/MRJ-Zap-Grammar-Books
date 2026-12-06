@@ -44,8 +44,8 @@
     {
       "id": "4",
       "title": "[4]",
-      "instructionKo": "[4] 다음 중 빈칸에 is를 쓸 수 없는 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
-      "directionKo": "[4] 다음 중 빈칸에 is를 쓸 수 없는 것을 고르세요.",
+      "instructionKo": "[4] 다음 중 빈칸에 Is[is]를 쓸 수 없는 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "directionKo": "[4] 다음 중 빈칸에 Is[is]를 쓸 수 없는 것을 고르세요.",
       "ruleKo": "보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
@@ -58,8 +58,8 @@
     {
       "id": "5-6",
       "title": "[5–6]",
-      "instructionKo": "[5–6] 어법상 알맞지 않은 부분을 찾아 바르게 고치세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
-      "directionKo": "[5–6] 어법상 알맞지 않은 부분을 찾아 바르게 고치세요.",
+      "instructionKo": "[5–6] 다음 중 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
+      "directionKo": "[5–6] 다음 중 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
       "ruleKo": "첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
@@ -131,11 +131,11 @@
     {
       "id": "13-15",
       "title": "[13–15]",
-      "instructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
-      "directionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요.",
-      "ruleKo": "문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
+      "instructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어의 형태를 바꿀 것) 줄의 빈칸에 들어갈 말만 쓰세요. 빈칸 뒤에 이미 인쇄된 말은 다시 쓰지 마세요.",
+      "directionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어의 형태를 바꿀 것)",
+      "ruleKo": "줄의 빈칸에 들어갈 말만 쓰세요. 빈칸 뒤에 이미 인쇄된 말은 다시 쓰지 마세요.",
       "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "answerModeTag": "Blank · 빈칸",
       "itemCount": 3,
       "exampleCount": 0,
       "labels": [
@@ -266,9 +266,9 @@
     {
       "id": "31-32",
       "title": "[31–32]",
-      "instructionKo": "[31–32] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "[31–32] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 각 줄에서 화살표 왼쪽에는 틀린 말을, 오른쪽에는 고친 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "[31–32] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "각 줄에서 화살표 왼쪽에는 틀린 말을, 오른쪽에는 고친 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 2,
@@ -335,13 +335,13 @@
       "answerModeTag": "Choose · 고르기",
       "label": "3",
       "type": "mc",
-      "promptEn": "<보기> They are on the train.",
+      "promptEn": "<보기> They <u>are</u> on the train.",
       "choices": [
-        "It is rainy today.",
-        "We are tired now.",
-        "They are very kind.",
-        "The subway is very fast.",
-        "I am in the kitchen now."
+        "It <u>is</u> rainy today.",
+        "We <u>are</u> tired now.",
+        "They <u>are</u> very kind.",
+        "The subway <u>is</u> very fast.",
+        "I <u>am</u> in the kitchen now."
       ],
       "accept": [
         "5",
@@ -353,7 +353,7 @@
       "id": "q04",
       "section": "4",
       "sectionTitle": "[4]",
-      "sectionInstructionKo": "[4] 다음 중 빈칸에 is를 쓸 수 없는 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
+      "sectionInstructionKo": "[4] 다음 중 빈칸에 Is[is]를 쓸 수 없는 것을 고르세요. 보기 중에서 알맞은 것을 하나 골라 누르세요. (직접 쓰지 않아요.)",
       "answerMode": "choice",
       "answerModeTag": "Choose · 고르기",
       "label": "4",
@@ -376,12 +376,12 @@
       "id": "q05",
       "section": "5-6",
       "sectionTitle": "[5–6]",
-      "sectionInstructionKo": "[5–6] 어법상 알맞지 않은 부분을 찾아 바르게 고치세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
+      "sectionInstructionKo": "[5–6] 다음 중 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "5",
       "type": "fill",
-      "promptEn": "Does students have to wear school uniforms today?",
+      "promptEn": "Does students have to wear school uniforms today?\n________________ → ________________",
       "blanks": 2,
       "accept": [
         "Does|Do",
@@ -397,12 +397,12 @@
       "id": "q06",
       "section": "5-6",
       "sectionTitle": "[5–6]",
-      "sectionInstructionKo": "[5–6] 어법상 알맞지 않은 부분을 찾아 바르게 고치세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
+      "sectionInstructionKo": "[5–6] 다음 중 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요. 화살표, X, 쉼표, 문장 전체를 쓰지 마세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "6",
       "type": "fill",
-      "promptEn": "Tracy and her friend wasn't in Italy during the last vacation.",
+      "promptEn": "Tracy and her friend wasn't in Italy during the last vacation.\n________________ → ________________",
       "blanks": 2,
       "accept": [
         "wasn't|weren't",
@@ -515,7 +515,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "11",
       "type": "mc",
-      "promptEn": "Minho didn't do laundry last night. (민호는 어젯밤에 빨래를 하지 않았다.)",
+      "promptEn": "민호는 어젯밤에 빨래를 하지 않았다.",
       "choices": [
         "Minho didn't do laundry last night.",
         "Minho doesn't do laundry last night.",
@@ -544,7 +544,7 @@
         "Are you go to learn Japanese?",
         "Are you going to learn Japanese?",
         "Will you going to learn Japanese?",
-        "Are you going to learning Japanese."
+        "Are you going to learning Japanese?"
       ],
       "accept": [
         "3",
@@ -556,45 +556,42 @@
       "id": "q13",
       "section": "13-15",
       "sectionTitle": "[13–15]",
-      "sectionInstructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
+      "sectionInstructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어의 형태를 바꿀 것) 줄의 빈칸에 들어갈 말만 쓰세요. 빈칸 뒤에 이미 인쇄된 말은 다시 쓰지 마세요.",
       "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "answerModeTag": "Blank · 빈칸",
       "label": "13",
       "type": "sentence",
-      "promptEn": "Jason은 자기 밴드에서 기타를 연주하니? (the guitar / in his band / do / play / Jason)",
+      "promptEn": "Jason은 자기 밴드에서 기타를 연주하니?\n(the guitar / in his band / do / play / Jason)\n→ ________________ ?",
       "accept": [
-        "Does Jason play the guitar in his band?",
-        "Does Jason play guitar in his band?"
+        "Does Jason play the guitar in his band"
       ]
     },
     {
       "id": "q14",
       "section": "13-15",
       "sectionTitle": "[13–15]",
-      "sectionInstructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
+      "sectionInstructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어의 형태를 바꿀 것) 줄의 빈칸에 들어갈 말만 쓰세요. 빈칸 뒤에 이미 인쇄된 말은 다시 쓰지 마세요.",
       "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "answerModeTag": "Blank · 빈칸",
       "label": "14",
       "type": "sentence",
-      "promptEn": "그녀는 오늘 Mark를 만날 수 없다. (she / to / Mark / be / meet / able / not)",
+      "promptEn": "그녀는 오늘 Mark를 만날 수 없다.\n(she / to / Mark / be / meet / able / not)\n→ ________________ today.",
       "accept": [
-        "She is not able to meet Mark today.",
-        "She isn't able to meet Mark today."
+        "She is not able to meet Mark"
       ]
     },
     {
       "id": "q15",
       "section": "13-15",
       "sectionTitle": "[13–15]",
-      "sectionInstructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. 문장 전체를 쓰세요. (첫 단어부터 마침표까지 완전한 문장으로 쓰세요.)",
+      "sectionInstructionKo": "[13–15] 우리말과 일치하도록 주어진 단어를 올바르게 배열하세요. (필요시 단어의 형태를 바꿀 것) 줄의 빈칸에 들어갈 말만 쓰세요. 빈칸 뒤에 이미 인쇄된 말은 다시 쓰지 마세요.",
       "answerMode": "sentence",
-      "answerModeTag": "Full sentence · 문장 전체",
+      "answerModeTag": "Blank · 빈칸",
       "label": "15",
       "type": "sentence",
-      "promptEn": "나는 언젠가 파리에서 살 것이다. (live / will / I / in Paris)",
+      "promptEn": "나는 언젠가 파리에서 살 것이다.\n(live / will / I / in Paris)\n→ ________________ someday.",
       "accept": [
-        "I will live in Paris someday.",
-        "I'll live in Paris someday."
+        "I will live in Paris"
       ]
     },
     {
@@ -629,13 +626,13 @@
       "answerModeTag": "Choose · 고르기",
       "label": "17",
       "type": "mc",
-      "promptEn": "________ your mother in Busan now? / A boy ________ crying on the street.",
+      "promptEn": "________ your mother in Busan now?\nA boy ________ crying on the street.",
       "choices": [
-        "Am",
-        "Is",
-        "Are",
-        "Was",
-        "Were"
+        "Am[am]",
+        "Is[is]",
+        "Are[are]",
+        "Was[was]",
+        "Were[were]"
       ],
       "accept": [
         "2",
@@ -652,7 +649,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "18",
       "type": "mc",
-      "promptEn": "Drivers ________ follow the traffic signs. / You ________ be careful with a knife.",
+      "promptEn": "Drivers ________ follow the traffic signs.\nYou ________ be careful with a knife.",
       "choices": [
         "can",
         "are able to",
@@ -728,8 +725,7 @@
       "type": "sentence",
       "promptEn": "Visitors may eat snacks here. (부정문으로)",
       "accept": [
-        "Visitors may not eat snacks here.",
-        "Visitors cannot eat snacks here."
+        "Visitors may not eat snacks here."
       ]
     },
     {
@@ -741,7 +737,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "23",
       "type": "mc",
-      "promptEn": "They (A) their house 4 years ago. / My mom is going to (B) a new table tomorrow.",
+      "promptEn": "They (A) their house 4 years ago.\nMy mom is going to (B) a new table tomorrow.",
       "choices": [
         "build — buys",
         "builds — buy",
@@ -764,7 +760,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "24",
       "type": "mc",
-      "promptEn": "Mr. Wilson (A) to see a doctor. / Jane and I are (B) for the bus.",
+      "promptEn": "Mr. Wilson (A) to see a doctor. He is sick.\nJane and I are (B) for the bus.",
       "choices": [
         "has — wait",
         "has — waiting",
@@ -920,33 +916,32 @@
       "id": "q31",
       "section": "31-32",
       "sectionTitle": "[31–32]",
-      "sectionInstructionKo": "[31–32] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[31–32] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 각 줄에서 화살표 왼쪽에는 틀린 말을, 오른쪽에는 고친 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "31",
       "type": "fill",
-      "promptEn": "A: You didn't come to school yesterday. Were you sick?\nB: No, I weren't. I have an English speech contest.",
-      "blanks": 3,
+      "promptEn": "A: You didn't come to school yesterday. Were you sick?\nB: No, I weren't. I have an English speech contest.\n(1) ________________ → ________________\n(2) ________________ → ________________",
+      "blanks": 4,
       "accept": [
-        "weren't|wasn't|had",
-        "I weren't|I wasn't|I had"
+        "weren't|wasn't|have|had"
       ]
     },
     {
       "id": "q32",
       "section": "31-32",
       "sectionTitle": "[31–32]",
-      "sectionInstructionKo": "[31–32] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[31–32] 다음 대화에서 어법상 알맞지 않은 부분 두 군데를 찾아 바르게 고쳐 쓰세요. 각 줄에서 화살표 왼쪽에는 틀린 말을, 오른쪽에는 고친 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "32",
       "type": "fill",
-      "promptEn": "A: Are you going practice the drums with Nancy tonight?\nB: I don't know. She has a lot of homework today. I will asks her again.",
+      "promptEn": "A: Are you going practice the drums with Nancy tonight?\nB: I don't know. She has a lot of homework today. I will asks her again.\n(1) ________________ → ________________\n(2) ________________ → ________________",
       "blanks": 4,
       "accept": [
-        "to practice|going to practice|ask|asks",
         "practice|to practice|asks|ask"
-      ]
+      ],
+      "phraseBlanks": true
     }
   ]
 }
