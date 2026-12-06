@@ -45,8 +45,8 @@
       "type": "sentence",
       "promptEn": "이 검은 운동화는 낡았지만 편안하다. (comfortable, old)\n→ These black sneakers are ________________________________.",
       "accept": [
-        "These black sneakers are old but comfortable.",
-        "old but comfortable"
+        "old but comfortable",
+        "These black sneakers are old but comfortable."
       ]
     },
     {
@@ -60,8 +60,8 @@
       "type": "sentence",
       "promptEn": "너는 외식할 거니 아니면 집에서 먹을 거니? (at home, eat out, eat)\n→ Will you ________________________________?",
       "accept": [
-        "Will you eat out or eat at home?",
-        "eat out or eat at home"
+        "eat out or eat at home",
+        "Will you eat out or eat at home?"
       ]
     },
     {
@@ -75,6 +75,7 @@
       "type": "sentence",
       "promptEn": "Simon은 TV를 끄고 자러 갔다. (the TV, go to bed, turn off)\n→ Simon ________________________________.",
       "accept": [
+        "turned off the TV and went to bed",
         "Simon turned off the TV and went to bed."
       ]
     },
@@ -89,8 +90,8 @@
       "type": "sentence",
       "promptEn": "그 수프는 약간 차가웠지만 매우 맛있었다. (cold, delicious, a little, very)\n→ The soup was ________________________________.",
       "accept": [
-        "The soup was a little cold but very delicious.",
-        "a little cold but very delicious"
+        "a little cold but very delicious",
+        "The soup was a little cold but very delicious."
       ]
     },
     {
@@ -104,8 +105,8 @@
       "type": "sentence",
       "promptEn": "John은 자신의 가족들과 친구들을 위해 요리하는 것을 좋아한다. (family, friends)\n→ John likes cooking for his ________________________________.",
       "accept": [
-        "John likes cooking for his family and friends.",
-        "family and friends"
+        "family and friends",
+        "John likes cooking for his family and friends."
       ]
     },
     {
@@ -119,8 +120,8 @@
       "type": "sentence",
       "promptEn": "나에게 전화하거나 문자를 보내 줄래? (send, call me, a text message)\n→ Will you ________________________________?",
       "accept": [
-        "Will you call me or send me a text message?",
-        "call me or send me a text message"
+        "call me or send a text message",
+        "Will you call me or send a text message?"
       ]
     },
     {
@@ -134,8 +135,8 @@
       "type": "sentence",
       "promptEn": "우리는 공원에 가서 자전거를 탔다. (ride, go, bicycles, to the park)\n→ We ________________________________.",
       "accept": [
-        "We went to the park and rode bicycles.",
-        "went to the park and rode bicycles"
+        "went to the park and rode bicycles",
+        "We went to the park and rode bicycles."
       ]
     }
   ]
