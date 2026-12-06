@@ -14,9 +14,13 @@ One cloud agent per block, from `data/chunilmun3/BUILD-BRIEF.md`, working from t
 images in `data/chunilmun3/_src/<block>/`. Never from a text extract: book 3's PDF text
 layer is garbled.
 
-- Book 3 holds 1,448 items. Complete (both halves): ch01, ch04, ch05, ch06, ch07, ch08.
-  Student half missing: ch02, ch03. Workbook half missing: ch09, ch10, ch11, ch12,
-  review 02, review 03.
+- 2026-12-06 08:55: ALL 12 chapters now carry both halves with matching unit counts
+  (ch01 2 units, ch02 4, ch03 3, ch04 4, ch05 2, ch06–ch11 3, ch12 2; test on both sides).
+  Reviews 01–03 are single practices. review-03 was empty and is now built by hand from the
+  printed WB pp.104–107 and key p.69–70: 24 items, 14 sections, audits 0/0. Committed b539a634.
+  The block builders' own note that key p.69 was missing was wrong: k-342 is p.69, k-343 p.70.
+- Still short of Done: no sound files for book 3, no site menu entry (by design until the whole
+  book is built, checked and voiced), and book 3 has had no page check yet.
 - ROOT CAUSE found 2026-12-06 07:55: the key image set stopped at k-330 (workbook ch08).
   Student keys for ch01–03 (k-274 to k-284) and workbook keys for ch08–12 and reviews
   2–3 (k-331 to k-344) were never rendered, so the agents correctly refused to guess and
