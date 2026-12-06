@@ -44,6 +44,7 @@
       "type": "sentence",
       "promptEn": "Rick worked hard. He wanted to succeed.\n→ Rick worked hard ________________________________.",
       "accept": [
+        "to succeed",
         "Rick worked hard to succeed."
       ]
     },
@@ -58,6 +59,7 @@
       "type": "sentence",
       "promptEn": "He has a car. He will sell the car.\n→ He has a car ________________________________.",
       "accept": [
+        "to sell",
         "He has a car to sell."
       ]
     },
@@ -72,6 +74,7 @@
       "type": "sentence",
       "promptEn": "Sam was glad. He won the game.\n→ Sam was glad ________________________________.",
       "accept": [
+        "to win the game",
         "Sam was glad to win the game."
       ]
     },
@@ -86,6 +89,7 @@
       "type": "sentence",
       "promptEn": "He is a great leader. He will lead this country.\n→ He is a great leader ________________________________.",
       "accept": [
+        "to lead this country",
         "He is a great leader to lead this country."
       ]
     },
@@ -100,6 +104,7 @@
       "type": "sentence",
       "promptEn": "They went to the playground. They wanted to play soccer.\n→ They went to the playground ________________________________.",
       "accept": [
+        "to play soccer",
         "They went to the playground to play soccer."
       ]
     },
@@ -112,9 +117,10 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "D6",
       "type": "sentence",
-      "promptEn": "We have a plan. The plan is to eat out.\n→ We have a plan ________________________________.",
+      "promptEn": "We have a plan. The plan is to build a house.\n→ We have a plan ________________________________.",
       "accept": [
-        "We have a plan to eat out."
+        "to build a house",
+        "We have a plan to build a house."
       ]
     }
   ]
