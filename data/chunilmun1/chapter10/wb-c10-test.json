@@ -243,8 +243,8 @@
       "promptEn": "I decided joining a book club to read more books.\n________ → ________",
       "blanks": 2,
       "accept": [
-        "decided|decided to join",
-        "joining|to join"
+        "joining|to join",
+        "decided|decided to join"
       ],
       "blankPartLabels": [
         "틀린 말",
@@ -309,6 +309,7 @@
       "type": "sentence",
       "promptEn": "They have a plan. The plan is to eat out.\n→ They ________________________________________.",
       "accept": [
+        "have a plan to eat out",
         "They have a plan to eat out."
       ]
     },
@@ -323,6 +324,7 @@
       "type": "sentence",
       "promptEn": "Jack and Peter went out. They wanted to take a walk.\n→ Jack and Peter ________________________________________.",
       "accept": [
+        "went out to take a walk",
         "Jack and Peter went out to take a walk."
       ]
     },
@@ -473,10 +475,10 @@
       "answerModeTag": "Full sentence · 문장 전체",
       "label": "14",
       "type": "sentence",
-      "promptEn": "지수는 치마 입는 것을 싫어한다.\n(hate, wear, skirts — 네 단어)",
+      "promptEn": "지수는 치마 입는 것을 싫어한다.\n(hate, wear, skirts)\n조건: 네 단어로 쓸 것. 필요한 경우 단어를 변형하여 쓸 것.\n→ Jisoo ________________________________.",
       "accept": [
-        "Jisoo hates wearing skirts.",
-        "hates wearing skirts"
+        "hates to wear skirts",
+        "Jisoo hates to wear skirts."
       ]
     },
     {
