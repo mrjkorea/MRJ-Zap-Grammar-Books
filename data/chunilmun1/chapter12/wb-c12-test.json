@@ -415,6 +415,7 @@
       "type": "sentence",
       "promptEn": "My mom is always busy. She has lots of things to do.\n→ My mom ________________________________.",
       "accept": [
+        "is always busy because she has lots of things to do",
         "My mom is always busy because she has lots of things to do."
       ]
     },
@@ -429,8 +430,7 @@
       "type": "sentence",
       "promptEn": "우리는 그것이 거미라고 생각했다.\n(it / thought / we / that / a spider / was)\n→ ________________________________.",
       "accept": [
-        "We thought that it was a spider.",
-        "We thought it was a spider."
+        "We thought that it was a spider."
       ]
     },
     {
@@ -444,6 +444,7 @@
       "type": "sentence",
       "promptEn": "그는 창문을 열었는데 더웠기 때문이다.\n(the window / was / because / it / opened / hot)\n→ He ________________________________.",
       "accept": [
+        "opened the window because it was hot",
         "He opened the window because it was hot."
       ]
     },
@@ -458,9 +459,9 @@
       "type": "fill",
       "promptEn": "그림: (1) Suji는 아침 식사 전에 조깅한다. (2) Suji는 이를 닦은 뒤에 학교에 간다.\n<조건> before나 after 포함; (breakfast, have) / (her, brush, teeth)\n(1) Suji jogs ________________________________.\n(2) Suji goes to school ________________________________.",
       "blanks": 2,
+      "phraseBlanks": true,
       "accept": [
-        "before she has breakfast|after she brushes her teeth",
-        "before she has breakfast|after brushing her teeth"
+        "before she has breakfast|after she brushes her teeth"
       ]
     },
     {
