@@ -42,6 +42,7 @@
       "type": "sentence",
       "promptEn": "<보기> It was not my fault. + I said it.\n→ I said that it was not my fault.\n\nMinsu loves music. + I know it.\n→ I know ________________________________.",
       "accept": [
+        "that Minsu loves music",
         "I know that Minsu loves music."
       ]
     },
@@ -56,6 +57,7 @@
       "type": "sentence",
       "promptEn": "My brother will be a good doctor. + I think it.\n→ I think ________________________________.",
       "accept": [
+        "that my brother will be a good doctor",
         "I think that my brother will be a good doctor."
       ]
     },
@@ -70,6 +72,7 @@
       "type": "sentence",
       "promptEn": "I can win the game next time. + I hope it.\n→ I hope ________________________________.",
       "accept": [
+        "that I can win the game next time",
         "I hope that I can win the game next time."
       ]
     },
@@ -84,6 +87,7 @@
       "type": "sentence",
       "promptEn": "He is honest. + I believe it.\n→ I believe ________________________________.",
       "accept": [
+        "that he is honest",
         "I believe that he is honest."
       ]
     }
