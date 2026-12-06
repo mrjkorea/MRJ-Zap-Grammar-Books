@@ -10,7 +10,7 @@
   "unitId": "chapter-10",
   "unitTitle": "Chapter 10 — to부정사와 동명사",
   "sectionsVersion": 3,
-  "introKo": "이 연습은 [1] 1문항(고르기), [2] 1문항(고르기), [3] 1문항(문장 전체 쓰기), [4] 1문항(고르기), [5] 1문항(고르기), [6] 1문항(고르기), [7] 1문항(고르기), [8] 1문항(빈칸 말만 쓰기), [9] 1문항(고르기), [10–11] 2문항(문장 전체 쓰기), [12] 1문항(고르기), [13] 1문항(빈칸 말만 쓰기), [14] 1문항(여러 개 고르기), [15] 1문항(번호만 쓰기), [16] 1문항(고르기), [17] 1문항(고르기), [18] 1문항(고르기), [19–20] 2문항(빈칸 말만 쓰기)으로 되어 있어요.",
+  "introKo": "이 연습은 [1] 1문항(고르기), [2] 1문항(고르기), [3] 1문항(문장 전체 쓰기), [4] 1문항(고르기), [5] 1문항(고르기), [6] 1문항(고르기), [7] 1문항(고르기), [8] 1문항(틀린 말과 고친 말), [9] 1문항(고르기), [10–11] 2문항(문장 전체 쓰기), [12] 1문항(고르기), [13] 1문항(빈칸 말만 쓰기), [14] 1문항(여러 개 고르기), [15] 1문항(여러 개 고르기), [16] 1문항(고르기), [17] 1문항(고르기), [18] 1문항(고르기), [19–20] 2문항(빈칸 말만 쓰기)으로 되어 있어요.",
   "sections": [
     {
       "id": "1",
@@ -113,9 +113,9 @@
     {
       "id": "8",
       "title": "[8]",
-      "instructionKo": "[8] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요.",
+      "instructionKo": "[8] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요.",
       "directionKo": "[8] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요.",
-      "ruleKo": "고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요.",
+      "ruleKo": "첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 1,
@@ -170,9 +170,9 @@
     {
       "id": "13",
       "title": "[13]",
-      "instructionKo": "[13] 다음 그림을 보고 민호의 질문에 알맞은 Anne의 대답을 완성하세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "[13] 다음 그림을 보고 민호의 질문에 알맞은 Anne의 대답을 완성하세요. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "[13] 다음 그림을 보고 민호의 질문에 알맞은 Anne의 대답을 완성하세요.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 1,
@@ -198,11 +198,11 @@
     {
       "id": "15",
       "title": "[15]",
-      "instructionKo": "[15] 다음 우리말을 영작할 때 빈칸에 들어갈 말로 알맞은 것을 모두 고르세요. 보기 번호만 숫자로 쓰세요. 순서는 상관없어요. 문장이나 기호는 쓰지 마세요.",
+      "instructionKo": "[15] 다음 우리말을 영작할 때 빈칸에 들어갈 말로 알맞은 것을 모두 고르세요. 보기를 눌러 고르세요. 번호는 쓰지 않습니다.",
       "directionKo": "[15] 다음 우리말을 영작할 때 빈칸에 들어갈 말로 알맞은 것을 모두 고르세요.",
-      "ruleKo": "보기 번호만 숫자로 쓰세요. 순서는 상관없어요. 문장이나 기호는 쓰지 마세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words only · 번호만",
+      "ruleKo": "보기를 눌러 고르세요. 번호는 쓰지 않습니다.",
+      "answerMode": "choice",
+      "answerModeTag": "Choose · 여러 개 고르기",
       "itemCount": 1,
       "exampleCount": 0,
       "labels": [
@@ -254,9 +254,9 @@
     {
       "id": "19-20",
       "title": "[19–20]",
-      "instructionKo": "[19–20] 표를 보고 주어진 단어를 사용하여 질문에 대한 답을 완성하세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "[19–20] 표를 보고 주어진 단어를 사용하여 질문에 대한 답을 완성하세요. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "[19–20] 표를 보고 주어진 단어를 사용하여 질문에 대한 답을 완성하세요.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 2,
@@ -424,17 +424,21 @@
       "id": "q08",
       "section": "8",
       "sectionTitle": "[8]",
-      "sectionInstructionKo": "[8] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요.",
+      "sectionInstructionKo": "[8] 다음 문장에서 어법상 알맞지 않은 부분을 찾아 바르게 고쳐 쓰세요. 첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요.",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "8",
       "type": "fill",
-      "promptEn": "Eric gave up to get up early in the morning.",
-      "blanks": 1,
-      "accept": [
-        "getting up"
+      "promptEn": "Eric gave up to get up early in the morning.\n________ → ________",
+      "blanks": 2,
+      "blankPartLabels": [
+        "틀린 말",
+        "고친 말"
       ],
-      "hintKo": "고친 문장 전체를 한 칸에 쓰세요. 기호나 ‘틀린 말 → 고친 말’ 형식은 쓰지 마세요."
+      "accept": [
+        "to get up|getting up"
+      ],
+      "hintKo": "첫 칸에는 문장에 있는 틀린 말만, 둘째 칸에는 바르게 고친 말만 쓰세요."
     },
     {
       "id": "q09",
@@ -498,7 +502,7 @@
       "answerModeTag": "Choose · 고르기",
       "label": "12",
       "type": "mc",
-      "promptEn": "She kept (A) no to me. / The novel is about (B) happiness.",
+      "promptEn": "• She kept ________ (A) no to me.\n• The novel is about ________ (B) happiness.",
       "choices": [
         "say — find",
         "saying — find",
@@ -516,13 +520,14 @@
       "id": "q13",
       "section": "13",
       "sectionTitle": "[13]",
-      "sectionInstructionKo": "[13] 다음 그림을 보고 민호의 질문에 알맞은 Anne의 대답을 완성하세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[13] 다음 그림을 보고 민호의 질문에 알맞은 Anne의 대답을 완성하세요. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "13",
       "type": "fill",
       "promptEn": "그림: Anne은 피아노 연주를 잘한다.\nMinho: What are you good at, Anne?\nAnne: I ____________________ the piano.",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "am good at playing",
         "I am good at playing the piano"
@@ -556,25 +561,25 @@
       "id": "q15",
       "section": "15",
       "sectionTitle": "[15]",
-      "sectionInstructionKo": "[15] 다음 우리말을 영작할 때 빈칸에 들어갈 말로 알맞은 것을 모두 고르세요. 보기 번호만 숫자로 쓰세요. 순서는 상관없어요. 문장이나 기호는 쓰지 마세요.",
-      "answerMode": "words",
-      "answerModeTag": "Words only · 번호만",
+      "sectionInstructionKo": "[15] 다음 우리말을 영작할 때 빈칸에 들어갈 말로 알맞은 것을 모두 고르세요. 보기를 눌러 고르세요. 번호는 쓰지 않습니다.",
+      "answerMode": "choice",
+      "answerModeTag": "Choose · 여러 개 고르기",
       "label": "15",
-      "type": "fill",
+      "type": "mc",
       "promptEn": "자신만의 꿈을 가지는 것은 중요하다.\n________ your own dream is important.",
-      "blanks": 2,
-      "blankPartLabels": [
-        "보기 번호",
-        "보기 번호"
+      "select": "multi",
+      "choices": [
+        "Have",
+        "Having",
+        "To have",
+        "Have had",
+        "To having"
       ],
-      "unordered": true,
       "accept": [
         "2|3",
-        "3|2",
-        "3|2",
-        "2|3"
+        "3|2"
       ],
-      "hintKo": "보기 번호만 숫자로 쓰세요. 순서는 상관없어요. 문장이나 기호는 쓰지 마세요."
+      "hintKo": "보기를 눌러 고르세요. 번호는 쓰지 않습니다."
     },
     {
       "id": "q16",
@@ -649,7 +654,7 @@
       "id": "q19",
       "section": "19-20",
       "sectionTitle": "[19–20]",
-      "sectionInstructionKo": "[19–20] 표를 보고 주어진 단어를 사용하여 질문에 대한 답을 완성하세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[19–20] 표를 보고 주어진 단어를 사용하여 질문에 대한 답을 완성하세요. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "19",
@@ -665,7 +670,7 @@
       "id": "q20",
       "section": "19-20",
       "sectionTitle": "[19–20]",
-      "sectionInstructionKo": "[19–20] 표를 보고 주어진 단어를 사용하여 질문에 대한 답을 완성하세요. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "[19–20] 표를 보고 주어진 단어를 사용하여 질문에 대한 답을 완성하세요. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "20",
