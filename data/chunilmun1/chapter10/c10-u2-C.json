@@ -15,9 +15,9 @@
     {
       "id": "C",
       "title": "Section C",
-      "instructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "instructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "directionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4.",
-      "ruleKo": "빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "ruleKo": "빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "itemCount": 3,
@@ -34,13 +34,14 @@
       "id": "c01",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C1",
       "type": "fill",
-      "promptEn": "Why did he go to the supermarket?\nHe went to the supermarket __________________________. (buy, some fruits)",
+      "promptEn": "Q: Why did he go to the supermarket?\nA: He went to the supermarket __________________________. (buy, some fruits)",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "to buy some fruits"
       ]
@@ -49,13 +50,14 @@
       "id": "c02",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C2",
       "type": "fill",
-      "promptEn": "Why do you live in the countryside?\nI live in the countryside __________________________. (enjoy, nature)",
+      "promptEn": "Q: Why do you live in the countryside?\nA: I live in the countryside __________________________. (enjoy, nature)",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "to enjoy nature"
       ]
@@ -64,13 +66,14 @@
       "id": "c03",
       "section": "C",
       "sectionTitle": "Section C",
-      "sectionInstructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸마다 들어갈 말을 한 칸에 한 단어씩 각각 쓰세요. (문장 전체를 쓰지 마세요.)",
+      "sectionInstructionKo": "<보기>와 같이 다음 질문에 대한 대답을 주어진 단어와 to부정사를 사용하여 완성하세요. POINT 4. 빈칸에 들어갈 말을 쓰세요. (문장 전체를 쓰지 마세요.)",
       "answerMode": "words",
       "answerModeTag": "Words only · 빈칸 말만",
       "label": "C3",
       "type": "fill",
-      "promptEn": "Why is Jenny sad now?\nShe is __________________________ at home. (sad, be, alone)",
+      "promptEn": "Q: Why is Jenny sad now?\nA: She is __________________________ at home. (sad, be, alone)",
       "blanks": 1,
+      "phraseBlanks": true,
       "accept": [
         "sad to be alone",
         "sad to be"
